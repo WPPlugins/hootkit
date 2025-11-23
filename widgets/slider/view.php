@@ -47,7 +47,7 @@ $slide_count = 1;
 // Set vars
 $subtitle = ( !empty( $subtitle ) ) ? $subtitle : '';
 $viewall = ( !empty( $viewall ) ) ? $viewall : '';
-$slidesubtitles = ( in_array( 'slider-subtitles', hootkit()->get_config( 'supports' ) ) );
+$slidesubtitles = ( hootkit()->supports( 'slider-subtitles' ) );
 
 // Slide Subtitles
 if ( $slidesubtitles )

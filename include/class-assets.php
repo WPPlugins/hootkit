@@ -1,6 +1,7 @@
 <?php
 /**
  * HootKit Assets Loader
+ * This file is loaded during plugin load
  *
  * @package Hootkit
  */
@@ -45,6 +46,11 @@ if ( ! class_exists( '\HootKit\Inc\Helper_Assets' ) ) :
 		private static $load_media_hooks = array();
 
 		/**
+		 * Localize Data
+		 */
+		private static $localize = array();
+
+		/**
 		 * Constructor
 		 */
 		public function __construct() {
@@ -74,12 +80,12 @@ if ( ! class_exists( '\HootKit\Inc\Helper_Assets' ) ) :
 
 			foreach ( $loadassets as $slug => $props ) {
 
-				$hookmatches = ( ( empty( $props['hooks'] ) || !\is_array( $props['hooks'] ) ) ?
+				$iscurrenthook = ( ( empty( $props['hooks'] ) || !\is_array( $props['hooks'] ) ) ?
 								 true :
 								 \in_array( $hook, $props['hooks'] )
 								);
 
-				if ( $hookmatches && array_key_exists( $slug, self::$assets ) ) {
+				if ( $iscurrenthook && !empty( self::$assets[ $slug ] ) && is_array( self::$assets[ $slug ] ) ) {
 					foreach ( self::$assets[ $slug ] as $type => $args ) {
 
 						if ( $type == 'style' ) {
@@ -91,7 +97,7 @@ if ( ! class_exists( '\HootKit\Inc\Helper_Assets' ) ) :
 							if ( $src ) wp_enqueue_style( $handle, $src, $deps, $ver, $media );
 							else        wp_enqueue_style( $slug );
 						}
-	
+
 						elseif ( $type == 'script' ) {
 							$handle = !empty( $args['handle'] )    ? $args['handle']    : $slug;
 							$src    = !empty( $args['src'] )       ? $args['src']       : '';
@@ -100,6 +106,17 @@ if ( ! class_exists( '\HootKit\Inc\Helper_Assets' ) ) :
 							$footer = !empty( $args['in_footer'] ) ? $args['in_footer'] : '';
 							if ( $src ) wp_enqueue_script( $handle, $src, $deps, $ver, $footer );
 							else        wp_enqueue_script( $slug );
+
+							if ( is_array( self::$localize ) && !empty( self::$localize[ $slug ] ) ) {
+								foreach ( self::$localize[ $slug ] as $asset ) {
+									$scriptdata = $this->localizedata( $asset );
+									if ( !empty( $scriptdata ) ) {
+										$h = 'hootkitData' . ucfirst( str_replace([' ', '-'], '', $asset ) );
+										wp_localize_script( $handle, $h, $scriptdata );
+									}
+								}
+							}
+
 						}
 
 					}
@@ -107,6 +124,22 @@ if ( ! class_exists( '\HootKit\Inc\Helper_Assets' ) ) :
 
 			}
 
+		}
+
+		/**
+		 * Localize data for asset
+		 */
+		private function localizedata( $asset ) {
+			$data = array();
+			switch ( $asset ) {
+				case 'font-awesome':
+					$data['icons'] = hoot_enum_icons('icons');
+					$data['sections'] = hoot_enum_icons('sections');
+					break;
+				default:
+					break;
+			}
+			return $data;
 		}
 
 		/**
@@ -119,11 +152,19 @@ if ( ! class_exists( '\HootKit\Inc\Helper_Assets' ) ) :
 		public static function add_asset( $slug ) {
 			self::$load[ $slug ] = array();
 		}
-		public static function add_adminasset( $slug, $hooks = array() ) {
+		public static function add_adminasset( $slug, $hooks = array(), $localize = array() ) {
 			if ( $slug == 'wp-media' )
 				self::$load_media_hooks = array_merge( self::$load_media_hooks, $hooks );
 			else
 				self::$load_admin[ $slug ] = array( 'hooks' => $hooks );
+			if ( !empty( $localize ) && is_array( $localize ) ) {
+				foreach ( $localize as $asset ) {
+					if ( !isset( self::$localize[ $slug ] ) || !is_array( self::$localize[ $slug ] ) )
+						self::$localize[ $slug ] = array();
+					if ( ! in_array( $asset, self::$localize[ $slug ] ) )
+						self::$localize[ $slug ][] = $asset;
+				}
+			}
 		}
 
 		/**
@@ -152,7 +193,7 @@ if ( ! class_exists( '\HootKit\Inc\Helper_Assets' ) ) :
 			// Return uri if file is available
 			if ( file_exists( $dir . "{$location}.{$type}" ) )
 				return $uri . "{$location}.{$type}";
-			elseif ( file_exists( $dir . "{$location}.min.{$type}" ) ) // debug true, but unminified doesnt exist
+			elseif ( file_exists( $dir . "{$location}.min.{$type}" ) )
 				return $uri . "{$location}.min.{$type}";
 
 			return '';
@@ -196,12 +237,6 @@ if ( ! class_exists( '\HootKit\Inc\Helper_Assets' ) ) :
 					),
 				),
 
-				hootkit()->slug => array(
-					'style' => array(
-						'src'    => self::get_uri( 'assets/hootkit', 'css' ),
-					),
-				),
-
 				'circliful' => array(
 					'script' => array(
 						'handle'    => 'jquery-circliful',
@@ -235,12 +270,12 @@ if ( ! class_exists( '\HootKit\Inc\Helper_Assets' ) ) :
 				'select2' => array(
 					'style' => array(
 						'src'    => self::get_uri( 'admin/assets/select2', 'css' ),
-						'ver'    => '4.0.7',
+						'ver'    => '4.0.13',
 					),
 					'script' => array(
 						'src'       => self::get_uri( 'admin/assets/select2', 'js' ),
 						'deps'      => array( 'jquery' ),
-						'ver'       => '4.0.7',
+						'ver'       => '4.0.13',
 						'in_footer' => true,
 					),
 				),
@@ -253,6 +288,17 @@ if ( ! class_exists( '\HootKit\Inc\Helper_Assets' ) ) :
 					'script' => array(
 						'handle'    => hootkit()->slug . '-adminsettings',
 						'src'       => self::get_uri( 'admin/assets/settings', 'js' ),
+						'deps'      => array( 'jquery' ),
+					),
+				),
+				'adminsettingsplug' => array(
+					'style' => array(
+						'handle' => hootkit()->slug . '-adminsettings',
+						'src'    => self::get_uri( 'admin/assets/settingsplugin', 'css' ),
+					),
+					'script' => array(
+						'handle'    => hootkit()->slug . '-adminsettings',
+						'src'       => self::get_uri( 'admin/assets/settingsplugin', 'js' ),
 						'deps'      => array( 'jquery' ),
 					),
 				),
@@ -273,6 +319,49 @@ if ( ! class_exists( '\HootKit\Inc\Helper_Assets' ) ) :
 				'wp-color-picker' => array(
 					'style' => array(),
 					'script' => array(),
+				),
+
+				/*** import ***/
+
+				'hootkitimport' => array(
+					'style' => array(
+						'handle' => hootkit()->slug . '-import',
+						'src'    => self::get_uri( 'misc/import/assets/hootkitimport', 'css' ),
+					),
+					'script' => array(
+						'handle'    => hootkit()->slug . '-import',
+						'src'       => self::get_uri( 'misc/import/assets/hootkitimport', 'js' ),
+						'deps'      => array( 'jquery', 'jquery-confirm' ),
+						'in_footer' => true,
+					),
+				),
+
+				'jquery-confirm' => array(
+					'style' => array(
+						'src'    => self::get_uri( 'misc/import/assets/jquery-confirm', 'css' ),
+						'ver'    => '3.3.4',
+					),
+					'script' => array(
+						'src'       => self::get_uri( 'misc/import/assets/jquery-confirm', 'js' ),
+						'deps'      => array( 'jquery' ),
+						'ver'       => '3.3.4',
+						'in_footer' => true,
+					),
+				),
+
+				/*** customcode ***/
+
+				'hootkitcode' => array(
+					'style' => array(
+						'handle' => hootkit()->slug . '-code',
+						'src'    => self::get_uri( 'misc/code/assets/code', 'css' ),
+					),
+					'script' => array(
+						'handle'    => hootkit()->slug . '-code',
+						'src'       => self::get_uri( 'misc/code/assets/code', 'js' ),
+						'deps'      => array( 'jquery', 'wp-theme-plugin-editor' ),
+						'in_footer' => true,
+					),
 				),
 
 			);

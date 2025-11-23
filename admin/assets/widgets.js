@@ -10,33 +10,70 @@
 				$picker_box = $self.siblings('.hoot-icon-picker-box'),
 				$button     = $self.siblings('.hoot-icon-picked'),
 				$preview    = $button.children('i'),
+				$holder     = $picker_box.find('.hoot-icon-picker-hold'),
 				$icons      = $picker_box.find('i');
 
 			$button.on( "click", function() {
-				$picker_box.toggle();
+				$picker_box.trigger('hootclick');
 			});
 
-			$icons.on( "click", function() {
-				var iconvalue = $(this).data('value');
-				$icons.removeClass('selected');
-				var selected = ( ! $(this).hasClass('cmb-icon-none') ) ? 'selected' : '';
-				$(this).addClass(selected);
-				$preview.removeClass().addClass( selected + ' ' + iconvalue );
-				$self.val(iconvalue);
-				$self.trigger('change');
-				$picker_box.toggle();
+			$picker_box.on( "hootclick", function() {
+				var $box = $(this),
+					isOpen = $box.data('open');
+				if ( isOpen ) {
+					$box.data('open', false).hide();
+					if ( $holder.length ) {
+						$holder.html('');
+					}
+					$( 'body' ).off( 'mousedown', pboxautoclose );
+				} else {
+					$box.data('open', true).show();
+					if ( $holder.length ) {
+						var iconshtml = '',
+							iconvalue = $self.val();
+						if ( typeof hootkitDataFontawesome !== 'undefined' && typeof hootkitDataFontawesome.icons === 'object' ) {
+							var sections = typeof hootkitDataFontawesome.sections === 'object' ? hootkitDataFontawesome.sections : {};
+							$.each( hootkitDataFontawesome.icons, function( s_key, s_array ) {
+								iconshtml += ( typeof sections[ s_key ] !== 'undefined' ) ? '<h4>' + sections[ s_key ] + '</h4>' : ( ( typeof s_key === 'string' ) ? '<h4>' + s_key.charAt(0).toUpperCase() + s_key.slice(1) + '</h4>'	: '<p></p>' );
+								iconshtml += '<div class="hoot-icon-picker-list">';
+								if ( typeof s_array === 'object' && s_array.length ) {
+									$.each( s_array, function( iconkey, iconclass ) {
+										var selected = ( iconvalue == iconclass ) ? ' selected' : '';
+										iconshtml += '<i class="' + iconclass + selected + '" data-value="' + iconclass + '" data-category="' + s_key + '"></i>';
+									});
+								}
+								iconshtml += '</div>';
+							});
+						}
+						$holder.html( iconshtml );
+					}
+					$( 'body' ).on( 'mousedown', pboxautoclose );
+				}
+			});
+
+			$icons.on("click", function() {
+				handleIconClick($(this), $picker_box, $preview, $self);
+			});
+			$holder.on("click", "i", function() {
+				handleIconClick($(this), $picker_box, $preview, $self);
 			});
 
 		});
 	};
-	$(document).on('click', function(event) {
-		// If this is not inside .hoot-icon-picker-box or .hoot-icon-picked
-		if (!$(event.target).closest('.hoot-icon-picker-box').length
-			&&
-			!$(event.target).closest('.hoot-icon-picked').length ) {
-			$('.hoot-icon-picker-box').hide();
+	function pboxautoclose(e) {
+		if (!$(e.target).closest('.hoot-icon-picker-box, .hoot-icon-picked').length) {
+			$('.hoot-icon-picker-box').filter(function() { return $(this).data('open') === true; }).trigger('hootclick');
 		}
-	});
+	}
+	function handleIconClick($icon, $picker_box, $preview, $self) {
+		var iconvalue = $icon.data('value');
+		$picker_box.find('i').removeClass('selected');
+		var selected = (!$icon.hasClass('cmb-icon-none')) ? 'selected' : '';
+		if ( iconvalue !== 0 ) $icon.addClass(selected); // Dont add to 'Remove icon' button when it is the one being clicked
+		$preview.removeClass().addClass(iconvalue);
+		$self.val(iconvalue).trigger('change');
+		$picker_box.trigger('hootclick');
+	}
 
 	/*** Image Upload ***/
 

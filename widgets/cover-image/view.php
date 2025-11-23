@@ -45,7 +45,7 @@ function hootkit_coverimage_displayunit( $box, $height ){
 
 	if ( !empty( $img_src[0] ) ) :
 
-		if ( !empty( $height ) ) $coverimg_attr['style'] .= "background-image:url(" . esc_url( $img_src[0] ) . ");";
+		if ( !empty( $height ) ) $coverimg_attr['style'] .= ( hootkit()->supports( 'imgbg-cssvars' ) ? "--hkimgbg:" : "background-image:" ) . "url(" . esc_url($img_src[0]) . ");";
 		if ( !empty( $height ) ) $coverimg_attr['style'] .= "height:{$height}px;";
 
 		?><div <?php echo hoot_get_attr( 'coverimage-wrap', 'coverimage', $coverimg_attr ) ?>><?php

@@ -31,7 +31,7 @@ if ( !empty( $offset ) )
 	$fpquery_args['offset'] = absint( $offset );
 
 // Categories : Follow widget cat option if first gridunit's categories is empty
-if ( !empty( $firstpost['category'] ) ) // undefined if none selected in multiselect
+if ( !empty( $firstpost['category'] ) && is_array( $firstpost['category'] ) ) // array if anything selected in multiselect
 	$fpquery_args['category'] = implode( ',', $firstpost['category'] );
 elseif ( !empty( $category ) )
 	$fpquery_args['category'] = implode( ',', $category );
@@ -63,7 +63,7 @@ if ( empty( $firstpost['standard'] ) ) {
 $query_args['posts_per_page'] = $count;
 
 // Categories : Exclude first gridunit's categories if not empty ; else skip number of posts from first post gridunit
-if ( !empty( $firstpost['category'] ) ) // undefined if none selected in multiselect
+if ( !empty( $firstpost['category'] ) && is_array( $firstpost['category'] ) ) // array if anything selected in multiselect
 	$category = array_merge( $category, array_map( 'hootkit_append_negative', $firstpost['category'] ) );
 else
 	$query_args['offset'] = $fpquery_args['posts_per_page'];
@@ -97,19 +97,18 @@ $viewall = ( !empty( $viewall ) ) ? $viewall : '';
 // Display Grid Function
 if ( !function_exists( 'hootkit_post_grid_displayunit' ) ):
 function hootkit_post_grid_displayunit( $post, $postcount, $factor, $columns, $gridunit_height = 0, $show_title = true, $metadisplay = array() ){
-	// $img_size = hootkit_thumbnail_size( "column-{$factor}-{$columns}" );
+	// $img_size = hoot_thumbnail_size( "column-{$factor}-{$columns}" );
 	$img_size = 'hoot-large-thumb'; // hoot-preview-large -> blurry image when eg. 1035x425
 	$img_size = apply_filters( 'hootkit_gridwidget_imgsize', $img_size, 'post-grid', $postcount, $factor, $columns );
-	$default_img_size = apply_filters( 'hoot_notheme_gridwidget_imgsize', ( ( $factor == 2 ) ? 'full' : 'thumbnail' ), 'post-grid', $postcount, $factor, $columns );
-	$gridimg_attr = array( 'style' => '' );
-	$thumbnail_size = hootkit_thumbnail_size( $img_size, NULL, $default_img_size );
+	$thumbnail_size = hoot_thumbnail_size( $img_size );
 	$thumbnail_url = get_the_post_thumbnail_url( null, $thumbnail_size );
-	if ( $thumbnail_url ) $gridimg_attr['style'] .= "background-image:url(" . esc_url($thumbnail_url) . ");";
+	$gridimg_attr = array( 'style' => '' );
+	if ( $thumbnail_url ) $gridimg_attr['style'] .= ( hootkit()->supports( 'imgbg-cssvars' ) ? "--hkimgbg:" : "background-image:" ) . "url(" . esc_url($thumbnail_url) . ");";
 	if ( $gridunit_height ) $gridimg_attr['style'] .= 'height:' . esc_attr( $gridunit_height * $factor ) . 'px;';
 	?>
 
 	<div <?php echo hoot_get_attr( 'hk-gridunit-image', 'post-grid', $gridimg_attr ) ?>>
-		<?php hootkit_post_thumbnail( 'hk-gridunit-img', $img_size, false, '', NULL, $default_img_size ); // Redundant, but we use it for SEO (related images) ?>
+		<?php hoot_post_thumbnail( 'hk-gridunit-img', $img_size ); // Redundant, but we use it for SEO (related images) ?>
 	</div>
 
 	<div class="hk-gridunit-bg"><?php echo '<a href="' . esc_url( get_permalink() ) . '" ' . hoot_get_attr( 'hk-gridunit-imglink', ( ( !isset( $instance ) ) ? array() : $instance ) ) . '></a>'; ?></div>

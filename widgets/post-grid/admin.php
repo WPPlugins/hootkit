@@ -17,15 +17,14 @@ class HootKit_Post_Grid_Widget extends HK_Widget {
 
 	function __construct() {
 
-		$settings['id'] = 'hootkit-posts-grid';
-		$settings['name'] = hootkit()->get_string('post-grid');
+		$id = 'post-grid';
+		$settings['id'] = "hootkit-posts-grid";
+		$settings['name'] = hootkit()->get_string( $id );
 		$settings['widget_options'] = array(
 			'description'	=> __( 'Display Posts in a Grid', 'hootkit' ),
-			// 'classname'		=> 'hoot-post-grid-widget', // CSS class applied to frontend widget container via 'before_widget' arg
 		);
 		$settings['control_options'] = array();
 		$settings['form_options'] = array(
-			//'name' => can be empty or false to hide the name
 			'description' => array(
 				// 'name'		=> __( '', 'hootkit' ),
 				'type'		=> __( "<strong>Only posts which have a 'Featured Image' will be displayed</strong>", 'hootkit' ),
@@ -243,10 +242,10 @@ class HootKit_Post_Grid_Widget extends HK_Widget {
 			),
 		);
 
-		if ( !in_array( 'post-grid-firstpost-category', hootkit()->get_config( 'supports' ) ) ) {
+		if ( ! hootkit()->supports( 'post-grid-firstpost-category' ) ) {
 			unset( $settings['form_options']['firstpost']['fields']['category'] ); // Currently not supported by themes as this complicates the option. Can be turned on by request
 		}
-		if ( !in_array( 'widget-subtitle', hootkit()->get_config( 'supports' ) ) ) {
+		if ( ! hootkit()->supports( 'widget-subtitle' ) ) {
 			unset( $settings['form_options']['subtitle'] );
 		}
 
@@ -264,7 +263,7 @@ class HootKit_Post_Grid_Widget extends HK_Widget {
 		$widget_template = hoot_get_widget( 'post-grid', false );
 		// Use Hootkit template if theme does not have one
 		$widget_template = apply_filters( 'hootkit_widget_template', $widget_template, 'post-grid' );
-		$default = ( !in_array( 'grid-widget', hootkit()->get_config( 'supports' ) ) ) ? hootkit()->dir . 'widgets/post-grid/view-deprecated.php' : hootkit()->dir . 'widgets/post-grid/view.php'; // JNES@deprecated <= HootKit v1.1.3 @9.20
+		$default = hootkit()->dir . 'widgets/post-grid/view.php';
 		$widget_template = ( $widget_template ) ? $widget_template : $default;
 		// Option to overwrite variables to keep html tags in title later sanitized during display => skips 'widget_title' filter (esc_html hooked) action on title; (Possibly redundant as html is sanitized in title during save)
 		if ( apply_filters( 'hootkit_display_widget_extract_overwrite', false, 'post-grid' ) ) extract( $instance, EXTR_OVERWRITE ); else extract( $instance, EXTR_SKIP );

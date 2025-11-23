@@ -74,8 +74,9 @@ ul.hoot-widget-list { margin-top: 0.5em; margin-bottom: 0; }
 .select2-container--default .select2-selection--multiple .select2-selection__rendered { display: block; }
 .hoot-widget-field .select2-container { /*overqualify to override display:inline-block from custom-sdiebars plugin*/
 	display: block; width: auto !important;
-	z-index: 500001; /* For dropdown to be visible in customizer: .wp-full-overlay set to position:fixed z-index:500000 */
+	z-index: 500010; /* For dropdown to be visible in customizer: .wp-full-overlay set to position:fixed z-index:500000 */
 }
+body .select2-container .select2-dropdown { z-index: 500010; } /* For dropdown to be visible in customizer: .wp-full-overlay set to position:fixed z-index:500000 */ /* overqualify if any plugin like custom-sidebar reloads this library */
 
 /*** Group ***/
 .hoot-widget-field-group-top h3 { font-size: 13px; margin: 0; cursor: pointer; color: #0073aa; }

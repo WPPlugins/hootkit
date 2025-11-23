@@ -37,13 +37,14 @@ $excerptlength = ( empty( $excerptlength ) ) ? '' : intval( $excerptlength );
 // Set vars
 $subtitle = ( !empty( $subtitle ) ) ? $subtitle : '';
 $viewall = ( !empty( $viewall ) ) ? $viewall : '';
+$columnsclass = !empty( $evenspacecol ) ? 'hk-cbox-evenspacecol' : '';
 
 // Template modification Hook
 do_action( 'hootkit_content_blocks_wrap', 'posts', ( ( !isset( $instance ) ) ? array() : $instance ), $content_blocks_query, $query_args );
 ?>
 
 <div class="content-blocks-widget-wrap content-blocks-posts <?php echo hoot_sanitize_html_classes( "{$top_class} {$bottom_class}" ); ?>">
-	<div class="content-blocks-widget">
+	<div class="content-blocks-widget <?php echo hoot_sanitize_html_classes( "content-blocks-widget-{$style}" ); ?>">
 
 		<?php
 		/* Display Title */
@@ -64,7 +65,7 @@ do_action( 'hootkit_content_blocks_wrap', 'posts', ( ( !isset( $instance ) ) ? a
 		do_action( 'hootkit_content_blocks_start', 'posts', ( ( !isset( $instance ) ) ? array() : $instance ), $content_blocks_query, $query_args );
 		?>
 
-		<div class="flush-columns">
+		<div class="flush-columns <?php echo $columnsclass; ?>">
 			<?php
 					global $post;
 					// $fullcontent = ( empty( $fullcontent ) ) ? 'excerpt' :
@@ -95,8 +96,7 @@ do_action( 'hootkit_content_blocks_wrap', 'posts', ( ( !isset( $instance ) ) ? a
 								} else {
 									$img_size = $columns;
 								}
-								$default_img_size = apply_filters( 'hootkit_nohoot_content_posts_block_imgsize', ( ( $style != 'style4' ) ? 'full' : 'thumbnail' ), $columns, $style );
-								$img_size = hootkit_thumbnail_size( 'column-1-' . $img_size, NULL, $default_img_size );
+								$img_size = hoot_thumbnail_size( 'column-1-' . $img_size );
 								$img_size = apply_filters( 'hootkit_content_posts_block_imgsize', $img_size, $columns, $style );
 								$visual = 1;
 							}
@@ -126,7 +126,7 @@ do_action( 'hootkit_content_blocks_wrap', 'posts', ( ( !isset( $instance ) ) ? a
 										<div class="content-block-visual content-block-image">
 											<?php echo $linktag;
 											$jplazyclass = ( $style == 'style5' ) ? 'skip-lazy' : '';
-											hootkit_post_thumbnail( "content-block-img {$jplazyclass}", $img_size, false, '', NULL, $default_img_size );
+											hoot_post_thumbnail( "content-block-img {$jplazyclass}", $img_size );
 											echo $linktagend; ?>
 										</div>
 									<?php endif; ?>
@@ -184,6 +184,12 @@ do_action( 'hootkit_content_blocks_wrap', 'posts', ( ( !isset( $instance ) ) ? a
 										}
 										?>
 									</div>
+
+									<?php if ( 'style5' == $style && hootkit()->supports( 'content-blocks-style5-nojs' ) ) :
+										echo '<div class="content-block-content-clone">' . '<h4 class="content-block-title">' . $linktag;
+										the_title();
+										echo $linktagend . '</h4>' . '</div>';
+									endif; ?>
 
 								</div>
 								<?php

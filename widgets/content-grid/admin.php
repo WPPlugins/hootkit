@@ -17,15 +17,15 @@ class HootKit_Content_Grid_Widget extends HK_Widget {
 
 	function __construct() {
 
-		$settings['id'] = 'hootkit-content-grid';
-		$settings['name'] = hootkit()->get_string('content-grid');
+		$id = 'content-grid';
+
+		$settings['id'] = "hootkit-{$id}";
+		$settings['name'] = hootkit()->get_string( $id );
 		$settings['widget_options'] = array(
 			'description'	=> __( 'Display Content in a Grid', 'hootkit' ),
-			// 'classname'		=> 'hoot-content-grid-widget', // CSS class applied to frontend widget container via 'before_widget' arg
 		);
 		$settings['control_options'] = array();
 		$settings['form_options'] = array(
-			//'name' => can be empty or false to hide the name
 			'title' => array(
 				'name'		=> __( 'Title (Optional)', 'hootkit' ),
 				'type'		=> 'text',
@@ -242,7 +242,7 @@ class HootKit_Content_Grid_Widget extends HK_Widget {
 			),
 		);
 
-		if ( !in_array( 'widget-subtitle', hootkit()->get_config( 'supports' ) ) ) {
+		if ( ! hootkit()->supports( 'widget-subtitle' ) ) {
 			unset( $settings['form_options']['subtitle'] );
 		}
 

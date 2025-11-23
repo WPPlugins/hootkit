@@ -40,15 +40,14 @@ function hootkit_content_grid_displayunit( $box, $gridcount, $factor, $columns, 
 
 	/* Image */
 	$image = intval( $image );
-	// $img_size = hootkit_thumbnail_size( "column-{$factor}-{$columns}" );
+	// $img_size = hoot_thumbnail_size( "column-{$factor}-{$columns}" );
 	$img_size = 'hoot-large-thumb'; // hoot-preview-large -> blurry image when eg. 1035x425
 	$img_size = apply_filters( 'hootkit_gridwidget_imgsize', $img_size, 'content-grid', $gridcount, $factor, $columns );
-	$default_img_size = apply_filters( 'hoot_notheme_gridwidget_imgsize', ( ( $factor == 2 ) ? 'full' : 'thumbnail' ), 'content-grid', $gridcount, $factor, $columns );
-	$thumbnail_size = hootkit_thumbnail_size( $img_size, NULL, $default_img_size );
+	$thumbnail_size = hoot_thumbnail_size( $img_size );
 	$img_src = ( $image ) ? wp_get_attachment_image_src( $image, $thumbnail_size ) : array();
 	$thumbnail_url = ( !empty( $img_src[0] ) ) ? $img_src[0] : '';
 
-		if ( $thumbnail_url ) $coverimg_attr['style'] .= "background-image:url(" . esc_url($thumbnail_url) . ");";
+		if ( $thumbnail_url ) $coverimg_attr['style'] .= ( hootkit()->supports( 'imgbg-cssvars' ) ? "--hkimgbg:" : "background-image:" ) . "url(" . esc_url($thumbnail_url) . ");";
 		if ( $gridunit_height ) $coverimg_attr['style'] .= 'height:' . esc_attr( $gridunit_height * $factor ) . 'px;';
 		$coverimg_attr['class'] = 'coverimage-wrap hk-gridunit-image';
 

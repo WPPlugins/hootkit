@@ -1,7 +1,7 @@
 <?php
 /**
  * HootKit Misc Module
- * This file is loaded at 'after_setup_theme' hook @priority 95
+ * This file is loaded at after_setup_theme@96
  *
  * @since   2.0.0
  * @package Hootkit
@@ -37,9 +37,9 @@ if ( ! class_exists( '\HootKit\Mods\MiscMods' ) ) :
 			$this->activemiscmods = hootkit()->get_config( 'activemods', 'misc' );
 			if ( !empty( $this->activemiscmods ) ) {
 
-				$modules = hootkit()->get_mods( 'modules' );
 				foreach ( $this->activemiscmods as $miscmod ) {
-					if ( !empty( $modules[$miscmod]['requires'] ) && \is_array( $modules[$miscmod]['requires'] ) && in_array( 'customizer', $modules[$miscmod]['requires'] ) ) {
+					$requires = hootkit()->get_mfmodules( $miscmod, 'requires', false );
+					if ( \is_array( $requires ) && \in_array( 'customizer', $requires ) ) {
 						require_once( hootkit()->dir . 'misc/customizer.php' );
 						break;
 					}
@@ -59,27 +59,26 @@ if ( ! class_exists( '\HootKit\Mods\MiscMods' ) ) :
 		 */
 		private function load_assets() {
 
-			$modules = hootkit()->get_mods( 'modules' );
 			$assets = array();
 			$adminassets = array();
 
 			foreach ( $this->activemiscmods as $miscmod ) {
-				if ( !empty( $modules[$miscmod]['assets'] ) )
-					$assets = array_merge( $assets, $modules[$miscmod]['assets'] );
-				if ( !empty( $modules[$miscmod]['adminassets'] ) )
-					$adminassets = array_merge( $adminassets, $modules[$miscmod]['adminassets'] );
+				$modassets = hootkit()->get_mfmodules( $miscmod, 'assets', false );
+				if ( \is_array( $modassets ) )
+					$assets = array_merge( $assets, $modassets );
+				$modassets = hootkit()->get_mfmodules( $miscmod, 'adminassets', false );
+				if ( \is_array( $modassets ) )
+					$adminassets = array_merge( $adminassets, $modassets );
 			}
 
 			/* Frontend */
 			foreach ( $assets as $asset )
 				Helper_Assets::add_asset( $asset );
-			if( ! hootkit()->get_config( 'theme_css' ) )
-				Helper_Assets::add_asset( hootkit()->slug );
 			Helper_Assets::add_asset( 'miscmods' );
 			add_action( 'wp_enqueue_scripts', array( $this, 'localize_script' ), 11 );
 
 			/* Admin */
-			// @todo: load font-awesome in customizer (example: Helper_Mods::$mods['fly-cart'] )
+			// @todo: load font-awesome in customizer (example: Manifest::$mods['fly-cart'] )
 			$hooks = array();
 			foreach ( $adminassets as $adminasset )
 				Helper_Assets::add_adminasset( $adminasset, $hooks );

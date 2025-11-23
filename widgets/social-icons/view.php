@@ -9,7 +9,7 @@ $subtitle = ( !empty( $subtitle ) ) ? $subtitle : '';
 
 <div class="social-icons-widget <?php
 	echo 'social-icons-' . esc_attr( $size );
-	if ( in_array( 'social-icons-altcolor', hootkit()->get_config( 'supports' ) ) && !empty( $altcolor ) )
+	if ( hootkit()->supports( 'social-icons-altcolor' ) && !empty( $altcolor ) )
 		echo ' social-icons-style' . esc_attr( $altcolor );
 	?>"><?php
 
@@ -23,7 +23,7 @@ $subtitle = ( !empty( $subtitle ) ) ? $subtitle : '';
 	$titlemarkup .= ( !empty( $subtitle ) ) ? '<div class="widget-subtitle hoot-subtitle">' . $subtitle . '</div>' : '';
 	echo do_shortcode( wp_kses_post( apply_filters( 'hootkit_widget_title', $titlemarkup, 'social-icons', $title, $before_title, $after_title, $subtitle ) ) );
 
-	if ( in_array( 'social-icons-align', hootkit()->get_config( 'supports' ) ) && !empty( $align ) )
+	if ( hootkit()->supports( 'social-icons-align' ) && !empty( $align ) )
 		echo '<div class="social-icons-align social-icons-align' . esc_attr( $align ) . '">';
 
 	$counter = 1;
@@ -50,7 +50,7 @@ $subtitle = ( !empty( $subtitle ) ) ? $subtitle : '';
 		endif;
 	endforeach;
 
-	if ( in_array( 'social-icons-align', hootkit()->get_config( 'supports' ) ) && !empty( $align ) )
+	if ( hootkit()->supports( 'social-icons-align' ) && !empty( $align ) )
 		echo '</div>';
 	?>
 </div>

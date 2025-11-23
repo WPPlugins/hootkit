@@ -68,7 +68,6 @@ jQuery(document).ready(function($) {
 			$form = $('#hootkit-settings'),
 			$feedback = $('#hkfeedback'),
 			formvalues = $form.serialize();
-		// console.log($form.serialize()); console.log($form.serializeArray()); return;
 
 		if ( $submit.is('.disabled') )
 			return;
@@ -105,5 +104,16 @@ jQuery(document).ready(function($) {
 	function feedback( $feedback, context, string ) {
 		$feedback.html( string ).removeClass('hkfberror hkfbsuccess').addClass('hkfb'+context).fadeIn().delay(1500).fadeOut();
 	}
+
+	/*** Admin Footer ***/
+
+	$('.hootkit-rateus').click( function(e){
+		e.preventDefault();
+		var url      = $(this).attr('href') ,
+			doneText = $(this).data('rated');
+		window.open( url, '_blank' );
+		$('#footer-left').text( doneText );
+		$.post( hootkitSettingsData.ajaxfooterurl );
+	});
 
 });
