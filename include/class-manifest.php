@@ -83,7 +83,8 @@ if ( ! class_exists( '\HootKit\Inc\Manifest' ) ) :
 					'list-evenspacecol',
 					'cbox-evenspacecol',
 					'imgbg-cssvars',
-					'content-blocks-style5-nojs',
+					'content-blocks-emptyblocks', 'content-blocks-style5-nojs',
+					'linktarget', 'vcard-imgstyles',
 				),
 				'dashboard' => array( 'dashmenu' => '', 'aboutfilter' => '', 'tabfilter' => '', 'tabaction' => '', 'settings' => '', 'code' => '', 'tools' => '', 'import' => '', 'import_id' => '' ),
 
@@ -322,6 +323,10 @@ if ( ! class_exists( '\HootKit\Inc\Manifest' ) ) :
 						// 'adminassets' => array( 'font-awesome' ), // @todo: load font-awesome in customizer
 					),
 					'classic-widgets' => array(
+						'types'       => array( 'misc' ),
+						'displaysets' => array( 'misc' ),
+					),
+					'widgets-as-sc' => array(
 						'types'       => array( 'misc' ),
 						'displaysets' => array( 'misc' ),
 					),

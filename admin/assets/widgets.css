@@ -11,9 +11,19 @@
 .hoot-widget-form { }
 .hoot-widget-form-help { font-size: 0.9em; margin: 1em 0; color: #999999; font-style: italic; background: #fafafa; border: solid 1px #e5e5e5; border-radius: 2px; padding: 0.5em 1em; }
 .hoot-widget-field { clear: both; margin: 1.3em 0; line-height: 1.5; }
+.hoot-widget-field.hoot-div-ve0 { margin-top: -1.3em; }
 ul.hoot-widget-list { margin-top: 0.5em; margin-bottom: 0; }
 /*.hoot-widget-field-description { clear: both; }*/
 .widgetid {}
+
+/*** Widgets as Shortcodes ***/
+.hootkit-widgetsc { background: #eee; padding: 7px 7px 10px; margin: 1em -0.5em; border: solid 1px #ccc; text-align: center; }
+.widgetscnotice, .widgetsccopied { color: #0073aa; margin: 0 0 7px; }
+.hootkit-widgetsc          .widgetscnotice { display: block; }
+.hootkit-widgetsc          .widgetsccopied { display: none; }
+.hootkit-widgetsc.hkcopied .widgetscnotice { display: none; }
+.hootkit-widgetsc.hkcopied .widgetsccopied { display: block; }
+.hootkit-widgetsc .widgetsccode { border: solid 1px #ccc; cursor: pointer; }
 
 /*** Separator ***/
 .hoot-widget-field-separator { height: 1px; width: 100%; display: block; clear: both; border-top: solid 1px #ccc; margin: 1.5em 0; }

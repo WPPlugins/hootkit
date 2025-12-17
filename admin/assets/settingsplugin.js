@@ -34,10 +34,18 @@ jQuery(document).ready(function($) {
 		$form = $('#hootkit-settings'),
 		initRefreshVals = $form.find('[data-refreshadmin]').serialize(); // snapshot of controls that require refresh
 
+	var $widgetssc = $('.hk-mod-widgets-as-sc');
 	$('#hootkit-settings .bettertoggle').click( function(e){
 		var origText =    ( hootkitSettingsData && hootkitSettingsData.strings && hootkitSettingsData.strings.default ) || 'Save Changes';
 		$submit.removeClass('disabled hootkit-ok hootkit-notok').text( origText );
-		$(this).siblings('input[type=checkbox]').click();
+		var $input = $(this).siblings('input[type=checkbox]');
+		$input.click();
+		if ( $input.val() === 'classic-widgets' ) {
+			if ( $input.is(':checked') )
+				$widgetssc.removeClass('hk-mod-inactive').find('input[type="checkbox"]').prop('checked', true);
+			else
+				$widgetssc.addClass('hk-mod-inactive').find('input[type="checkbox"]').prop('checked', false);
+		}
 	});
 
 	$submit.click( function(e){

@@ -54,8 +54,17 @@ jQuery(document).ready(function($) {
 
 	/*** Module Toggle ***/
 
+	var $widgetssc = $('.hk-mod-widgets-as-sc');
 	$('.hk-toggle').click( function(e){
-		$(this).siblings('input[type=checkbox]').click();
+		var $input = $(this).siblings('input[type=checkbox]');
+		$input.click();
+		if ( $input.val() === 'classic-widgets' ) {
+			if ( $input.is(':checked') ) {
+				$widgetssc.removeClass('hk-mod-inactive').find('input[type="checkbox"]').prop('checked', true);
+			} else {
+				$widgetssc.addClass('hk-mod-inactive').find('input[type="checkbox"]').prop('checked', false);
+			}
+		}
 		dirtyvalues = true;
 	});
 

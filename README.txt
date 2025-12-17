@@ -4,7 +4,7 @@ Tags: widgets, wphoot, demo content, slider
 Requires at least: 6.0
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 3.0.0
+Stable tag: 3.0.1
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.en.html
 
@@ -46,6 +46,12 @@ HootKit is a companion plugin for wpHoot themes. Please make sure your theme is 
 This plugin is released under a GPL license.
 
 == Changelog ==
+
+= 3.0.1 =
+* Widgets as Shortcode misc module
+* Fix bug in Content Grid widget - First post as standard size
+* 'Open in new tab' option for multiple widgets
+* Postcarousel widget - allow 'hootkit_carousel_titleascaption' filter
 
 = 3.0.0 =
 * Refactored code

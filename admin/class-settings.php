@@ -529,14 +529,19 @@ if ( ! class_exists( '\HootKit\Admin\Settings' ) ) :
 			$bettertogglebox = $bettertoggle ? 'bettertogglebox' : 'hk-toggle-box';
 			$bettertoggle = $bettertoggle ? 'bettertoggle' : 'hk-toggle';
 
-			foreach ( $modsarray as $modslug ) { ?>
+			foreach ( $modsarray as $modslug ) {
+				$widgetsc = $modslug === 'widgets-as-sc' ? true : false;
+				$widgetscavail = $widgetsc ? \in_array( 'classic-widgets', $activemods[ $modtype ] ) : false;
+				?>
 				<div class="hk-module<?php
+						if ( $widgetsc && ! $widgetscavail ) echo ' hk-mod-inactive';
 						echo ' hk-mod-' . esc_attr( $modslug );
 						if ( !empty( $modules[ $modslug ]['requires'] ) && \in_array( 'woocommerce', $modules[ $modslug ]['requires'] ) ) echo ' hk-wcmod';
 						if ( !empty( $modules[ $modslug ]['displaysets'] ) )
 							foreach ( $modules[ $modslug ]['displaysets'] as $dset )
 								echo ' hk-set-' . esc_attr( $dset );
 						?> hk-set-all">
+					<?php if ( $widgetsc ) { echo '<div class="hk-modhover-msg">' . esc_html__( 'This module requires Classic Widgets to be active.', 'hootkit' ) . '</div>'; } ?>
 					<div class="hk-mod-name"><?php
 						$label = hootkit()->get_string( $modslug );
 						$desc = '';

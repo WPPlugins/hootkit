@@ -107,7 +107,7 @@ do_action( 'hootkit_content_blocks_wrap', 'custom', ( ( !isset( $instance ) ) ? 
 
 				// Set URL
 				if ( !empty( $box['url'] ) ) {
-					$linktag = '<a href="' . esc_url( $box['url'] ) . '" ' . hoot_get_attr( 'content-block-link', ( ( !isset( $instance ) ) ? array() : $instance ) ) . '>';
+					$linktag = '<a href="' . esc_url( $box['url'] ) . '" ' . hoot_get_attr( 'content-block-link', ( ( !isset( $instance ) ) ? array() : $instance ) ) . ( !empty( $box['target'] ) ? ' target="_blank"' : '' ) . '>';
 					$linktagend = '</a>';
 
 					if ( !empty( $box['link'] ) ) {
@@ -204,7 +204,16 @@ do_action( 'hootkit_content_blocks_wrap', 'custom', ( ( !isset( $instance ) ) ? 
 
 			endforeach;
 
-			if ( !$clearfix ) echo '</div>';
+			if ( !$clearfix ) {
+				if ( hootkit()->supports( 'content-blocks-emptyblocks' ) ) {
+					for ( $i=1; $i <= $columns; $i++ ) { 
+						if ( $column > $columns ) break;
+						?><div class="content-block-column content-block-column-empty <?php echo sanitize_html_class( "hcolumn-1-{$columns}" ); ?> <?php echo sanitize_html_class( "content-block-{$style}" ); ?> visual-none"></div><?php
+						$column++;
+					}
+				}
+				echo '</div>';
+			}
 			?>
 		</div>
 

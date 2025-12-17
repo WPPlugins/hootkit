@@ -282,4 +282,63 @@
 		$widget.find('.hoot-widget-form').hootSetupWidget();
 	});
 
+
+	/*** Widgets as Shortcodes ***/
+
+	$.fn.hootkitSC = function() {
+		return this.each( function(i, el) {
+			var $self       = $(el),
+				sidebarID   = $self.closest('.widgets-holder-wrap').find('.sidebar-name').parent().attr('id'),
+				widgetID    = $self.find('input.widget-id').val(),
+				is_instance = widgetID.indexOf("__i__") > -1;
+
+			// Skip if not hootkit shortcode sidebar (also skips available-widgets and wp_inactive_widgets)
+			if ( sidebarID !== 'hootkit-widgets-sc' ) {
+				// dragged from HK-SC-sidebar to non HK-SC-sidebar
+				if ( $self.data('hootkit-sc') === true ) {
+					$self.data('hootkit-sc', false);
+					$self.find('.widget-inside .hootkit-widgetsc').remove();
+				}
+				return true;
+			}
+			// Skip if already set up
+			if ( $self.data('hootkit-sc') === true ) return true;
+			$self.find('.widget-inside .hootkit-widgetsc').remove();
+			var codeMsg = is_instance ? '<code>Save the widget to generate shortcode</code>' : '<code class="widgetsccode">[hootkitwidget id="'+widgetID+'"]</code>';
+			$self.find('.widget-inside').prepend('<div class="hootkit-widgetsc"><div class="widgetscnotice">Add this shortcode to display widget</div><div class="widgetsccopied">Copied to clipboard.</div>' + codeMsg + '</div>');
+
+			// All done - set data only once the widget is saved (not on instance creation)
+			if ( ! is_instance ) {
+				$self.trigger('hootkitsc').data('hootkit-sc', true);
+			}
+		});
+
+	};
+
+	if ( $('body').hasClass('widgets-php') && $('#hootkit-widgets-sc').length > 0 ) {
+		$('body.widgets-php:not(.block-editor-page) .widget').hootkitSC();
+		$(document).on( 'widget-added widget-updated', function ( event, $widget ) {
+			$widget.hootkitSC();
+		});
+		$('.widgets-sortables').on('sortstop', function (event, ui) {
+			var $widget = ui.item;
+			$widget.hootkitSC();
+		});
+		$(document).on('click', '.hootkit-widgetsc', function () {
+			var $container = $(this),
+				code = $container.find('code.widgetsccode')[0];
+			if (!code) return;
+			var range = document.createRange();
+			range.selectNodeContents(code);
+			var sel = window.getSelection();
+			sel.removeAllRanges();
+			sel.addRange(range);
+			var text = code.textContent;
+			navigator.clipboard.writeText(text).then(function () {
+				$container.addClass('hkcopied');
+				setTimeout(() => { $container.removeClass('hkcopied'); }, 3000);
+			});
+		});
+	}
+
 }(jQuery));

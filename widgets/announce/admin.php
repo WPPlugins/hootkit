@@ -75,6 +75,11 @@ class HootKit_Announce_Widget extends HK_Widget {
 				'type'		=> 'text',
 				'sanitize'	=> 'url',
 			),
+			'target' => array(
+				'name'		=> __( 'Open Link In New Window', 'hootkit' ),
+				'type'		=> 'checkbox',
+				'boxdivi'	=> 'div-ve0',
+			),
 			'customcss' => array(
 				'name'		=> __( 'Widget Options', 'hootkit' ),
 				'type'		=> 'collapse',

@@ -148,6 +148,7 @@ if ( ! class_exists( '\HootKit\Inc\Strings' ) ) :
 				'shortcode-timer'         => __( 'Timer (shortcode)',          'hootkit' ),
 				'fly-cart'                => __( 'Offscreen WooCommerce Cart', 'hootkit' ),
 				'classic-widgets'         => __( 'Classic Widgets',            'hootkit' ),
+				'widgets-as-sc'           => __( 'Widgets as Shortcodes',      'hootkit' ),
 
 			) );
 		}

@@ -69,6 +69,11 @@ class HootKit_CTA_Widget extends HK_Widget {
 				'type'		=> 'text',
 				'sanitize'	=> 'url',
 			),
+			'target' => array(
+				'name'		=> __( 'Open Link In New Window', 'hootkit' ),
+				'type'		=> 'checkbox',
+				'boxdivi'	=> 'div-ve0',
+			),
 			'align' => array(
 				'name'		=> __( 'Alignment', 'hootkit' ),
 				'type'		=> 'select',

@@ -45,19 +45,15 @@
   width: calc(33.2% - 20px);
   box-sizing: border-box;
   border: solid 1px #d6e1e8;
-  -ms-box-orient: horizontal;
-  display: -moz-flex;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  align-items: center;
 }
 
 div.hootkitimp_idx-ss {
   width: 100%;
-  flex-grow: 1;
   min-height: 50px;
   position: relative;
+  padding-bottom: 50px;
+  height: 100%;
+  box-sizing: border-box;
 }
 div.hootkitimp_idx-ss img {
   max-width: 480px;
@@ -110,9 +106,10 @@ div.hootkitimp_idx-ss:hover .hootkitimp_idx-previewlink {
   justify-content: center;
   align-items: center;
   font-size: 30px;
-  font-weight: 800;
+  font-weight: 600;
   text-transform: uppercase;
-  color: #aaa;
+  color: #cfcfcf;
+  text-shadow: 1px 1px 1px #ffffff, -1px -1px 1px #8f8f8f;
 }
 
 .hootkitimp_idx-foot {
@@ -124,8 +121,11 @@ div.hootkitimp_idx-ss:hover .hootkitimp_idx-previewlink {
   width: 100%;
   box-sizing: border-box;
   padding: 10px;
-  background: rgba(0, 0, 0, 0.02);
   border-top: solid 1px #d6e1e8;
+  position: absolute;
+  bottom: 0;
+  background: #fafafa;
+  min-height: 50px;
 }
 .hootkitimp_idx-foot .hootkitimp_idx-btn {
   background: #fff;

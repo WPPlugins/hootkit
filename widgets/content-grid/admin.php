@@ -86,6 +86,11 @@ class HootKit_Content_Grid_Widget extends HK_Widget {
 						'type'		=> 'text',
 						'sanitize'	=> 'url',
 					),
+					'target' => array(
+						'name'		=> __( 'Open Link In New Window', 'hootkit' ),
+						'type'		=> 'checkbox',
+						'boxdivi'	=> 'div-ve0',
+					),
 					'caption_bg' => array(
 						'name'		=> __( 'Text Styling', 'hootkit' ),
 						'type'		=> 'select',
@@ -149,6 +154,11 @@ class HootKit_Content_Grid_Widget extends HK_Widget {
 						'sanitize'	=> 'url',
 						'settings'	=> array( 'size' => 16 ),
 					),
+					'target1' => array(
+						'name'		=> __( 'Open Link 1 In New Window', 'hootkit' ),
+						'type'		=> 'checkbox',
+						'boxdivi'	=> 'div-ve0',
+					),
 					'buttoncolor1' => array(
 						'name'		=> sprintf( __( 'Button %1$s Color', 'hootkit' ), '1' ),
 						'type'		=> 'color',
@@ -167,6 +177,11 @@ class HootKit_Content_Grid_Widget extends HK_Widget {
 						'type'		=> 'text',
 						'sanitize'	=> 'url',
 						'settings'	=> array( 'size' => 16 ),
+					),
+					'target2' => array(
+						'name'		=> __( 'Open Link 2 In New Window', 'hootkit' ),
+						'type'		=> 'checkbox',
+						'boxdivi'	=> 'div-ve0',
 					),
 					'buttoncolor2' => array(
 						'name'		=> sprintf( __( 'Button %1$s Color', 'hootkit' ), '2' ),

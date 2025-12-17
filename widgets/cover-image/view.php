@@ -12,15 +12,18 @@ $firstimage = array(
 	'content_subtitle'   => !empty( $content_subtitle )   ? $content_subtitle : '',
 	'content'            => !empty( $content )            ? $content : '',
 	'url'                => !empty( $url )                ? $url : '',
+	'target'             => !empty( $target )             ? $target : '',
 	'caption_bg'         => !empty( $caption_bg )         ? $caption_bg : '',
 	'caption_align'      => !empty( $caption_align )      ? $caption_align : '',
 	'caption_align_dist' => !empty( $caption_align_dist ) ? $caption_align_dist : '',
 	'button1'            => !empty( $button1 )            ? $button1 : '',
 	'buttonurl1'         => !empty( $buttonurl1 )         ? $buttonurl1 : '',
+	'target1'            => !empty( $target1 )            ? $target1 : '',
 	'buttoncolor1'       => !empty( $buttoncolor1 )       ? $buttoncolor1 : '',
 	'buttonfont1'        => !empty( $buttonfont1 )        ? $buttonfont1 : '',
 	'button2'            => !empty( $button2 )            ? $button2 : '',
 	'buttonurl2'         => !empty( $buttonurl2 )         ? $buttonurl2 : '',
+	'target2'            => !empty( $target2 )            ? $target2 : '',
 	'buttoncolor2'       => !empty( $buttoncolor2 )       ? $buttoncolor2 : '',
 	'buttonfont2'        => !empty( $buttonfont2 )        ? $buttonfont2 : '',
 );
@@ -50,7 +53,7 @@ function hootkit_coverimage_displayunit( $box, $height ){
 
 		?><div <?php echo hoot_get_attr( 'coverimage-wrap', 'coverimage', $coverimg_attr ) ?>><?php
 
-			if ( !empty( $url ) ) echo '<a href="' . esc_url( $url ) . '" ' . hoot_get_attr( 'coverimage-link', ( ( !isset( $instance ) ) ? array() : $instance ) ) . '></a>';
+			if ( !empty( $url ) ) echo '<a href="' . esc_url( $url ) . '" ' . hoot_get_attr( 'coverimage-link', ( ( !isset( $instance ) ) ? array() : $instance ) ) . ( !empty( $target ) ? ' target="_blank"' : '' ) . '></a>';
 			if ( empty( $height ) ) echo '<div class="coverimage-fullimg"><img src=" ' . esc_url( $img_src[0] ) . '"></div>';
 
 			/* Display Content */
@@ -96,7 +99,7 @@ function hootkit_coverimage_displayunit( $box, $height ){
 								}
 								$buttonattr['class'] = 'coverimage-button button button-small';
 								$buttonattr['data-button'] = $b;
-								echo '<a href="' . esc_url( ${"buttonurl{$b}"} ) .'" ' . hoot_get_attr( 'coverimage-button', $box, $buttonattr ) . '>';
+								echo '<a href="' . esc_url( ${"buttonurl{$b}"} ) .'" ' . hoot_get_attr( 'coverimage-button', $box, $buttonattr ) . ( !empty( ${"target{$b}"} ) ? ' target="_blank"' : '' ) . '>';
 									echo esc_html( ${"button{$b}"} );
 								echo '</a>';
 							} }

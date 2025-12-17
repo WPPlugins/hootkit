@@ -86,6 +86,7 @@ if ( $slidesubtitles )
 				'caption_bg' => 'dark-on-light',
 				'button'     => '',
 				'url'        => '',
+				'target'     => '',
 			) );
 			$slide['image'] = intval( $slide['image'] );
 
@@ -101,7 +102,7 @@ if ( $slidesubtitles )
 
 					<?php
 					if ( !empty( $slide['url'] ) && empty( $slide['button'] ) )
-						echo '<a href="' . esc_url( $slide['url'] ) . '" ' . hoot_get_attr( 'hootkitslide-link', ( ( !isset( $instance ) ) ? array() : $instance ) ) . '>';
+						echo '<a href="' . esc_url( $slide['url'] ) . '" ' . hoot_get_attr( 'hootkitslide-link', ( ( !isset( $instance ) ) ? array() : $instance ) ) . ( !empty( $slide['target'] ) ? ' target="_blank"' : '' ) . '>';
 
 					$img_size = apply_filters( 'hootkitslide_imgsize', 'full' );
 					echo wp_get_attachment_image( $slide['image'], $img_size, '', array( 'class' => "hootkitslide-img attachment-{$img_size} size-{$img_size} skip-lazy", 'itemprop' => 'image' ) );
@@ -134,7 +135,7 @@ if ( $slidesubtitles )
 
 							if ( $hasbutton ) :
 								?>
-								<a href="<?php echo esc_url( $slide['url'] ) ?>" <?php hoot_attr( 'hootkitslide-button', ( ( !isset( $instance ) ) ? array() : $instance ), 'button button-small' ); ?>>
+								<a href="<?php echo esc_url( $slide['url'] ) ?>" <?php hoot_attr( 'hootkitslide-button', ( ( !isset( $instance ) ) ? array() : $instance ), 'button button-small' ); echo ( !empty( $slide['target'] ) ? ' target="_blank"' : '' ); ?>>
 									<?php echo esc_html( $slide['button'] ) ?>
 								</a>
 								<?php

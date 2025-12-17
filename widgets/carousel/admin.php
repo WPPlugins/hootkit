@@ -113,6 +113,11 @@ class HootKit_Slider_Carousel_Widget extends HK_Widget {
 						'type'		=> 'text',
 						'sanitize'	=> 'url',
 					),
+					'target' => array(
+						'name'		=> __( 'Open Link In New Window', 'hootkit' ),
+						'type'		=> 'checkbox',
+						'boxdivi'	=> 'div-ve0',
+					),
 				),
 			),
 			'customcss' => array(
@@ -148,6 +153,9 @@ class HootKit_Slider_Carousel_Widget extends HK_Widget {
 
 		if ( ! hootkit()->supports( 'slider-subtitles' ) ) {
 			unset( $settings['form_options']['slides']['fields']['subtitle'] );
+		}
+		if ( ! hootkit()->supports( 'linktarget' ) ) {
+			unset( $settings['form_options']['slides']['fields']['target'] );
 		}
 
 		$settings = apply_filters( 'hootkit_slider_carousel_widget_settings', $settings );

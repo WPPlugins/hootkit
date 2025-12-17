@@ -288,7 +288,11 @@ abstract class HK_Widget extends WP_Widget {
 	function render_field( $id, $field, $value, $repeater = array() ){
 		extract( $field, EXTR_SKIP );
 
-		?><div class="hoot-widget-field hoot-widget-field-type-<?php echo ( strlen( $type ) < 15 ) ? sanitize_html_class( $type ) : 'custom' ?> hoot-widget-field-<?php echo sanitize_html_class( $id ) ?>"><?php
+		if ( $field === 'checkbox' ) {
+			var_dump($field);
+		}
+
+		?><div class="hoot-widget-field hoot-widget-field-type-<?php echo ( strlen( $type ) < 15 ) ? sanitize_html_class( $type ) : 'custom' ?> hoot-widget-field-<?php echo sanitize_html_class( $id ) ?> <?php if ( !empty( $boxdivi ) ) echo 'hoot-' . sanitize_html_class( $boxdivi ); ?>"><?php
 
 			if ( !empty( $name ) && $type != 'checkbox' && $type != 'separator' && $type != 'group' && $type != 'collapse' ) { ?>
 				<label for="<?php echo $this->hoot_get_field_id( $id, $repeater ) ?>"><?php echo $name ?>:</label>

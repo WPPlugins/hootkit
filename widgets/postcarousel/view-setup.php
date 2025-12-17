@@ -76,6 +76,11 @@ foreach ( $slider_posts_query as $post ) :
 	// $slider[$key]['button']     = ( function_exists( 'hoot_get_mod' ) ) ? hoot_get_mod('read_more') : __( 'Know More', 'hootkit' );
 	$slider[$key]['url']        = esc_url( get_permalink( $post->ID ) );
 	$slider[$key]['title']      = '<a href="' . $slider[$key]['url'] . '">' . $slider[$key]['rawtitle'] . '</a>';
+	$titleascaption = apply_filters( 'hootkit_carousel_titleascaption', true );
+	if ( $titleascaption && empty( $slider[$key]['caption'] ) ) {
+		$slider[$key]['caption'] = $slider[$key]['title'];
+		unset( $slider[$key]['title'] );
+	}
 endforeach;
 wp_reset_postdata();
 

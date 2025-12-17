@@ -53,7 +53,7 @@ function hootkit_content_grid_displayunit( $box, $gridcount, $factor, $columns, 
 
 		?><div <?php echo hoot_get_attr( 'coverimage-wrap', 'content-grid', $coverimg_attr ) ?>><?php
 
-			if ( !empty( $url ) ) echo '<a href="' . esc_url( $url ) . '" ' . hoot_get_attr( 'content-grid-link', ( ( !isset( $instance ) ) ? array() : $instance ), 'hk-gridunit-imglink' ) . '></a>';
+			if ( !empty( $url ) ) echo '<a href="' . esc_url( $url ) . '" ' . hoot_get_attr( 'content-grid-link', ( ( !isset( $instance ) ) ? array() : $instance ), 'hk-gridunit-imglink' ) . ( !empty( $target ) ? ' target="_blank"' : '' ) . '></a>';
 			if ( empty( $height ) ) echo '<div class="coverimage-fullimg"><img src=" ' . esc_url( $img_src[0] ) . '"></div>';
 
 			/* Display Content */
@@ -99,7 +99,7 @@ function hootkit_content_grid_displayunit( $box, $gridcount, $factor, $columns, 
 								}
 								$buttonattr['class'] = 'coverimage-button button button-small';
 								$buttonattr['data-button'] = $b;
-								echo '<a href="' . esc_url( ${"buttonurl{$b}"} ) .'" ' . hoot_get_attr( 'content-grid-button', $box, $buttonattr ) . '>';
+								echo '<a href="' . esc_url( ${"buttonurl{$b}"} ) .'" ' . hoot_get_attr( 'content-grid-button', $box, $buttonattr ) . ( !empty( ${"target{$b}"} ) ? ' target="_blank"' : '' ) . '>';
 									echo esc_html( ${"button{$b}"} );
 								echo '</a>';
 							} }
@@ -143,7 +143,7 @@ do_action( 'hootkit_gridwidget_wrap', 'content-grid', ( ( !isset( $instance ) ) 
 		$gridcount = 1;
 
 		/* First Grid Unit */
-		$factor = ( $columns == 1 || !empty( $firstpost['standard'] ) ) ? '1' : '2';
+		$factor = ( $columns == 1 || !empty( $firstgrid['standard'] ) ) ? '1' : '2';
 		$display_factor = $factor === '2' ? ( $firstgridbig_1x2 ? '1' : '2' ) : $factor;
 		$gridunit_attr = array();
 		$gridunit_attr['class'] = "hk-gridunit hcolumn-{$display_factor}-{$columns} hk-gridunit-size{$factor}";
