@@ -42,6 +42,7 @@ $notegreen: #00a32a;     // used $$HKITIMP
 			.hootkitimp-backtomulti {}
 		.hootimp-content {}
 			.hootkitimp-single-notice {}
+			.hootkitimp-single-warning {}
 
 // Index
 .hootkitimp_idx {
@@ -122,6 +123,14 @@ div.hootkitimp_idx-ss {
 	h5 { margin: 0; font-size: 1.3em; text-transform: uppercase; }
 	p { font-size: inherit; margin: 1em 0 1.2em; }
 	.button { font-size: inherit; }
+}
+.hootkitimp-single-warning {
+	padding: 12px 17px;
+	margin: 1.4em -10px;
+	border: 1px solid;
+	position: relative;
+	border-color: #ddb9c4;
+	background: #f9f2f4;
 }
 
 

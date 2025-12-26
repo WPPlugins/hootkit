@@ -2,14 +2,14 @@
 /**
  * Plugin Name:       HootKit
  * Description:       HootKit is a great companion plugin for WordPress themes by wpHoot.
- * Version:           3.0.1
+ * Version:           3.0.2
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            wphoot
  * Author URI:        https://wphoot.com/
  * License:           GPLv3 or later
  * License URI:       https://www.gnu.org/licenses/gpl-3.0.en.html
- * Text Domain:       hootkit-text
+ * Text Domain:       hootkit
  * Domain Path:       /languages
  * @package           Hootkit
  */
@@ -63,7 +63,7 @@ if ( ! class_exists( 'HootKit' ) ) :
 		public function __construct() {
 
 			// Plugin Info
-			$this->version         = '3.0.1';
+			$this->version         = '3.0.2';
 			$this->name            = 'HootKit';
 			$this->slug            = 'hootkit';
 			$this->file            = __FILE__;

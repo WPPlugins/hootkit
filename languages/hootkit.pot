@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: HootKit\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-12-04 18:34+0530\n"
+"POT-Creation-Date: 2025-12-18 01:45+0530\n"
 "PO-Revision-Date: 2021-12-04 00:48+0530\n"
 "Last-Translator: wpHoot <admin@wphoot.com>\n"
 "Language-Team: wpHoot <admin@wphoot.com>\n"
@@ -55,7 +55,7 @@ msgstr ""
 msgid "HootKit Modules Settings"
 msgstr ""
 
-#: ../admin/class-settings.php:187 ../misc/import/include/class-admin.php:735
+#: ../admin/class-settings.php:187 ../misc/import/include/class-admin.php:742
 msgid "HootKit"
 msgstr ""
 
@@ -298,130 +298,134 @@ msgstr ""
 msgid "Posts Ticker"
 msgstr ""
 
-#: ../include/class-strings.php:116
-msgid "Announce"
+#: ../include/class-strings.php:115
+msgid "Page Content"
 msgstr ""
 
 #: ../include/class-strings.php:117
-msgid "About/Profile"
+msgid "Announce"
 msgstr ""
 
 #: ../include/class-strings.php:118
-msgid "Call To Action"
+msgid "About/Profile"
 msgstr ""
 
 #: ../include/class-strings.php:119
-msgid "Content Blocks"
+msgid "Call To Action"
 msgstr ""
 
 #: ../include/class-strings.php:120
-msgid "Content Grid"
+msgid "Content Blocks"
 msgstr ""
 
 #: ../include/class-strings.php:121
-msgid "Contact Info"
+msgid "Content Grid"
 msgstr ""
 
 #: ../include/class-strings.php:122
-msgid "Icon List"
+msgid "Contact Info"
 msgstr ""
 
 #: ../include/class-strings.php:123
-msgid "Notice Box"
+msgid "Icon List"
 msgstr ""
 
 #: ../include/class-strings.php:124
-msgid "Number Blocks"
+msgid "Notice Box"
 msgstr ""
 
 #: ../include/class-strings.php:125
-msgid "Tabs"
+msgid "Number Blocks"
 msgstr ""
 
 #: ../include/class-strings.php:126
+msgid "Tabs"
+msgstr ""
+
+#: ../include/class-strings.php:127
 msgid "Toggle"
 msgstr ""
 
-#: ../include/class-strings.php:127 ../widgets/vcards/admin.php:77
+#: ../include/class-strings.php:128 ../widgets/vcards/admin.php:77
 msgid "Vcards"
 msgstr ""
 
-#: ../include/class-strings.php:129 ../widgets/buttons/admin.php:54
+#: ../include/class-strings.php:130 ../widgets/buttons/admin.php:54
 msgid "Buttons"
 msgstr ""
 
-#: ../include/class-strings.php:130 ../widgets/cover-image/admin.php:183
+#: ../include/class-strings.php:131 ../widgets/cover-image/admin.php:183
 msgid "Cover Image"
 msgstr ""
 
-#: ../include/class-strings.php:131 ../widgets/announce/admin.php:30
+#: ../include/class-strings.php:132 ../widgets/announce/admin.php:30
 #: ../widgets/content-blocks/admin.php:111 ../widgets/icon-list/admin.php:38
 #: ../widgets/icon/admin.php:30 ../widgets/notice/admin.php:57
-#: ../widgets/social-icons/admin.php:72 ../widgets/ticker/admin.php:34
+#: ../widgets/social-icons/admin.php:82 ../widgets/ticker/admin.php:34
 msgid "Icon"
 msgstr ""
 
-#: ../include/class-strings.php:132 ../widgets/social-icons/admin.php:69
+#: ../include/class-strings.php:133 ../widgets/social-icons/admin.php:79
 msgid "Social Icons"
 msgstr ""
 
-#: ../include/class-strings.php:134
+#: ../include/class-strings.php:135
 msgid "Products Cart Icon"
 msgstr ""
 
-#: ../include/class-strings.php:135
+#: ../include/class-strings.php:136
 msgid "Products Blocks"
 msgstr ""
 
-#: ../include/class-strings.php:136
+#: ../include/class-strings.php:137
 msgid "Products List"
 msgstr ""
 
-#: ../include/class-strings.php:137
+#: ../include/class-strings.php:138
 msgid "Products Carousel"
 msgstr ""
 
-#: ../include/class-strings.php:138
+#: ../include/class-strings.php:139
 msgid "Products List Carousel"
 msgstr ""
 
-#: ../include/class-strings.php:139
+#: ../include/class-strings.php:140
 msgid "Products Ticker"
 msgstr ""
 
-#: ../include/class-strings.php:140
+#: ../include/class-strings.php:141
 msgid "Products Search"
 msgstr ""
 
-#: ../include/class-strings.php:144
+#: ../include/class-strings.php:145
 msgid "Demo Import"
 msgstr ""
 
-#: ../include/class-strings.php:145 ../misc/code/class-customcode.php:158
+#: ../include/class-strings.php:146 ../misc/code/class-customcode.php:158
 msgid "Custom Code"
 msgstr ""
 
-#: ../include/class-strings.php:146
+#: ../include/class-strings.php:147
 msgid "Tools (Import/Export)"
 msgstr ""
 
-#: ../include/class-strings.php:147
+#: ../include/class-strings.php:148
 msgid "Top Banner"
 msgstr ""
 
-#: ../include/class-strings.php:148
+#: ../include/class-strings.php:149
 msgid "Timer (shortcode)"
 msgstr ""
 
-#: ../include/class-strings.php:149
+#: ../include/class-strings.php:150
 msgid "Offscreen WooCommerce Cart"
 msgstr ""
 
-#: ../include/class-strings.php:150
+#: ../include/class-strings.php:151
 msgid "Classic Widgets"
 msgstr ""
 
-#: ../include/class-strings.php:151
+#: ../include/class-strings.php:152
 msgid "Widgets as Shortcodes"
 msgstr ""
 
@@ -776,7 +780,7 @@ msgid "An unknown error occurred."
 msgstr ""
 
 #: ../misc/import/include/class-admin.php:473
-#: ../misc/import/include/class-admin.php:592
+#: ../misc/import/include/class-admin.php:599
 msgid "Import Demo"
 msgstr ""
 
@@ -788,128 +792,132 @@ msgstr ""
 msgid "Get Premium"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:535
+#: ../misc/import/include/class-admin.php:497
+msgid "You are importig the free version of the demo site. This may not include some of the features and widgets available in premium."
+msgstr ""
+
+#: ../misc/import/include/class-admin.php:542
 msgid "Plugins:"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:536
+#: ../misc/import/include/class-admin.php:543
 msgid "These plugins have been used on the demo site and are required to replicate the demo content."
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:538
+#: ../misc/import/include/class-admin.php:545
 msgid "Active Plugins:"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:544
+#: ../misc/import/include/class-admin.php:551
 msgid "Required Plugins:"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:550
+#: ../misc/import/include/class-admin.php:557
 msgid "Highly Recommended"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:556
+#: ../misc/import/include/class-admin.php:563
 msgid "Optional"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:565
+#: ../misc/import/include/class-admin.php:572
 msgid "Import Content:"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:568
+#: ../misc/import/include/class-admin.php:575
 msgid "Content XML"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:569
+#: ../misc/import/include/class-admin.php:576
 msgid "posts, pages, categories, menus, images etc."
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:572
+#: ../misc/import/include/class-admin.php:579
 msgid "WooCommerce XML"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:573
+#: ../misc/import/include/class-admin.php:580
 msgid "products, categories, shop pages etc."
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:577
+#: ../misc/import/include/class-admin.php:584
 msgid "Customizer DAT"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:578
+#: ../misc/import/include/class-admin.php:585
 msgid "Customizer Settings"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:581
+#: ../misc/import/include/class-admin.php:588
 msgid "Widgets WIE"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:599
+#: ../misc/import/include/class-admin.php:606
 msgid "Importing Demo..."
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:604
+#: ../misc/import/include/class-admin.php:611
 msgid "All Done."
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:609
+#: ../misc/import/include/class-admin.php:616
 #, php-format
 msgid "To edit Settings - %1$sVisit Customizer%2$s"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:613
+#: ../misc/import/include/class-admin.php:620
 #, php-format
 msgid "To edit Widgets - %1$sVisit Widgets screen%2$s"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:617
+#: ../misc/import/include/class-admin.php:624
 #, php-format
 msgid "To see the installed demo content - %1$sView Site%2$s"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:620
 #: ../misc/import/include/class-admin.php:627
+#: ../misc/import/include/class-admin.php:634
 msgid "View Log"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:623
+#: ../misc/import/include/class-admin.php:630
 msgid "Import process finished with errors. Please try again later."
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:709
+#: ../misc/import/include/class-admin.php:716
 msgid "Active"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:712
+#: ../misc/import/include/class-admin.php:719
 msgid "Activate"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:713
-#: ../misc/import/include/class-admin.php:717
+#: ../misc/import/include/class-admin.php:720
+#: ../misc/import/include/class-admin.php:724
 msgid "(Required)"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:716
+#: ../misc/import/include/class-admin.php:723
 msgid "Install"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:740
+#: ../misc/import/include/class-admin.php:747
 msgid "Contact Form 7"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:744
+#: ../misc/import/include/class-admin.php:751
 msgid "Breadcrumb NavXT"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:748
+#: ../misc/import/include/class-admin.php:755
 msgid "Woocommerce - eCommerce Shop"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:753
+#: ../misc/import/include/class-admin.php:760
 msgid "Newsletter"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:758
+#: ../misc/import/include/class-admin.php:765
 msgid "MapPress - Google Maps"
 msgstr ""
 
@@ -998,7 +1006,7 @@ msgid "Plugin installation failed"
 msgstr ""
 
 #: ../misc/import/include/class-importer.php:318
-#: ../misc/import/include/class-importer.php:539
+#: ../misc/import/include/class-importer.php:563
 msgid "Error config data for content"
 msgstr ""
 
@@ -1022,44 +1030,40 @@ msgstr ""
 msgid "HootKit Settings updated"
 msgstr ""
 
-#: ../misc/import/include/class-importer.php:483
+#: ../misc/import/include/class-importer.php:488
 msgid "Error encountered while importing Widgets:"
 msgstr ""
 
-#: ../misc/import/include/class-importer.php:506
+#: ../misc/import/include/class-importer.php:517
 msgid "Unknown error encountered while importing Widgets"
 msgstr ""
 
-#: ../misc/import/include/class-importer.php:545
+#: ../misc/import/include/class-importer.php:575
 msgid "Unknown error with Setup JSON"
 msgstr ""
 
-#: ../misc/import/include/class-importer.php:698
+#: ../misc/import/include/class-importer.php:774
 msgid "Final setup completed"
 msgstr ""
 
-#: ../misc/import/include/demopacks.php:24
-msgid "Lume Base (Free)"
+#: ../misc/import/include/demopacks.php:12
+msgid "(Free)"
 msgstr ""
 
-#: ../misc/import/include/demopacks.php:24
-msgid "Lume Base (Premium)"
+#: ../misc/import/include/demopacks.php:12
+msgid "(Premium)"
 msgstr ""
 
-#: ../misc/import/include/demopacks.php:31
-msgid "Lume Classico (Free)"
+#: ../misc/import/include/demopacks.php:27
+msgid "Lume Base"
 msgstr ""
 
-#: ../misc/import/include/demopacks.php:31
-msgid "Lume Classico (Premium)"
+#: ../misc/import/include/demopacks.php:34
+msgid "Lume Classico"
 msgstr ""
 
-#: ../misc/import/include/demopacks.php:47
-msgid "Booster Base (Free)"
-msgstr ""
-
-#: ../misc/import/include/demopacks.php:47
-msgid "Booster Base (Premium)"
+#: ../misc/import/include/demopacks.php:50
+msgid "Booster Base"
 msgstr ""
 
 #: ../misc/import/include/functions.php:23
@@ -1244,67 +1248,67 @@ msgstr ""
 msgid "Menu item skipped due to invalid menu slug: %s"
 msgstr ""
 
-#: ../misc/import/include/importers/class-wxr-importer.php:1018
+#: ../misc/import/include/importers/class-wxr-importer.php:1027
 msgid "Fetching attachments is not enabled"
 msgstr ""
 
-#: ../misc/import/include/importers/class-wxr-importer.php:1036
+#: ../misc/import/include/importers/class-wxr-importer.php:1045
 msgid "Invalid file type"
 msgstr ""
 
-#: ../misc/import/include/importers/class-wxr-importer.php:1080
+#: ../misc/import/include/importers/class-wxr-importer.php:1089
 msgid "Could not create temporary file."
 msgstr ""
 
-#: ../misc/import/include/importers/class-wxr-importer.php:1102
+#: ../misc/import/include/importers/class-wxr-importer.php:1111
 #, php-format
 msgid "Request failed due to an error: %1$s (%2$s)"
 msgstr ""
 
-#: ../misc/import/include/importers/class-wxr-importer.php:1118
+#: ../misc/import/include/importers/class-wxr-importer.php:1127
 #, php-format
 msgid "Remote server returned the following unexpected result: %1$s (%2$s)"
 msgstr ""
 
-#: ../misc/import/include/importers/class-wxr-importer.php:1130
+#: ../misc/import/include/importers/class-wxr-importer.php:1139
 msgid "Remote server did not respond"
 msgstr ""
 
-#: ../misc/import/include/importers/class-wxr-importer.php:1137
+#: ../misc/import/include/importers/class-wxr-importer.php:1146
 msgid "Zero size file downloaded"
 msgstr ""
 
-#: ../misc/import/include/importers/class-wxr-importer.php:1142
+#: ../misc/import/include/importers/class-wxr-importer.php:1151
 msgid "Downloaded file has incorrect size"
 msgstr ""
 
-#: ../misc/import/include/importers/class-wxr-importer.php:1149
+#: ../misc/import/include/importers/class-wxr-importer.php:1158
 #, php-format
 msgid "Remote file is too large, limit is %s"
 msgstr ""
 
-#: ../misc/import/include/importers/class-wxr-importer.php:1181
+#: ../misc/import/include/importers/class-wxr-importer.php:1190
 msgid "Sorry, this file type is not permitted for security reasons."
 msgstr ""
 
-#: ../misc/import/include/importers/class-wxr-importer.php:1196
+#: ../misc/import/include/importers/class-wxr-importer.php:1205
 msgid "The uploaded file could not be moved"
 msgstr ""
 
-#: ../misc/import/include/importers/class-wxr-importer.php:1319
+#: ../misc/import/include/importers/class-wxr-importer.php:1328
 msgid "Import WordPress"
 msgstr ""
 
-#: ../misc/import/include/importers/class-wxr-importer.php:1327
+#: ../misc/import/include/importers/class-wxr-importer.php:1336
 #, php-format
 msgid "A new version of this importer is available. Please update to version %s to ensure compatibility with newer export files."
 msgstr ""
 
-#: ../misc/import/include/importers/class-wxr-importer.php:1342
+#: ../misc/import/include/importers/class-wxr-importer.php:1351
 msgid "Howdy! Upload your WordPress eXtended RSS (WXR) file and we&#8217;ll import the posts, pages, comments, custom fields, categories, and tags into this site."
 msgstr ""
 
-#: ../misc/import/include/importers/class-wxr-importer.php:1343
+#: ../misc/import/include/importers/class-wxr-importer.php:1352
 msgid "Choose a WXR (.xml) file to upload, then click Upload file and import."
 msgstr ""
 
@@ -1496,12 +1500,13 @@ msgid ""
 "\t\t\t"
 msgstr ""
 
-#: ../misc/widgets-as-sc/admin.php:27
+#: ../misc/widgets-as-sc/admin.php:34
 msgid "HootKit - Widget Shortcodes"
 msgstr ""
 
-#: ../misc/widgets-as-sc/admin.php:28
-msgid "Use widget shortcodes to add widgets anywhere on your site."
+#: ../misc/widgets-as-sc/admin.php:36
+#, php-format
+msgid "Add widgets here to %1$suse them anywhere (pages, posts etc) via shortcodes.%2$s"
 msgstr ""
 
 #: ../widgets-v2/announce/view.php:34
@@ -1597,8 +1602,8 @@ msgstr ""
 #: ../widgets/cover-image/admin.php:322 ../widgets/cta/admin.php:124
 #: ../widgets/icon-list/admin.php:75 ../widgets/icon/admin.php:58
 #: ../widgets/notice/admin.php:91 ../widgets/number-blocks/admin.php:142
-#: ../widgets/post-grid/admin.php:219 ../widgets/post-list/admin.php:216
-#: ../widgets/postcarousel/admin.php:140
+#: ../widgets/page-content/admin.php:43 ../widgets/post-grid/admin.php:219
+#: ../widgets/post-list/admin.php:216 ../widgets/postcarousel/admin.php:140
 #: ../widgets/postlistcarousel/admin.php:147
 #: ../widgets/product-list/admin.php:218
 #: ../widgets/productcarousel/admin.php:164
@@ -1608,7 +1613,7 @@ msgstr ""
 #: ../widgets/products-ticker/admin.php:119 ../widgets/profile/admin.php:143
 #: ../widgets/slider-image/admin.php:129
 #: ../widgets/slider-postimage/admin.php:147
-#: ../widgets/social-icons/admin.php:91 ../widgets/tabs/admin.php:58
+#: ../widgets/social-icons/admin.php:101 ../widgets/tabs/admin.php:58
 #: ../widgets/ticker-posts/admin.php:109 ../widgets/ticker/admin.php:95
 #: ../widgets/toggle/admin.php:66 ../widgets/vcards/admin.php:176
 msgid "Widget Options"
@@ -1623,8 +1628,8 @@ msgstr ""
 #: ../widgets/cover-image/admin.php:326 ../widgets/cta/admin.php:128
 #: ../widgets/icon-list/admin.php:79 ../widgets/icon/admin.php:62
 #: ../widgets/notice/admin.php:95 ../widgets/number-blocks/admin.php:146
-#: ../widgets/post-grid/admin.php:223 ../widgets/post-list/admin.php:220
-#: ../widgets/postcarousel/admin.php:144
+#: ../widgets/page-content/admin.php:47 ../widgets/post-grid/admin.php:223
+#: ../widgets/post-list/admin.php:220 ../widgets/postcarousel/admin.php:144
 #: ../widgets/postlistcarousel/admin.php:151
 #: ../widgets/product-list/admin.php:222
 #: ../widgets/productcarousel/admin.php:168
@@ -1634,7 +1639,7 @@ msgstr ""
 #: ../widgets/products-ticker/admin.php:123 ../widgets/profile/admin.php:147
 #: ../widgets/slider-image/admin.php:133
 #: ../widgets/slider-postimage/admin.php:151
-#: ../widgets/social-icons/admin.php:95 ../widgets/tabs/admin.php:62
+#: ../widgets/social-icons/admin.php:105 ../widgets/tabs/admin.php:62
 #: ../widgets/ticker-posts/admin.php:113 ../widgets/ticker/admin.php:99
 #: ../widgets/toggle/admin.php:70 ../widgets/vcards/admin.php:180
 msgid "Custom CSS Class"
@@ -1649,8 +1654,8 @@ msgstr ""
 #: ../widgets/cover-image/admin.php:327 ../widgets/cta/admin.php:129
 #: ../widgets/icon-list/admin.php:80 ../widgets/icon/admin.php:63
 #: ../widgets/notice/admin.php:96 ../widgets/number-blocks/admin.php:147
-#: ../widgets/post-grid/admin.php:224 ../widgets/post-list/admin.php:221
-#: ../widgets/postcarousel/admin.php:145
+#: ../widgets/page-content/admin.php:48 ../widgets/post-grid/admin.php:224
+#: ../widgets/post-list/admin.php:221 ../widgets/postcarousel/admin.php:145
 #: ../widgets/postlistcarousel/admin.php:152
 #: ../widgets/product-list/admin.php:223
 #: ../widgets/productcarousel/admin.php:169
@@ -1660,7 +1665,7 @@ msgstr ""
 #: ../widgets/products-ticker/admin.php:124 ../widgets/profile/admin.php:148
 #: ../widgets/slider-image/admin.php:134
 #: ../widgets/slider-postimage/admin.php:152
-#: ../widgets/social-icons/admin.php:96 ../widgets/tabs/admin.php:63
+#: ../widgets/social-icons/admin.php:106 ../widgets/tabs/admin.php:63
 #: ../widgets/ticker-posts/admin.php:114 ../widgets/ticker/admin.php:100
 #: ../widgets/toggle/admin.php:71 ../widgets/vcards/admin.php:181
 msgid "Give this widget a custom css classname"
@@ -1675,8 +1680,8 @@ msgstr ""
 #: ../widgets/cover-image/admin.php:331 ../widgets/cta/admin.php:133
 #: ../widgets/icon-list/admin.php:84 ../widgets/icon/admin.php:67
 #: ../widgets/notice/admin.php:100 ../widgets/number-blocks/admin.php:151
-#: ../widgets/post-grid/admin.php:228 ../widgets/post-list/admin.php:225
-#: ../widgets/postcarousel/admin.php:149
+#: ../widgets/page-content/admin.php:52 ../widgets/post-grid/admin.php:228
+#: ../widgets/post-list/admin.php:225 ../widgets/postcarousel/admin.php:149
 #: ../widgets/postlistcarousel/admin.php:156
 #: ../widgets/product-list/admin.php:227
 #: ../widgets/productcarousel/admin.php:173
@@ -1686,7 +1691,7 @@ msgstr ""
 #: ../widgets/products-ticker/admin.php:128 ../widgets/profile/admin.php:152
 #: ../widgets/slider-image/admin.php:138
 #: ../widgets/slider-postimage/admin.php:156
-#: ../widgets/social-icons/admin.php:100 ../widgets/tabs/admin.php:67
+#: ../widgets/social-icons/admin.php:110 ../widgets/tabs/admin.php:67
 #: ../widgets/ticker-posts/admin.php:118 ../widgets/ticker/admin.php:104
 #: ../widgets/toggle/admin.php:75 ../widgets/vcards/admin.php:185
 msgid "Margin Top"
@@ -1709,7 +1714,8 @@ msgstr ""
 #: ../widgets/icon/admin.php:68 ../widgets/icon/admin.php:75
 #: ../widgets/notice/admin.php:101 ../widgets/notice/admin.php:108
 #: ../widgets/number-blocks/admin.php:152
-#: ../widgets/number-blocks/admin.php:159 ../widgets/post-grid/admin.php:229
+#: ../widgets/number-blocks/admin.php:159 ../widgets/page-content/admin.php:53
+#: ../widgets/page-content/admin.php:60 ../widgets/post-grid/admin.php:229
 #: ../widgets/post-grid/admin.php:236 ../widgets/post-list/admin.php:226
 #: ../widgets/post-list/admin.php:233 ../widgets/postcarousel/admin.php:150
 #: ../widgets/postcarousel/admin.php:157
@@ -1730,7 +1736,7 @@ msgstr ""
 #: ../widgets/slider-image/admin.php:146
 #: ../widgets/slider-postimage/admin.php:157
 #: ../widgets/slider-postimage/admin.php:164
-#: ../widgets/social-icons/admin.php:101 ../widgets/social-icons/admin.php:108
+#: ../widgets/social-icons/admin.php:111 ../widgets/social-icons/admin.php:118
 #: ../widgets/tabs/admin.php:68 ../widgets/tabs/admin.php:75
 #: ../widgets/ticker-posts/admin.php:119 ../widgets/ticker-posts/admin.php:126
 #: ../widgets/ticker/admin.php:105 ../widgets/ticker/admin.php:112
@@ -1748,8 +1754,8 @@ msgstr ""
 #: ../widgets/cover-image/admin.php:338 ../widgets/cta/admin.php:140
 #: ../widgets/icon-list/admin.php:91 ../widgets/icon/admin.php:74
 #: ../widgets/notice/admin.php:107 ../widgets/number-blocks/admin.php:158
-#: ../widgets/post-grid/admin.php:235 ../widgets/post-list/admin.php:232
-#: ../widgets/postcarousel/admin.php:156
+#: ../widgets/page-content/admin.php:59 ../widgets/post-grid/admin.php:235
+#: ../widgets/post-list/admin.php:232 ../widgets/postcarousel/admin.php:156
 #: ../widgets/postlistcarousel/admin.php:163
 #: ../widgets/product-list/admin.php:234
 #: ../widgets/productcarousel/admin.php:180
@@ -1759,7 +1765,7 @@ msgstr ""
 #: ../widgets/products-ticker/admin.php:135 ../widgets/profile/admin.php:159
 #: ../widgets/slider-image/admin.php:145
 #: ../widgets/slider-postimage/admin.php:163
-#: ../widgets/social-icons/admin.php:107 ../widgets/tabs/admin.php:74
+#: ../widgets/social-icons/admin.php:117 ../widgets/tabs/admin.php:74
 #: ../widgets/ticker-posts/admin.php:125 ../widgets/ticker/admin.php:111
 #: ../widgets/toggle/admin.php:82 ../widgets/vcards/admin.php:192
 msgid "Margin Bottom"
@@ -1774,17 +1780,17 @@ msgid "Alignment"
 msgstr ""
 
 #: ../widgets/buttons/admin.php:34 ../widgets/cta/admin.php:82
-#: ../widgets/social-icons/admin.php:63
+#: ../widgets/social-icons/admin.php:73
 msgid "Left"
 msgstr ""
 
 #: ../widgets/buttons/admin.php:35 ../widgets/cta/admin.php:83
-#: ../widgets/social-icons/admin.php:62
+#: ../widgets/social-icons/admin.php:72
 msgid "Center"
 msgstr ""
 
 #: ../widgets/buttons/admin.php:36 ../widgets/cta/admin.php:84
-#: ../widgets/social-icons/admin.php:64
+#: ../widgets/social-icons/admin.php:74
 msgid "Right"
 msgstr ""
 
@@ -2059,6 +2065,7 @@ msgstr ""
 #: ../widgets/slider-image/admin.php:55
 #: ../widgets/slider-postimage/admin.php:110
 #: ../widgets/slider-postimage/admin.php:128
+#: ../widgets/social-icons/admin.php:53
 msgid "None"
 msgstr ""
 
@@ -2207,7 +2214,7 @@ msgstr ""
 msgid "Contact Link"
 msgstr ""
 
-#: ../widgets/contact-info/admin.php:57 ../widgets/social-icons/admin.php:74
+#: ../widgets/contact-info/admin.php:57 ../widgets/social-icons/admin.php:84
 msgid "Only 4 profiles available in the Free version of the theme."
 msgstr ""
 
@@ -2345,11 +2352,11 @@ msgstr ""
 msgid "Icon Style"
 msgstr ""
 
-#: ../widgets/content-blocks/admin.php:121
+#: ../widgets/content-blocks/admin.php:121 ../widgets/social-icons/admin.php:63
 msgid "Circle"
 msgstr ""
 
-#: ../widgets/content-blocks/admin.php:122
+#: ../widgets/content-blocks/admin.php:122 ../widgets/social-icons/admin.php:64
 msgid "Square"
 msgstr ""
 
@@ -3122,6 +3129,22 @@ msgstr ""
 msgid "&lt;h4&gt;Skill/Feature Title&lt;/h4&gt;<br>Some description about this feature..<br>&lt;a href=\"http://example.com\"&gt;Link Text&lt;/a&gt;"
 msgstr ""
 
+#: ../widgets/page-content/admin.php:25
+msgid "Display contents of a Page"
+msgstr ""
+
+#: ../widgets/page-content/admin.php:30
+msgid "Display Page Title"
+msgstr ""
+
+#: ../widgets/page-content/admin.php:34
+msgid "Page"
+msgstr ""
+
+#: ../widgets/page-content/admin.php:37
+msgid "-- Select a Page --"
+msgstr ""
+
 #: ../widgets/post-grid/admin.php:24
 msgid "Display Posts in a Grid"
 msgstr ""
@@ -3591,27 +3614,31 @@ msgstr ""
 msgid "Icon Background"
 msgstr ""
 
-#: ../widgets/social-icons/admin.php:53
-msgid "Default"
-msgstr ""
-
 #: ../widgets/social-icons/admin.php:54
 msgid "Colored"
 msgstr ""
 
-#: ../widgets/social-icons/admin.php:58
+#: ../widgets/social-icons/admin.php:55
+msgid "Accent Color"
+msgstr ""
+
+#: ../widgets/social-icons/admin.php:59
+msgid "Icon Background Shape"
+msgstr ""
+
+#: ../widgets/social-icons/admin.php:68
 msgid "Icon Alignment"
 msgstr ""
 
-#: ../widgets/social-icons/admin.php:65
+#: ../widgets/social-icons/admin.php:75
 msgid "Space Evenly"
 msgstr ""
 
-#: ../widgets/social-icons/admin.php:79
+#: ../widgets/social-icons/admin.php:89
 msgid "Social Icon"
 msgstr ""
 
-#: ../widgets/social-icons/admin.php:84
+#: ../widgets/social-icons/admin.php:94
 msgid "URL (enter email address if you selected 'Email' icon above)"
 msgstr ""
 

@@ -11,6 +11,8 @@ $subtitle = ( !empty( $subtitle ) ) ? $subtitle : '';
 	echo 'social-icons-' . esc_attr( $size );
 	if ( hootkit()->supports( 'social-icons-altcolor' ) && !empty( $altcolor ) )
 		echo ' social-icons-style' . esc_attr( $altcolor );
+	if ( hootkit()->supports( 'social-icons-shape' ) && !empty( $altshape ) )
+		echo ' social-icons-style' . esc_attr( $altshape );
 	?>"><?php
 
 	/* Display Title */

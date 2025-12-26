@@ -63,7 +63,6 @@ if ( $slidesubtitles )
 		$titlemarkup .= $before_title . $title . $after_title;
 		$titleclass .= ' hastitle';
 	}
-	if ( $slidersettings['type'] == 'postimage' )
 	if ( $viewall == 'top' ) {
 		$titlemarkup .= hootkit_get_viewall();
 		$titleclass .= ' hasviewall';

@@ -194,6 +194,15 @@ div.hootkitimp_idx-ss:hover .hootkitimp_idx-previewlink {
   font-size: inherit;
 }
 
+.hootkitimp-single-warning {
+  padding: 12px 17px;
+  margin: 1.4em -10px;
+  border: 1px solid;
+  position: relative;
+  border-color: #ddb9c4;
+  background: #f9f2f4;
+}
+
 /*** Layout ***/
 .hootimp-content {
   width: 100%;

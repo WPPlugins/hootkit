@@ -76,10 +76,13 @@ if ( ! class_exists( '\HootKit\Inc\Manifest' ) ) :
 			return array(
 
 				'supports'    => array(
-					'cta-styles', 'content-blocks-style5', 'content-blocks-style6', 'slider-styles', 'widget-subtitle',
-					'content-blocks-iconoptions', 'social-icons-altcolor', 'social-icons-align',
-					'slider-style3', 'slider-subtitles',
+					'cta-styles',
+					'content-blocks-style5', 'content-blocks-style6', 'content-blocks-iconoptions',
+					'slider-styles', 'slider-style3', 'slider-subtitles',
+					'widget-subtitle',
+					'social-icons-altcolor', 'social-icons-altcoloraccent', 'social-icons-shape', 'social-icons-align',
 					'post-grid-firstpost-category',
+
 					'list-evenspacecol',
 					'cbox-evenspacecol',
 					'imgbg-cssvars',
@@ -150,6 +153,12 @@ if ( ! class_exists( '\HootKit\Inc\Manifest' ) ) :
 						'types'       => array( 'widget' ),
 						'displaysets' => array( 'sliders', 'post' ),
 						'assets'      => array( 'lightslider' ), // 'font-awesome'
+						'adminassets' => array( 'select2' ),
+					),
+					// TYPE: Widgets DISPLAY SET: Page
+					'page-content' => array(
+						'types'       => array( 'widget' ),
+						'displaysets' => array( 'post' ),
 						'adminassets' => array( 'select2' ),
 					),
 

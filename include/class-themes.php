@@ -141,6 +141,7 @@ if ( ! class_exists( '\HootKit\Inc\Themes' ) ) :
 					case 'typopnote': case 'typopnoteplus':
 					case 'archivetypepnote':
 					case 'singlemetapnote':
+					case 'menu_colorscheme_pnote':
 					case 'article_background_pnote':
 					case 'article_maxwidth_pnote':
 						$ntx = '';
@@ -159,6 +160,9 @@ if ( ! class_exists( '\HootKit\Inc\Themes' ) ) :
 								break;
 							case 'singlemetapnote':
 								$ntx = esc_html__( 'The premium version comes with control to hide meta information for each individual Page/Post.', 'hootkit' );
+								break;
+							case 'menu_colorscheme_pnote':
+								$ntx = esc_html__( 'The premium version allows custom font and background colors for Main Menu area.', 'hootkit' );
 								break;
 							case 'article_background_pnote':
 								$ntx = esc_html__( 'The premium version allows selecting article background for each individual Page/Post.', 'hootkit' );

@@ -4,7 +4,7 @@ Tags: widgets, wphoot, demo content, slider
 Requires at least: 6.0
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 3.0.1
+Stable tag: 3.0.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.en.html
 
@@ -46,6 +46,12 @@ HootKit is a companion plugin for wpHoot themes. Please make sure your theme is 
 This plugin is released under a GPL license.
 
 == Changelog ==
+
+= 3.0.2 =
+* Support import of '_menu-item-hootmenu' during menu import in XML (eg. contains menu item bg/font colors)
+* Page Content widget
+* Add options for Social Icons widget (accent bg and shape)
+* Postcarousel widget - remove 'hootkit_carousel_titleascaption' filter
 
 = 3.0.1 =
 * Widgets as Shortcode misc module

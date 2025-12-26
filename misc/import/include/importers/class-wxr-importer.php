@@ -934,6 +934,7 @@ class HootKitImport_WXR_Importer extends WP_Importer {
 		}
 		endif;
 
+		$hootmenu = false;
 		$hootmenuicon = false;
 		$hybridmenuicon = false;
 		foreach ( $item['postmeta'] as $meta ) {
@@ -941,6 +942,8 @@ class HootKitImport_WXR_Importer extends WP_Importer {
 				$hybridmenuicon = $meta['value'];
 			} elseif ( $meta['key'] === '_menu-item-hoot_megamenu' ) {
 				$hootmenuicon = $meta['value'];
+			} elseif ( $meta['key'] === '_menu-item-hootmenu' ) {
+				$hootmenu = $meta['value'];
 			} else {
 				${$meta['key']} = $meta['value'];
 			}
@@ -999,6 +1002,12 @@ class HootKitImport_WXR_Importer extends WP_Importer {
 				$hootmenuicon = unserialize( $hootmenuicon );
 				if ( is_array( $hootmenuicon ) ) {
 					update_post_meta( $id, '_menu-item-hoot_megamenu', $hootmenuicon );
+				}
+			}
+			if ( $hootmenu ) {
+				$hootmenu = unserialize( $hootmenu );
+				if ( is_array( $hootmenu ) ) {
+					update_post_meta( $id, '_menu-item-hootmenu', $hootmenu );
 				}
 			}
 		}

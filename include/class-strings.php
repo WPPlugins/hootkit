@@ -112,6 +112,7 @@ if ( ! class_exists( '\HootKit\Inc\Strings' ) ) :
 				'postlistcarousel'        => __( 'Posts List Carousel',        'hootkit' ),
 				'ticker-posts'            => __( 'Posts Ticker',               'hootkit' ),
 				'slider-postimage'        => __( 'Posts Slider',               'hootkit' ),
+				'page-content'            => __( 'Page Content',               'hootkit' ),
 
 				'announce'                => __( 'Announce',                   'hootkit' ),
 				'profile'                 => __( 'About/Profile',              'hootkit' ),

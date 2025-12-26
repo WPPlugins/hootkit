@@ -21,11 +21,19 @@ if ( ! function_exists('hootkit_register_sc_sidebar' ) ) :
 function hootkit_register_sc_sidebar(){
 	if ( ! function_exists('hoot_register_sidebar' ) )
 		return;
+	$linkstart = function_exists( 'hootkit_theme_abouttags' ) ? hootkit_theme_abouttags('urldocs') : '';
+	$linkstart = esc_url($linkstart);
+	$linkend = '';
+	if ( ! empty( $linkstart ) ) {
+		$linkstart = '<a href="' . esc_url($linkstart) . '#docs-section-widgets_as_sc" target="_blank">';
+		$linkend = '</a>';
+	}
 	hoot_register_sidebar(
 		array(
 			'id'           => 'hootkit-widgets-sc',
 			'name'         => _x( 'HootKit - Widget Shortcodes', 'sidebar', 'hootkit' ),
-			'description'  => __( 'Use widget shortcodes to add widgets anywhere on your site.', 'hootkit' ),
+			/* Translators: The %s are HTML links, so the order can't be changed. */
+			'description'  => sprintf( esc_html__( 'Add widgets here to %1$suse them anywhere (pages, posts etc) via shortcodes.%2$s', 'hootkit' ), $linkstart, $linkend),
 		)
 	);
 }

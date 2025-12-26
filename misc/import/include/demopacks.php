@@ -8,30 +8,40 @@ if ( ! defined( 'ABSPATH' ) ) {
 	die;
 }
 
+$suffix = apply_filters( 'hootkitimport_demositetype', '' );
+$suffix = $suffix === 'base' ? ' ' . __( '(Free)', 'hootkit' ) : ( $suffix === 'premium' ? ' ' . __( '(Premium)', 'hootkit' ) : '' );
+
 return apply_filters( 'hootkitimport_demopacks_manifest', array(
 	'cdn_base' => 'https://cdn.wphoot.com/',
 	'cdn_url' => 'https://cdn.wphoot.com/themedemos/v5/',
 
 	'magazine-lume' => array(
-		'demos'    => array( 'lume-base', 'lume-classico' ),
+		'demos'    => array( 'lume-base', 'lume-classico', 'lume-news' ),
 		'demospro' => array(  ),
-		'list'     => array( 'lume-base', 'lume-classico' ),
+		'list'     => array( 'lume-base', 'lume-classico', 'lume-news' ),
 	),
 	'magazine-lume-premium' => array(
-		'demos'    => array( 'lume-base-premium', 'lume-classico-premium' )
+		'demos'    => array( 'lume-base-premium', 'lume-classico-premium', 'lume-news-premium' )
 	),
 	'lume-base' => array(
-		'name' => !defined( 'MAGLUME_PREMIUM_VERSION' ) ? __( 'Lume Base (Free)', 'hootkit' ) : __( 'Lume Base (Premium)', 'hootkit' ),
+		'name' => __( 'Lume Base', 'hootkit' ) . $suffix,
 		'img' => 'lume-base.jpg',
 		'thumb' => 'lume-base-thumb.jpg',
 		'preview' => 'https://demosites.wphoot.com/magazine-lume/',
 		'plugins' => array( 'hootkit', 'contact-form-7', 'breadcrumb-navxt', 'woocommerce', 'newsletter' )
 	),
 	'lume-classico' => array(
-		'name' => !defined( 'MAGLUME_PREMIUM_VERSION' ) ? __( 'Lume Classico (Free)', 'hootkit' ) : __( 'Lume Classico (Premium)', 'hootkit' ),
+		'name' => __( 'Lume Classico', 'hootkit' ) . $suffix,
 		'img' => 'lume-classico.jpg',
 		'thumb' => 'lume-classico-thumb.jpg',
 		'preview' => 'https://demosites.wphoot.com/lume-classico/',
+		'plugins' => array( 'hootkit', 'contact-form-7', 'breadcrumb-navxt', 'woocommerce', 'newsletter' )
+	),
+	'lume-news' => array(
+		'name' => __( 'Lume News', 'hootkit' ) . $suffix,
+		'img' => 'lume-news.jpg',
+		'thumb' => 'lume-news-thumb.jpg',
+		'preview' => 'https://demosites.wphoot.com/lume-news/',
 		'plugins' => array( 'hootkit', 'contact-form-7', 'breadcrumb-navxt', 'woocommerce', 'newsletter' )
 	),
 
@@ -44,7 +54,7 @@ return apply_filters( 'hootkitimport_demopacks_manifest', array(
 		'demos'    => array( 'booster-base-premium' )
 	),
 	'booster-base' => array(
-		'name' => !defined( 'MAGBOOST_PREMIUM_VERSION' ) ? __( 'Booster Base (Free)', 'hootkit' ) : __( 'Booster Base (Premium)', 'hootkit' ),
+		'name' => __( 'Booster Base', 'hootkit' ) . $suffix,
 		'img' => 'booster-base.jpg',
 		'thumb' => 'booster-base-thumb.jpg',
 		'preview' => 'https://demosites.wphoot.com/magazine-booster/',

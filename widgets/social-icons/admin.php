@@ -50,8 +50,18 @@ class HootKit_Social_Icons_Widget extends HK_Widget {
 				'type'		=> 'smallselect',
 				'std'		=> 'color',
 				'options'	=> array(
-					'default'	=> __( 'Default', 'hootkit' ),
+					'default'	=> __( 'None', 'hootkit' ),
 					'color'		=> __( 'Colored', 'hootkit' ),
+					'accent'	=> __( 'Accent Color', 'hootkit' ),
+				),
+			),
+			'altshape' => array(
+				'name'		=> __( 'Icon Background Shape', 'hootkit' ),
+				'type'		=> 'smallselect',
+				'std'		=> 'circle',
+				'options'	=> array(
+					'circle'	=> __( 'Circle', 'hootkit' ),
+					'square'	=> __( 'Square', 'hootkit' ),
 				),
 			),
 			'align' => array(
@@ -117,8 +127,14 @@ class HootKit_Social_Icons_Widget extends HK_Widget {
 		if ( ! hootkit()->supports( 'widget-subtitle' ) ) {
 			unset( $settings['form_options']['subtitle'] );
 		}
+		if ( ! hootkit()->supports( 'social-icons-altcoloraccent' ) ) {
+			unset( $settings['form_options']['altcolor']['options']['accent'] );
+		}
 		if ( ! hootkit()->supports( 'social-icons-altcolor' ) ) {
 			unset( $settings['form_options']['altcolor'] );
+		}
+		if ( ! hootkit()->supports( 'social-icons-shape' ) ) {
+			unset( $settings['form_options']['altshape'] );
 		}
 		if ( ! hootkit()->supports( 'social-icons-align' ) ) {
 			unset( $settings['form_options']['align'] );

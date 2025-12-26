@@ -489,7 +489,14 @@ if ( ! class_exists( '\HootKit\Import\Admin' ) ) :
 										printf( esc_html( '%1$sUpgrade required%2$s%3$sThis is a premium demo.%5$sPlease upgrade to the premium pack to import this demo.%4$s', 'hootkit' ), '<h5>', '</h5>', '<p>', '</p>', '<br />' );
 										if ( is_string( $islocked ) ) echo '<a href="' . esc_url( $islocked ) . '" class="button button-primary" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Get Premium', 'hootkit' ) . '</a>';
 									?></div>
-								<?php else : ?>
+								<?php else :
+									$demotype = apply_filters( 'hootkitimport_demositetype', '' );
+									if ( $demotype === 'base' ) {
+										$mflogentry = get_option( 'hootkitimport_mflogs' );
+										if ( !empty( $mflogentry ) && is_array( $mflogentry ) && empty( $mflogentry['proversion'] ) )
+											echo '<p class="hootkitimp-single-warning"><span class="dashicons dashicons-info-outline"></span> ' . esc_html__( 'You are importig the free version of the demo site. This may not include some of the features and widgets available in premium.', 'hootkit' ) . '</p>';
+									}
+								?>
 
 								<form id="hootimp-form" class="hootimp-form<?php echo ( class_exists( 'WooCommerce' ) ? '' : ' hootimp--nowc' ); ?>">
 									<div class="hootimp-noloader">

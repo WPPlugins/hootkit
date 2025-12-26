@@ -476,6 +476,11 @@ if ( ! class_exists( '\HootKit\Import\Importer' ) ) :
 			// Load Importer
 			include_once hootimport()->dir . '/include/importers/class-wie-importer.php';
 
+			// Setup to store idsmap of widgets for later use in process_final() to update shortcodes in xml
+			global $hootkit_temp_idsmap_widgets;
+			$hootkit_temp_idsmap_widgets = array();
+			add_action( 'hootkitimport_after_single_widget_import', array( $this, 'set_idsmap_widgets' ), 5, 1 );
+
 			// Import widgets
 			\HootKitImport_WIE_Importer::setup();
 			$results = \HootKitImport_WIE_Importer::import( $fileurl );
@@ -502,11 +507,24 @@ if ( ! class_exists( '\HootKit\Import\Importer' ) ) :
 					}
 				}
 				$response['success'] = $success;
+				// Store idsmap of widgets for later use in process_final() to update shortcodes in xml
+				if ( !empty( $hootkit_temp_idsmap_widgets ) ) {
+					// Replace any old values if user runs import multiple times
+					set_transient( 'hootkitimport_idsmap_widgets_' . $this->demoslug, $hootkit_temp_idsmap_widgets, WEEK_IN_SECONDS * 4 );
+					$hootkit_temp_idsmap_widgets = array();
+				}
 			} else {
 				$response['error'] = esc_html__( 'Unknown error encountered while importing Widgets', 'hootkit' );
 			}
 
 			return $response;
+		}
+		public function set_idsmap_widgets( $widget_data ) {
+			global $hootkit_temp_idsmap_widgets;
+			if ( is_array( $widget_data ) ) {
+				if ( !empty( $widget_data['widget'] ) ) unset( $widget_data['widget'] );
+				$hootkit_temp_idsmap_widgets[] = $widget_data;
+			}
 		}
 
 		/**
@@ -525,6 +543,7 @@ if ( ! class_exists( '\HootKit\Import\Importer' ) ) :
 			$haswcxml = false;
 			$hasdat   = false;
 			$haswie   = false;
+			$importmanifest = array();
 			if ( is_array( $mods ) ) { foreach ( $mods as $mod ) {
 				if ( !empty( $mod['type'] ) && $mod['type'] === 'content' ) {
 					    if ( !empty( $mod['value'] ) && $mod['value'] === 'xml'   ) { $hasxml   = true; }
@@ -532,12 +551,23 @@ if ( ! class_exists( '\HootKit\Import\Importer' ) ) :
 					elseif ( !empty( $mod['value'] ) && $mod['value'] === 'dat'   ) { $hasdat   = true; }
 					elseif ( !empty( $mod['value'] ) && $mod['value'] === 'wie'   ) { $haswie   = true; }
 				}
+				if ( !empty( $mod['type'] ) && $mod['type'] === 'prepare' ) {
+					$importmanifest = $mod;
+					if ( !empty( $importmanifest['name'] ) ) unset( $importmanifest['name'] );
+					if ( !empty( $importmanifest['type'] ) ) unset( $importmanifest['type'] );
+				}
 			} }
 
 			// Basic Checks
 			if ( !$demoslug ) {
 				return array( 'error' => esc_html__( 'Error config data for content', 'hootkit' ) );
 			}
+
+			// Set Manifest log
+			$mflogentry = get_option( 'hootkitimport_mflogs' );
+			if ( ! is_array( $mflogentry ) ) { $mflogentry = array(); }
+			$mflogentry[] = $importmanifest;
+			update_option( 'hootkitimport_mflogs', $mflogentry );
 
 			/*** Get $setupinfo ***/
 			$setupinfo = $this->get_setup_json();
@@ -628,6 +658,54 @@ if ( ! class_exists( '\HootKit\Import\Importer' ) ) :
 				}
 			endif;
 
+			/*** Update shortcodes in post/page content ***/
+			if ( $hasxml ) :
+				$hkscpages = !empty( $setupinfo['hootkit-pageswithsc'] ) && is_array( $setupinfo['hootkit-pageswithsc'] ) ? array_map( 'intval', $setupinfo['hootkit-pageswithsc'] ) : array();
+				$widget_map = false;
+				foreach ( $hkscpages as $orig_id ) { if ( $orig_id ) {
+					$new_id = $this->get_idsmap( 'posts', $orig_id );
+					if ( $new_id ) {
+						$newpost = get_post( $new_id ); // page or post
+						if ( ! $newpost ) continue; // invalid ID
+
+						// create widget_map once
+						if ( $widget_map === false ) {
+							$widget_map = array();
+							$wmap = get_transient( 'hootkitimport_idsmap_widgets_' . $this->demoslug );
+							if ( is_array( $wmap ) )
+								foreach ( $wmap as $wdata )
+									if ( !empty( $wdata['widget_id_old'] ) && !empty( $wdata['widget_id'] ) )
+										$widget_map[ $wdata['widget_id_old'] ] = $wdata['widget_id'];
+						}
+						if ( empty( $widget_map ) ) continue;
+
+						// Update shortcodes in post content
+						$postcontent = $newpost->post_content;
+						$postcontent = preg_replace_callback(
+							'/\[hootkitwidget\s+id="([^"]+)"\]/',
+							function ( $matches ) use ( $widget_map ) {
+								$old_id = $matches[1];
+								// Only replace if mapping exists
+								if ( isset( $widget_map[ $old_id ] ) ) {
+									$new_id = $widget_map[ $old_id ];
+									return '[hootkitwidget id="' . esc_attr( $new_id ) . '"]';
+								}
+								// No change
+								return $matches[0];
+							},
+							$postcontent
+						);
+						if ( $postcontent !== $newpost->post_content ) {
+							wp_update_post( array(
+								'ID'           => $new_id,
+								'post_content' => $postcontent,
+							) );
+						}
+
+					}
+				} }
+			endif;
+
 			/*** Update menu locations ***/
 			if ( $hasxml || $hasdat ) :
 				$main_menu = !empty( $setupinfo['menu'] ) ? $setupinfo['menu'] : 0;
@@ -682,10 +760,8 @@ if ( ! class_exists( '\HootKit\Import\Importer' ) ) :
 			endif;
 
 			/*** Widgets ***/
-			if ( $haswie ) :
 				// It is difficult to update widgets here as this will entail fetching and parsing wie again.
 				// This leads to repetitive code. To keep the code DRY, we use $thi->update_widget_settings_array() hooked into hootkitimport_widget_settings_array
-			endif;
 
 			// flush rewrite rules to ensure page URLs (especially WC pages) are properly set up
 			if ( $hasxml || $haswcxml ) {
@@ -1000,6 +1076,8 @@ if ( ! class_exists( '\HootKit\Import\Importer' ) ) :
 		 * @return array
 		 */
 		public function update_widget_settings_array( $widget, $id_base, $instance_id_number, $available_widgets ) {
+			if ( ! is_array( $widget ) ) return $widget;
+
 			switch ( $id_base ) :
 
 			// Navigation Widget
@@ -1170,6 +1248,14 @@ if ( ! class_exists( '\HootKit\Import\Importer' ) ) :
 				}
 				break;
 
+			// HootKit Widgets - Pages
+			case 'hoot-page-content':
+				$orig_id = !empty( $widget['page'] ) ? intval( $widget['page'] ) : 0;
+				$new_id = !empty( $orig_id ) ? $this->get_idsmap( 'posts', $orig_id ) : 0;
+				if ( $new_id && $new_id !== $orig_id ) {
+					$widget['page'] = $new_id;
+				}
+				break;
 
 			// HootKit Widgets - Categories
 			// check if category is array or not. (older versions)
