@@ -133,22 +133,27 @@ class HootKit_Post_Grid_Widget extends HK_Widget {
 			'show_author' => array(
 				'name'		=> __( 'Show Author', 'hootkit' ),
 				'type'		=> 'checkbox',
+				'boxdivi'	=> 'div-ve0',
 			),
 			'show_date' => array(
 				'name'		=> __( 'Show Post Date', 'hootkit' ),
 				'type'		=> 'checkbox',
+				'boxdivi'	=> 'div-ve0',
 			),
 			'show_comments' => array(
 				'name'		=> __( 'Show number of comments', 'hootkit' ),
 				'type'		=> 'checkbox',
+				'boxdivi'	=> 'div-ve0',
 			),
 			'show_cats' => array(
 				'name'		=> __( 'Show Categories', 'hootkit' ),
 				'type'		=> 'checkbox',
+				'boxdivi'	=> 'div-ve0',
 			),
 			'show_tags' => array(
 				'name'		=> __( 'Show Tags', 'hootkit' ),
 				'type'		=> 'checkbox',
+				'boxdivi'	=> 'div-ve0',
 			),
 			'firstpost' => array(
 				'name'		=> __( 'First Grid', 'hootkit' ),
@@ -164,23 +169,28 @@ class HootKit_Post_Grid_Widget extends HK_Widget {
 						'name'		=> __( 'Show Author', 'hootkit' ),
 						'type'		=> 'checkbox',
 						'std'		=> 1,
+						'boxdivi'	=> 'div-ve0',
 					),
 					'date' => array(
 						'name'		=> __( 'Show Post Date', 'hootkit' ),
 						'type'		=> 'checkbox',
 						'std'		=> 1,
+						'boxdivi'	=> 'div-ve0',
 					),
 					'comments' => array(
 						'name'		=> __( 'Show number of comments', 'hootkit' ),
 						'type'		=> 'checkbox',
+						'boxdivi'	=> 'div-ve0',
 					),
 					'cats' => array(
 						'name'		=> __( 'Show Categories', 'hootkit' ),
 						'type'		=> 'checkbox',
+						'boxdivi'	=> 'div-ve0',
 					),
 					'tags' => array(
 						'name'		=> __( 'Show Tags', 'hootkit' ),
 						'type'		=> 'checkbox',
+						'boxdivi'	=> 'div-ve0',
 					),
 					'count' => array(
 						'name'		=> __( 'Number of Posts', 'hootkit' ),
@@ -199,12 +209,6 @@ class HootKit_Post_Grid_Widget extends HK_Widget {
 							'9'	=> __( '9', 'hootkit' ),
 							'10'=> __( '10', 'hootkit' ),
 						),
-					),
-					'category' => array(
-						'name'		=> __( 'Category (Optional)', 'hootkit' ),
-						'desc'		=> __( 'Leave empty to let this post follow the post order of the remaining widget. Adding categories here will exclude those categories from the remaining widget grids.', 'hootkit' ),
-						'type'		=> 'multiselect',
-						'options'	=> (array)Hoot_List::categories(0),
 					),
 					'fix' => array(
 						'type'		=> '<input type="hidden" name="%name%" id="%id%" value="na" class="%class%">',
@@ -242,9 +246,6 @@ class HootKit_Post_Grid_Widget extends HK_Widget {
 			),
 		);
 
-		if ( ! hootkit()->supports( 'post-grid-firstpost-category' ) ) {
-			unset( $settings['form_options']['firstpost']['fields']['category'] ); // Currently not supported by themes as this complicates the option. Can be turned on by request
-		}
 		if ( ! hootkit()->supports( 'widget-subtitle' ) ) {
 			unset( $settings['form_options']['subtitle'] );
 		}

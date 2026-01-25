@@ -1,4 +1,9 @@
 <?php
+// Set vars
+$createvars = array( 'title','subtitle','before_title','after_title' );
+foreach ($createvars as $key) { $$key = !empty( $$key ) ? $$key : ''; }
+$viewall = ( !empty( $viewall ) ) ? $viewall : '';
+
 // Get total columns and set column counter
 $columns = ( intval( $columns ) >= 1 && intval( $columns ) <= 5 ) ? intval( $columns ) : 4;
 
@@ -30,10 +35,8 @@ $fpquery_args['posts_per_page'] = ( !empty( $firstpost['count'] ) ) ? intval( $f
 if ( !empty( $offset ) )
 	$fpquery_args['offset'] = absint( $offset );
 
-// Categories : Follow widget cat option if first gridunit's categories is empty
-if ( !empty( $firstpost['category'] ) && is_array( $firstpost['category'] ) ) // array if anything selected in multiselect
-	$fpquery_args['category'] = implode( ',', $firstpost['category'] );
-elseif ( !empty( $category ) )
+// Categories
+if ( !empty( $category ) )
 	$fpquery_args['category'] = implode( ',', $category );
 
 // Skip posts without image
@@ -62,17 +65,13 @@ if ( empty( $firstpost['standard'] ) ) {
 }
 $query_args['posts_per_page'] = $count;
 
-// Categories : Exclude first gridunit's categories if not empty ; else skip number of posts from first post gridunit
-if ( !empty( $firstpost['category'] ) && is_array( $firstpost['category'] ) ) // array if anything selected in multiselect
-	$category = array_merge( $category, array_map( 'hootkit_append_negative', $firstpost['category'] ) );
-else
-	$query_args['offset'] = $fpquery_args['posts_per_page'];
+// Categories
 if ( !empty( $category ) )
 	$query_args['category'] = implode( ',', $category );
 
 // Offset
-if ( !empty( $offset ) )
-	$query_args['offset'] = ( empty( $query_args['offset'] ) ) ? absint( $offset ) : $query_args['offset'] + absint( $offset );
+$query_args['offset'] = !empty( $offset ) ? absint( $offset ) : 0;
+$query_args['offset'] += $fpquery_args['posts_per_page'];
 
 // Skip posts without image
 $query_args['meta_query'] = array(
@@ -86,19 +85,14 @@ $query_args['meta_query'] = array(
 $query_args = apply_filters( 'hootkit_post_grid_stdquery', $query_args, ( ( !isset( $instance ) ) ? array() : $instance ) );
 $post_grid_query = get_posts( $query_args );
 
-// Set vars
-$subtitle = ( !empty( $subtitle ) ) ? $subtitle : '';
-$viewall = ( !empty( $viewall ) ) ? $viewall : '';
-
 
 /*** Template Functions ***/
-// @todo : Improve template file with proper location for template functions within plugin in respect to theme template management
 
 // Display Grid Function
 if ( !function_exists( 'hootkit_post_grid_displayunit' ) ):
 function hootkit_post_grid_displayunit( $post, $postcount, $factor, $columns, $gridunit_height = 0, $show_title = true, $metadisplay = array() ){
 	// $img_size = hoot_thumbnail_size( "column-{$factor}-{$columns}" );
-	$img_size = 'hoot-large-thumb'; // hoot-preview-large -> blurry image when eg. 1035x425
+	$img_size = 'hoot-large-thumb';
 	$img_size = apply_filters( 'hootkit_gridwidget_imgsize', $img_size, 'post-grid', $postcount, $factor, $columns );
 	$thumbnail_size = hoot_thumbnail_size( $img_size );
 	$thumbnail_url = get_the_post_thumbnail_url( null, $thumbnail_size );
@@ -207,7 +201,7 @@ do_action( 'hootkit_gridwidget_wrap', 'post-grid', ( ( !isset( $instance ) ) ? a
 				if ( !empty( $firstpost['cats'] ) ) $metadisplay[] = 'cats';
 				if ( !empty( $firstpost['tags'] ) ) $metadisplay[] = 'tags';
 
-				if ( $gridslider ) echo '<div class="hk-grid-slide">';;
+				if ( $gridslider ) echo '<div class="hk-grid-slide">';
 				hootkit_post_grid_displayunit( $post, $postcount, $factor, $columns, $gridunit_height, $show_title, $metadisplay );
 				if ( $gridslider ) echo '</div>';
 			endforeach;

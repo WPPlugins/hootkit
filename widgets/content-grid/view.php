@@ -1,4 +1,8 @@
 <?php
+// Set vars
+$createvars = array( 'title','subtitle','before_title','after_title' );
+foreach ($createvars as $key) { $$key = !empty( $$key ) ? $$key : ''; }
+
 // Return if no boxes to show
 if ( empty( $boxes ) || !is_array( $boxes ) )
 	return;
@@ -20,9 +24,6 @@ for ( $index = 0; $index < $firstgridcount;  $index++ ) {
 	if ( !empty( $boxes ) ) $firstgrid_boxes[] = array_shift( $boxes );
 }
 
-// Set vars
-$subtitle = ( !empty( $subtitle ) ) ? $subtitle : '';
-
 // Display Grid Function
 if ( !function_exists( 'hootkit_content_grid_displayunit' ) ):
 function hootkit_content_grid_displayunit( $box, $gridcount, $factor, $columns, $gridunit_height = 200, $firstgrid = array() ){
@@ -41,7 +42,7 @@ function hootkit_content_grid_displayunit( $box, $gridcount, $factor, $columns, 
 	/* Image */
 	$image = intval( $image );
 	// $img_size = hoot_thumbnail_size( "column-{$factor}-{$columns}" );
-	$img_size = 'hoot-large-thumb'; // hoot-preview-large -> blurry image when eg. 1035x425
+	$img_size = 'hoot-large-thumb';
 	$img_size = apply_filters( 'hootkit_gridwidget_imgsize', $img_size, 'content-grid', $gridcount, $factor, $columns );
 	$thumbnail_size = hoot_thumbnail_size( $img_size );
 	$img_src = ( $image ) ? wp_get_attachment_image_src( $image, $thumbnail_size ) : array();
@@ -158,7 +159,7 @@ do_action( 'hootkit_gridwidget_wrap', 'content-grid', ( ( !isset( $instance ) ) 
 			<?php
 			if ( $gridslider ) echo '<div ' . hoot_get_attr( 'hk-gridslider', 'content-grid', 'lightSlider' ) . '>';
 			foreach ( $firstgrid_boxes as $box ) :
-				if ( $gridslider ) echo '<div class="hk-grid-slide">';;
+				if ( $gridslider ) echo '<div class="hk-grid-slide">';
 				hootkit_content_grid_displayunit( $box, $gridcount, $factor, $columns, $gridunit_height, $firstgrid );
 				if ( $gridslider ) echo '</div>';
 			endforeach;

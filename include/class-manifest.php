@@ -81,7 +81,6 @@ if ( ! class_exists( '\HootKit\Inc\Manifest' ) ) :
 					'slider-styles', 'slider-style3', 'slider-subtitles',
 					'widget-subtitle',
 					'social-icons-altcolor', 'social-icons-altcoloraccent', 'social-icons-shape', 'social-icons-align',
-					'post-grid-firstpost-category',
 
 					'list-evenspacecol',
 					'cbox-evenspacecol',

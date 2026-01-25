@@ -1,4 +1,8 @@
 <?php
+// Set vars
+$createvars = array( 'title','subtitle','before_title','after_title' );
+foreach ($createvars as $key) { $$key = !empty( $$key ) ? $$key : ''; }
+
 // Get total columns and set column counter
 $columns = ( intval( $columns ) >= 1 && intval( $columns ) <= 3 ) ? intval( $columns ) : 1;
 
@@ -55,9 +59,6 @@ if ( function_exists( 'hoot_remove_readmore_link' ) && apply_filters( 'hootkit_l
 // Style Manipulation
 $userstyle = $style;
 $style = ( $style == 'style0' ) ? 'style1' : $style;
-
-// Set vars
-$subtitle = ( !empty( $subtitle ) ) ? $subtitle : '';
 
 // Template modification Hook
 do_action( 'hootkit_listwidget_wrap', 'products-list', ( ( !isset( $instance ) ) ? array() : $instance ), $products_list_query, $query_args );
@@ -126,7 +127,7 @@ do_action( 'hootkit_listwidget_wrap', 'products-list', ( ( !isset( $instance ) )
 				if ( $postcount == 1 ) {
 					if ( $firstpost['size'] == 'thumb' ) $img_size = 'thumbnail';
 					elseif( $firstpost['size'] == 'full' ) $img_size = 'full';
-					else $img_size = 'hoot-large-thumb'; // hoot-preview-large -> blurry image when eg. 1035x425
+					else $img_size = 'hoot-large-thumb';
 				} else $img_size = 'thumbnail';
 				$img_size = apply_filters( 'hootkit_listwidget_imgsize', $img_size, 'products-list', $postcount, $factor, $columns );
 

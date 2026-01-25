@@ -1,4 +1,9 @@
 <?php
+// Set vars
+$createvars = array( 'title','subtitle','before_title','after_title' );
+foreach ($createvars as $key) { $$key = !empty( $$key ) ? $$key : ''; }
+$columnsclass = !empty( $evenspacecol ) ? 'hk-cbox-evenspacecol' : '';
+
 // Return if no boxes to show
 if ( empty( $boxes ) || !is_array( $boxes ) )
 	return;
@@ -16,10 +21,6 @@ $clearfix = 1;
 
 // Set user defined style for content boxes
 $userstyle = $style;
-
-// Set vars
-$subtitle = ( !empty( $subtitle ) ) ? $subtitle : '';
-$columnsclass = !empty( $evenspacecol ) ? 'hk-cbox-evenspacecol' : '';
 
 // Template modification Hook
 do_action( 'hootkit_content_blocks_wrap', 'custom', ( ( !isset( $instance ) ) ? array() : $instance ) );

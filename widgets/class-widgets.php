@@ -98,20 +98,22 @@ if ( ! class_exists( '\HootKit\Mods\Widgets' ) ) :
 		 * @since  2.0.0
 		 */
 		private function load_widgets() {
+			$locations = array( 'widgets' );
 			$tmplver = hootkit()->get_config( 'supports_version' );
-			$v2dir = is_array( $tmplver ) && in_array( 'widgets-v2', $tmplver ) ? 'widgets-v2/' : false;
-
-			foreach ( $this->activewidgets as $widget )
-				if ( $v2dir &&
-					file_exists(  hootkit()->dir . $v2dir . sanitize_file_name( $widget ) . '/admin.php' )
-				) {
-					require_once( hootkit()->dir . $v2dir . sanitize_file_name( $widget ) . '/admin.php' );
-				} elseif (
-					file_exists(  hootkit()->dir . 'widgets/' . sanitize_file_name( $widget ) . '/admin.php' )
-				) {
-					require_once( hootkit()->dir . 'widgets/' . sanitize_file_name( $widget ) . '/admin.php' );
+			if ( is_array( $tmplver ) ) {
+				if ( in_array( 'widgets-v2', $tmplver ) )
+					array_unshift( $locations, 'widgets-v2' );
+				if ( in_array( 'widgets-v3', $tmplver ) )
+					array_unshift( $locations, 'widgets-v3' );
+			}
+			foreach ( $this->activewidgets as $widget ) {
+				foreach ( $locations as $location ) {
+					if ( file_exists(  hootkit()->dir . $location . '/' . sanitize_file_name( $widget ) . '/admin.php' ) ) {
+						require_once( hootkit()->dir . $location . '/' . sanitize_file_name( $widget ) . '/admin.php' );
+						break;
+					}
 				}
-
+			}
 		}
 
 		/**

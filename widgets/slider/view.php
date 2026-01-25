@@ -1,4 +1,9 @@
 <?php
+// Set vars
+$createvars = array( 'title','subtitle','before_title','after_title' );
+foreach ($createvars as $key) { $$key = !empty( $$key ) ? $$key : ''; }
+$viewall = ( !empty( $viewall ) ) ? $viewall : '';
+
 /* Let developers alter slider via global $hoot_data */
 do_action( 'hootkit_widgetslider_start', 'slider', ( ( !isset( $instance ) ) ? array() : $instance ) );
 
@@ -44,12 +49,8 @@ foreach ( $slidersettings as $setting => $value )
 /* Start Slider Template */
 $slide_count = 1;
 
-// Set vars
-$subtitle = ( !empty( $subtitle ) ) ? $subtitle : '';
-$viewall = ( !empty( $viewall ) ) ? $viewall : '';
-$slidesubtitles = ( hootkit()->supports( 'slider-subtitles' ) );
-
 // Slide Subtitles
+$slidesubtitles = ( hootkit()->supports( 'slider-subtitles' ) );
 if ( $slidesubtitles )
 	$class .= ' supportSlideSubtitle';
 
@@ -115,7 +116,7 @@ if ( $slidesubtitles )
 							<?php
 							if ( $hastitle || $hassubtitle || $hascaption ) :
 								?>
-								<div <?php hoot_attr( 'hootkitslide-caption', '', 'style-' . $slide['caption_bg'] ) ?>>
+								<div <?php hoot_attr( 'hootkitslide-caption', '', 'style-' . $slide['caption_bg'] . ' textstyle-' . $slide['caption_bg'] ) ?>>
 									<?php
 									if ( $hastitle )
 										echo '<h3 class="hootkitslide-head">' . wp_kses_post( $slide['title'] ) . '</h3>';

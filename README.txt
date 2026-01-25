@@ -2,9 +2,9 @@
 Contributors: wphoot
 Tags: widgets, wphoot, demo content, slider
 Requires at least: 6.0
-Tested up to: 6.8
+Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 3.0.2
+Stable tag: 3.0.3
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.en.html
 
@@ -46,6 +46,13 @@ HootKit is a companion plugin for wpHoot themes. Please make sure your theme is 
 This plugin is released under a GPL license.
 
 == Changelog ==
+
+= 3.0.3 =
+* Support 'widgets-v3' files
+* Move Post/Content Grid to v3 widgets - using css Grid
+* Updated new demopacks manifest for theme importer
+* Remove support for 'post-grid-firstpost-category'
+* Standardize "style-" classes to "textstyle-" for v3 widgets onwards
 
 = 3.0.2 =
 * Support import of '_menu-item-hootmenu' during menu import in XML (eg. contains menu item bg/font colors)

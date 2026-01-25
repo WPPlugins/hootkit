@@ -1,10 +1,12 @@
 <?php
+// Set vars
+$createvars = array( 'title','subtitle','before_title','after_title' );
+foreach ($createvars as $key) { $$key = !empty( $$key ) ? $$key : ''; }
+
 // Return if no icons to show
 if ( empty( $icons ) || !is_array( $icons ) )
 	return;
 
-// Set vars
-$subtitle = ( !empty( $subtitle ) ) ? $subtitle : '';
 ?>
 
 <div class="social-icons-widget <?php

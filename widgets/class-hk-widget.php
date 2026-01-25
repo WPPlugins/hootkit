@@ -288,11 +288,9 @@ abstract class HK_Widget extends WP_Widget {
 	function render_field( $id, $field, $value, $repeater = array() ){
 		extract( $field, EXTR_SKIP );
 
-		if ( $field === 'checkbox' ) {
-			var_dump($field);
-		}
-
+		if ( empty( $mergefieldtop ) ) :
 		?><div class="hoot-widget-field hoot-widget-field-type-<?php echo ( strlen( $type ) < 15 ) ? sanitize_html_class( $type ) : 'custom' ?> hoot-widget-field-<?php echo sanitize_html_class( $id ) ?> <?php if ( !empty( $boxdivi ) ) echo 'hoot-' . sanitize_html_class( $boxdivi ); ?>"><?php
+		endif;
 
 			if ( !empty( $name ) && $type != 'checkbox' && $type != 'separator' && $type != 'group' && $type != 'collapse' ) { ?>
 				<label for="<?php echo $this->hoot_get_field_id( $id, $repeater ) ?>"><?php echo $name ?>:</label>
@@ -344,11 +342,17 @@ abstract class HK_Widget extends WP_Widget {
 					break;
 
 				case 'smallselect':
+					if ( !empty( $smallselectlabel ) ) {
+						echo '<div class="hootsmallselectlabel">';
+					}
 					?><select name="<?php echo $this->hoot_get_field_name( $id, $repeater ) ?>" id="<?php echo $this->hoot_get_field_id( $id, $repeater ) ?>" class="hoot-widget-input hootsmallselect">
 						<?php foreach( $options as $k => $v ) : ?>
 							<option value="<?php echo esc_attr($k) ?>" <?php selected($k, $value) ?>><?php echo esc_html($v) ?></option>
 						<?php endforeach; ?>
 					</select><?php
+					if ( !empty( $smallselectlabel ) ) {
+						echo '<small>' . esc_html( $smallselectlabel ) . '</small>' . '</div>';
+					}
 					break;
 
 				case 'radio': case 'images':
@@ -496,9 +500,11 @@ abstract class HK_Widget extends WP_Widget {
 
 			if ( ! empty( $desc ) )
 				echo '<div class="hoot-widget-field-description"><small>' . wp_kses_post( $desc ) . '</small></div>';
-			echo '<div class="clear"></div>';
 
-		?></div><?php
+		if ( empty( $mergefieldbelow ) ) : ?>
+		<div class="clear"></div>
+		</div><?php
+		endif;
 	}
 
 	/**

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: HootKit\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-12-18 01:45+0530\n"
+"POT-Creation-Date: 2026-01-01 18:30+0530\n"
 "PO-Revision-Date: 2021-12-04 00:48+0530\n"
 "Last-Translator: wpHoot <admin@wphoot.com>\n"
 "Language-Team: wpHoot <admin@wphoot.com>\n"
@@ -437,34 +437,38 @@ msgstr ""
 msgid "The premium version allows selecting layout for each individual Page/Post."
 msgstr ""
 
-#: ../include/class-themes.php:149
+#: ../include/class-themes.php:150
 msgid "The premium version comes with color and background options for different sections of your site like Header, Menu Dropdown, Logo background, Footer etc."
 msgstr ""
 
-#: ../include/class-themes.php:152
+#: ../include/class-themes.php:153
 #, php-format
 msgid "Premium comes with full typography control. Select size, color, style etc for different headings, tagline, menus, footer, sidebar, content sections and more... Choose from %1$sover 600+ Google Fonts%2$s to match your design."
 msgstr ""
 
-#: ../include/class-themes.php:155
+#: ../include/class-themes.php:156
 #, php-format
 msgid "Premium comes with full typography control. Select size, color, style etc for different %3$sheadings%4$s , %3$stagline%4$s , %3$smenus%4$s , %3$sfooter%4$s , %3$ssidebar%4$s , %3$scontent sections%4$s and more..."
 msgstr ""
 
-#: ../include/class-themes.php:158
+#: ../include/class-themes.php:159
 #, php-format
 msgid "The premium version comes with additional archive Layout styles including %1$sMosaic layouts%2$s."
 msgstr ""
 
-#: ../include/class-themes.php:161
+#: ../include/class-themes.php:162
 msgid "The premium version comes with control to hide meta information for each individual Page/Post."
 msgstr ""
 
-#: ../include/class-themes.php:164
+#: ../include/class-themes.php:165
+msgid "The premium version allows custom font and background colors for Main Menu area."
+msgstr ""
+
+#: ../include/class-themes.php:168
 msgid "The premium version allows selecting article background for each individual Page/Post."
 msgstr ""
 
-#: ../include/class-themes.php:167
+#: ../include/class-themes.php:171
 msgid "The premium version allows selecting article max-width for each individual Page/Post."
 msgstr ""
 
@@ -1062,7 +1066,15 @@ msgstr ""
 msgid "Lume Classico"
 msgstr ""
 
-#: ../misc/import/include/demopacks.php:50
+#: ../misc/import/include/demopacks.php:41
+msgid "Lume Byte"
+msgstr ""
+
+#: ../misc/import/include/demopacks.php:48
+msgid "Lume News"
+msgstr ""
+
+#: ../misc/import/include/demopacks.php:64
 msgid "Booster Base"
 msgstr ""
 
@@ -1444,28 +1456,32 @@ msgstr ""
 msgid "Content Style"
 msgstr ""
 
-#: ../misc/top-banner/admin.php:118 ../widgets/content-grid/admin.php:99
+#: ../misc/top-banner/admin.php:118 ../widgets-v3/content-grid/admin.php:68
+#: ../widgets-v3/post-grid/admin.php:138 ../widgets/content-grid/admin.php:99
 #: ../widgets/cover-image/admin.php:83 ../widgets/cover-image/admin.php:221
 #: ../widgets/slider-image/admin.php:104
 #: ../widgets/slider-postimage/admin.php:97
 msgid "Dark Font"
 msgstr ""
 
-#: ../misc/top-banner/admin.php:119 ../widgets/content-grid/admin.php:100
+#: ../misc/top-banner/admin.php:119 ../widgets-v3/content-grid/admin.php:69
+#: ../widgets-v3/post-grid/admin.php:139 ../widgets/content-grid/admin.php:100
 #: ../widgets/cover-image/admin.php:84 ../widgets/cover-image/admin.php:222
 #: ../widgets/slider-image/admin.php:105
 #: ../widgets/slider-postimage/admin.php:98
 msgid "Light Font"
 msgstr ""
 
-#: ../misc/top-banner/admin.php:120 ../widgets/content-grid/admin.php:101
+#: ../misc/top-banner/admin.php:120 ../widgets-v3/content-grid/admin.php:70
+#: ../widgets-v3/post-grid/admin.php:140 ../widgets/content-grid/admin.php:101
 #: ../widgets/cover-image/admin.php:85 ../widgets/cover-image/admin.php:223
 #: ../widgets/cta/admin.php:102 ../widgets/slider-image/admin.php:106
 #: ../widgets/slider-postimage/admin.php:99
 msgid "Dark Font / Light Background"
 msgstr ""
 
-#: ../misc/top-banner/admin.php:121 ../widgets/content-grid/admin.php:102
+#: ../misc/top-banner/admin.php:121 ../widgets-v3/content-grid/admin.php:71
+#: ../widgets-v3/post-grid/admin.php:141 ../widgets/content-grid/admin.php:102
 #: ../widgets/cover-image/admin.php:86 ../widgets/cover-image/admin.php:224
 #: ../widgets/cta/admin.php:103 ../widgets/slider-image/admin.php:107
 #: ../widgets/slider-postimage/admin.php:100
@@ -1530,6 +1546,865 @@ msgstr ""
 msgid "Icon Color (optional)"
 msgstr ""
 
+#: ../widgets-v3/content-grid/admin.php:25 ../widgets/content-grid/admin.php:25
+msgid "Display Content in a Grid"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:30 ../widgets-v3/post-grid/admin.php:33
+#: ../widgets/content-grid/admin.php:30 ../widgets/cover-image/admin.php:30
+#: ../widgets/post-grid/admin.php:33
+msgid "Title (Optional)"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:34
+#: ../widgets-v3/content-grid/admin.php:92 ../widgets-v3/post-grid/admin.php:37
+#: ../widgets/carousel/admin.php:33 ../widgets/carousel/admin.php:99
+#: ../widgets/contact-info/admin.php:34 ../widgets/content-blocks/admin.php:34
+#: ../widgets/content-blocks/admin.php:98 ../widgets/content-grid/admin.php:34
+#: ../widgets/content-grid/admin.php:75
+#: ../widgets/content-posts-blocks/admin.php:33
+#: ../widgets/content-products-blocks/admin.php:33
+#: ../widgets/cover-image/admin.php:34 ../widgets/cover-image/admin.php:59
+#: ../widgets/cover-image/admin.php:197 ../widgets/icon-list/admin.php:34
+#: ../widgets/notice/admin.php:34 ../widgets/number-blocks/admin.php:34
+#: ../widgets/post-grid/admin.php:37 ../widgets/post-list/admin.php:33
+#: ../widgets/postcarousel/admin.php:33
+#: ../widgets/postlistcarousel/admin.php:33
+#: ../widgets/product-list/admin.php:33 ../widgets/productcarousel/admin.php:33
+#: ../widgets/productlistcarousel/admin.php:33 ../widgets/profile/admin.php:34
+#: ../widgets/slider-image/admin.php:34
+#: ../widgets/slider-postimage/admin.php:38
+#: ../widgets/social-icons/admin.php:34 ../widgets/tabs/admin.php:34
+#: ../widgets/toggle/admin.php:34 ../widgets/vcards/admin.php:34
+msgid "Sub Title (optional)"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:38 ../widgets-v3/post-grid/admin.php:41
+#: ../widgets/content-blocks/admin.php:51 ../widgets/content-grid/admin.php:38
+#: ../widgets/content-posts-blocks/admin.php:73
+#: ../widgets/content-products-blocks/admin.php:73
+#: ../widgets/number-blocks/admin.php:38 ../widgets/post-grid/admin.php:41
+#: ../widgets/post-list/admin.php:71 ../widgets/product-list/admin.php:71
+#: ../widgets/vcards/admin.php:38
+msgid "Number Of Columns"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:42
+#: ../widgets-v3/content-grid/admin.php:168
+#: ../widgets-v3/content-grid/admin.php:184
+#: ../widgets-v3/content-grid/admin.php:209
+#: ../widgets-v3/post-grid/admin.php:45 ../widgets-v3/post-grid/admin.php:64
+#: ../widgets-v3/post-grid/admin.php:191 ../widgets-v3/post-grid/admin.php:207
+#: ../widgets-v3/post-grid/admin.php:259 ../widgets/content-blocks/admin.php:55
+#: ../widgets/content-grid/admin.php:129 ../widgets/content-grid/admin.php:212
+#: ../widgets/content-posts-blocks/admin.php:77
+#: ../widgets/content-products-blocks/admin.php:77
+#: ../widgets/cover-image/admin.php:113 ../widgets/cover-image/admin.php:251
+#: ../widgets/number-blocks/admin.php:42 ../widgets/post-grid/admin.php:59
+#: ../widgets/post-grid/admin.php:201 ../widgets/post-list/admin.php:75
+#: ../widgets/postcarousel/admin.php:50
+#: ../widgets/postlistcarousel/admin.php:66
+#: ../widgets/product-list/admin.php:75 ../widgets/productcarousel/admin.php:50
+#: ../widgets/productlistcarousel/admin.php:66
+#: ../widgets/slider-postimage/admin.php:56 ../widgets/vcards/admin.php:42
+msgid "1"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:43
+#: ../widgets-v3/content-grid/admin.php:169
+#: ../widgets-v3/content-grid/admin.php:185
+#: ../widgets-v3/content-grid/admin.php:210
+#: ../widgets-v3/post-grid/admin.php:46 ../widgets-v3/post-grid/admin.php:65
+#: ../widgets-v3/post-grid/admin.php:192 ../widgets-v3/post-grid/admin.php:208
+#: ../widgets-v3/post-grid/admin.php:260 ../widgets/content-blocks/admin.php:56
+#: ../widgets/content-grid/admin.php:44 ../widgets/content-grid/admin.php:130
+#: ../widgets/content-grid/admin.php:213
+#: ../widgets/content-posts-blocks/admin.php:78
+#: ../widgets/content-products-blocks/admin.php:78
+#: ../widgets/cover-image/admin.php:114 ../widgets/cover-image/admin.php:252
+#: ../widgets/number-blocks/admin.php:43 ../widgets/post-grid/admin.php:47
+#: ../widgets/post-grid/admin.php:60 ../widgets/post-grid/admin.php:202
+#: ../widgets/post-list/admin.php:76 ../widgets/postcarousel/admin.php:51
+#: ../widgets/postlistcarousel/admin.php:67
+#: ../widgets/product-list/admin.php:76 ../widgets/productcarousel/admin.php:51
+#: ../widgets/productlistcarousel/admin.php:67
+#: ../widgets/products-ticker/admin.php:69
+#: ../widgets/slider-postimage/admin.php:57
+#: ../widgets/ticker-posts/admin.php:59 ../widgets/ticker/admin.php:54
+#: ../widgets/vcards/admin.php:43
+msgid "2"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:44
+#: ../widgets-v3/content-grid/admin.php:170
+#: ../widgets-v3/content-grid/admin.php:186
+#: ../widgets-v3/content-grid/admin.php:211
+#: ../widgets-v3/post-grid/admin.php:47 ../widgets-v3/post-grid/admin.php:66
+#: ../widgets-v3/post-grid/admin.php:193 ../widgets-v3/post-grid/admin.php:209
+#: ../widgets-v3/post-grid/admin.php:261 ../widgets/content-blocks/admin.php:57
+#: ../widgets/content-grid/admin.php:45 ../widgets/content-grid/admin.php:131
+#: ../widgets/content-grid/admin.php:214
+#: ../widgets/content-posts-blocks/admin.php:79
+#: ../widgets/content-products-blocks/admin.php:79
+#: ../widgets/cover-image/admin.php:115 ../widgets/cover-image/admin.php:253
+#: ../widgets/number-blocks/admin.php:44 ../widgets/post-grid/admin.php:48
+#: ../widgets/post-grid/admin.php:61 ../widgets/post-grid/admin.php:203
+#: ../widgets/post-list/admin.php:77 ../widgets/postcarousel/admin.php:52
+#: ../widgets/postlistcarousel/admin.php:68
+#: ../widgets/product-list/admin.php:77 ../widgets/productcarousel/admin.php:52
+#: ../widgets/productlistcarousel/admin.php:68
+#: ../widgets/products-ticker/admin.php:70
+#: ../widgets/slider-postimage/admin.php:58
+#: ../widgets/ticker-posts/admin.php:60 ../widgets/ticker/admin.php:55
+#: ../widgets/vcards/admin.php:44
+msgid "3"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:45
+#: ../widgets-v3/content-grid/admin.php:171
+#: ../widgets-v3/content-grid/admin.php:187
+#: ../widgets-v3/content-grid/admin.php:212
+#: ../widgets-v3/post-grid/admin.php:48 ../widgets-v3/post-grid/admin.php:67
+#: ../widgets-v3/post-grid/admin.php:194 ../widgets-v3/post-grid/admin.php:210
+#: ../widgets-v3/post-grid/admin.php:262 ../widgets/content-blocks/admin.php:58
+#: ../widgets/content-grid/admin.php:46 ../widgets/content-grid/admin.php:132
+#: ../widgets/content-grid/admin.php:215
+#: ../widgets/content-posts-blocks/admin.php:80
+#: ../widgets/content-products-blocks/admin.php:80
+#: ../widgets/cover-image/admin.php:116 ../widgets/cover-image/admin.php:254
+#: ../widgets/number-blocks/admin.php:45 ../widgets/post-grid/admin.php:49
+#: ../widgets/post-grid/admin.php:62 ../widgets/post-grid/admin.php:204
+#: ../widgets/postcarousel/admin.php:53
+#: ../widgets/postlistcarousel/admin.php:69
+#: ../widgets/productcarousel/admin.php:53
+#: ../widgets/productlistcarousel/admin.php:69
+#: ../widgets/products-ticker/admin.php:71
+#: ../widgets/slider-postimage/admin.php:59
+#: ../widgets/ticker-posts/admin.php:61 ../widgets/ticker/admin.php:56
+#: ../widgets/vcards/admin.php:45
+msgid "4"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:46
+#: ../widgets-v3/content-grid/admin.php:172
+#: ../widgets-v3/content-grid/admin.php:188
+#: ../widgets-v3/content-grid/admin.php:213
+#: ../widgets-v3/post-grid/admin.php:49 ../widgets-v3/post-grid/admin.php:68
+#: ../widgets-v3/post-grid/admin.php:195 ../widgets-v3/post-grid/admin.php:211
+#: ../widgets-v3/post-grid/admin.php:263 ../widgets/content-blocks/admin.php:59
+#: ../widgets/content-grid/admin.php:47 ../widgets/content-grid/admin.php:133
+#: ../widgets/content-grid/admin.php:216
+#: ../widgets/content-posts-blocks/admin.php:81
+#: ../widgets/content-products-blocks/admin.php:81
+#: ../widgets/cover-image/admin.php:117 ../widgets/cover-image/admin.php:255
+#: ../widgets/number-blocks/admin.php:46 ../widgets/post-grid/admin.php:50
+#: ../widgets/post-grid/admin.php:63 ../widgets/post-grid/admin.php:205
+#: ../widgets/products-ticker/admin.php:72 ../widgets/ticker-posts/admin.php:62
+#: ../widgets/ticker/admin.php:57 ../widgets/vcards/admin.php:46
+msgid "5"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:47
+#: ../widgets-v3/content-grid/admin.php:173
+#: ../widgets-v3/content-grid/admin.php:189
+#: ../widgets-v3/content-grid/admin.php:214
+#: ../widgets-v3/post-grid/admin.php:50 ../widgets-v3/post-grid/admin.php:69
+#: ../widgets-v3/post-grid/admin.php:196 ../widgets-v3/post-grid/admin.php:212
+#: ../widgets-v3/post-grid/admin.php:264 ../widgets/content-grid/admin.php:134
+#: ../widgets/content-grid/admin.php:217 ../widgets/cover-image/admin.php:118
+#: ../widgets/cover-image/admin.php:256 ../widgets/post-grid/admin.php:64
+#: ../widgets/post-grid/admin.php:206 ../widgets/products-ticker/admin.php:73
+#: ../widgets/ticker-posts/admin.php:63 ../widgets/ticker/admin.php:58
+msgid "6"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:48
+#: ../widgets-v3/content-grid/admin.php:174
+#: ../widgets-v3/content-grid/admin.php:190
+#: ../widgets-v3/content-grid/admin.php:215
+#: ../widgets-v3/post-grid/admin.php:51 ../widgets-v3/post-grid/admin.php:70
+#: ../widgets-v3/post-grid/admin.php:197 ../widgets-v3/post-grid/admin.php:213
+#: ../widgets-v3/post-grid/admin.php:265 ../widgets/content-grid/admin.php:135
+#: ../widgets/content-grid/admin.php:218 ../widgets/cover-image/admin.php:119
+#: ../widgets/cover-image/admin.php:257 ../widgets/post-grid/admin.php:65
+#: ../widgets/post-grid/admin.php:207 ../widgets/products-ticker/admin.php:74
+#: ../widgets/ticker-posts/admin.php:64 ../widgets/ticker/admin.php:59
+msgid "7"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:49
+#: ../widgets-v3/content-grid/admin.php:216
+#: ../widgets-v3/post-grid/admin.php:52 ../widgets-v3/post-grid/admin.php:71
+#: ../widgets-v3/post-grid/admin.php:266 ../widgets/content-grid/admin.php:136
+#: ../widgets/content-grid/admin.php:219 ../widgets/cover-image/admin.php:120
+#: ../widgets/cover-image/admin.php:258 ../widgets/post-grid/admin.php:66
+#: ../widgets/post-grid/admin.php:208 ../widgets/products-ticker/admin.php:75
+#: ../widgets/ticker-posts/admin.php:65 ../widgets/ticker/admin.php:60
+msgid "8"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:50
+#: ../widgets-v3/content-grid/admin.php:217
+#: ../widgets-v3/post-grid/admin.php:53 ../widgets-v3/post-grid/admin.php:72
+#: ../widgets-v3/post-grid/admin.php:267 ../widgets/content-grid/admin.php:137
+#: ../widgets/content-grid/admin.php:220 ../widgets/cover-image/admin.php:121
+#: ../widgets/cover-image/admin.php:259 ../widgets/post-grid/admin.php:67
+#: ../widgets/post-grid/admin.php:209 ../widgets/products-ticker/admin.php:76
+#: ../widgets/ticker-posts/admin.php:66 ../widgets/ticker/admin.php:61
+msgid "9"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:51
+#: ../widgets-v3/content-grid/admin.php:218
+#: ../widgets-v3/post-grid/admin.php:54 ../widgets-v3/post-grid/admin.php:73
+#: ../widgets-v3/post-grid/admin.php:268 ../widgets/content-grid/admin.php:138
+#: ../widgets/content-grid/admin.php:221 ../widgets/cover-image/admin.php:122
+#: ../widgets/cover-image/admin.php:260 ../widgets/post-grid/admin.php:68
+#: ../widgets/post-grid/admin.php:210
+msgid "10"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:52 ../widgets-v3/post-grid/admin.php:55
+#: ../widgets-v3/post-grid/admin.php:74 ../widgets/content-grid/admin.php:139
+#: ../widgets/cover-image/admin.php:123 ../widgets/cover-image/admin.php:261
+#: ../widgets/post-grid/admin.php:69
+msgid "11"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:53 ../widgets-v3/post-grid/admin.php:56
+#: ../widgets-v3/post-grid/admin.php:75 ../widgets/content-grid/admin.php:140
+#: ../widgets/cover-image/admin.php:124 ../widgets/cover-image/admin.php:262
+#: ../widgets/post-grid/admin.php:70
+msgid "12"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:57 ../widgets/content-grid/admin.php:51
+msgid "Grid Unit (Image) Size"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:58
+#: ../widgets-v3/post-grid/admin.php:128 ../widgets/content-grid/admin.php:52
+#: ../widgets/post-grid/admin.php:118
+msgid "Default: 215 (in pixels)"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:64
+#: ../widgets-v3/post-grid/admin.php:134 ../widgets/content-grid/admin.php:95
+#: ../widgets/cover-image/admin.php:79 ../widgets/cover-image/admin.php:217
+#: ../widgets/slider-image/admin.php:100
+#: ../widgets/slider-postimage/admin.php:93
+msgid "Text Styling"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:75
+msgid "Grid Units"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:78
+msgid "Grid Unit"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:84 ../widgets/carousel/admin.php:91
+#: ../widgets/content-blocks/admin.php:106 ../widgets/content-grid/admin.php:67
+#: ../widgets/cover-image/admin.php:51 ../widgets/cover-image/admin.php:189
+#: ../widgets/profile/admin.php:38 ../widgets/vcards/admin.php:87
+msgid "Image"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:88 ../widgets/carousel/admin.php:95
+#: ../widgets/contact-info/admin.php:30 ../widgets/content-blocks/admin.php:94
+#: ../widgets/content-grid/admin.php:71 ../widgets/cover-image/admin.php:55
+#: ../widgets/cover-image/admin.php:193 ../widgets/notice/admin.php:30
+#: ../widgets/slider-image/admin.php:88 ../widgets/vcards/admin.php:30
+msgid "Title"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:96
+msgid "Box Link URL (optional)"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:97
+msgid "Link entire Content Box"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:102 ../widgets/announce/admin.php:79
+#: ../widgets/carousel/admin.php:117 ../widgets/content-blocks/admin.php:148
+#: ../widgets/content-grid/admin.php:90 ../widgets/cover-image/admin.php:74
+#: ../widgets/cover-image/admin.php:212 ../widgets/cta/admin.php:73
+#: ../widgets/slider-image/admin.php:122
+msgid "Open Link In New Window"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:107
+#: ../widgets-v3/content-grid/admin.php:131
+#: ../widgets/content-grid/admin.php:147 ../widgets/content-grid/admin.php:171
+#: ../widgets/cover-image/admin.php:131 ../widgets/cover-image/admin.php:155
+#: ../widgets/cover-image/admin.php:269 ../widgets/cover-image/admin.php:293
+#, php-format
+msgid "Button %1$s Text"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:112
+#: ../widgets-v3/content-grid/admin.php:136
+#: ../widgets/content-grid/admin.php:152 ../widgets/content-grid/admin.php:176
+#: ../widgets/cover-image/admin.php:136 ../widgets/cover-image/admin.php:160
+#: ../widgets/cover-image/admin.php:274 ../widgets/cover-image/admin.php:298
+#, php-format
+msgid "Button %1$s URL"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:118
+#: ../widgets/content-grid/admin.php:158 ../widgets/cover-image/admin.php:142
+#: ../widgets/cover-image/admin.php:280 ../widgets/vcards/admin.php:109
+msgid "Open Link 1 In New Window"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:123
+#: ../widgets-v3/content-grid/admin.php:147
+#: ../widgets/content-grid/admin.php:163 ../widgets/content-grid/admin.php:187
+#: ../widgets/cover-image/admin.php:147 ../widgets/cover-image/admin.php:171
+#: ../widgets/cover-image/admin.php:285 ../widgets/cover-image/admin.php:309
+#, php-format
+msgid "Button %1$s Color"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:127
+#: ../widgets-v3/content-grid/admin.php:151
+#: ../widgets/content-grid/admin.php:167 ../widgets/content-grid/admin.php:191
+#: ../widgets/cover-image/admin.php:151 ../widgets/cover-image/admin.php:175
+#: ../widgets/cover-image/admin.php:289 ../widgets/cover-image/admin.php:313
+#, php-format
+msgid "Button %1$s Text Color"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:142
+#: ../widgets/content-grid/admin.php:182 ../widgets/cover-image/admin.php:166
+#: ../widgets/cover-image/admin.php:304 ../widgets/vcards/admin.php:124
+msgid "Open Link 2 In New Window"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:157
+#: ../widgets-v3/post-grid/admin.php:180
+msgid "Big Grid Unit"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:163
+#: ../widgets-v3/post-grid/admin.php:186
+msgid "Big Grid Unit Size"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:165
+#: ../widgets-v3/post-grid/admin.php:188
+msgid "Rows"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:180
+#: ../widgets-v3/post-grid/admin.php:203
+msgid "Columns"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:181
+#: ../widgets-v3/post-grid/admin.php:204
+msgid "Set this to 1x1 to make it the same size as rest of the grid units."
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:194
+#: ../widgets-v3/post-grid/admin.php:217
+msgid "Big Unit Location"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:198
+#: ../widgets-v3/post-grid/admin.php:221 ../widgets/buttons/admin.php:34
+#: ../widgets/cta/admin.php:82 ../widgets/social-icons/admin.php:73
+msgid "Left"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:199
+#: ../widgets-v3/post-grid/admin.php:222 ../widgets/buttons/admin.php:35
+#: ../widgets/cta/admin.php:83 ../widgets/social-icons/admin.php:72
+msgid "Center"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:200
+#: ../widgets-v3/post-grid/admin.php:223 ../widgets/buttons/admin.php:36
+#: ../widgets/cta/admin.php:84 ../widgets/social-icons/admin.php:74
+msgid "Right"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:204
+msgid "Number of Units"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:205
+msgid "Selecting more than 1 unit will <strong>convert the first grid into a SLIDER</strong>"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:231
+#: ../widgets-v3/post-grid/admin.php:281 ../widgets/announce/admin.php:84
+#: ../widgets/buttons/admin.php:115 ../widgets/carousel/admin.php:124
+#: ../widgets/contact-info/admin.php:79 ../widgets/content-blocks/admin.php:155
+#: ../widgets/content-grid/admin.php:234
+#: ../widgets/content-posts-blocks/admin.php:158
+#: ../widgets/content-products-blocks/admin.php:161
+#: ../widgets/cover-image/admin.php:322 ../widgets/cta/admin.php:124
+#: ../widgets/icon-list/admin.php:75 ../widgets/icon/admin.php:58
+#: ../widgets/notice/admin.php:91 ../widgets/number-blocks/admin.php:142
+#: ../widgets/page-content/admin.php:43 ../widgets/post-grid/admin.php:223
+#: ../widgets/post-list/admin.php:216 ../widgets/postcarousel/admin.php:140
+#: ../widgets/postlistcarousel/admin.php:147
+#: ../widgets/product-list/admin.php:218
+#: ../widgets/productcarousel/admin.php:164
+#: ../widgets/productlistcarousel/admin.php:147
+#: ../widgets/products-carticon/admin.php:66
+#: ../widgets/products-search/admin.php:50
+#: ../widgets/products-ticker/admin.php:119 ../widgets/profile/admin.php:143
+#: ../widgets/slider-image/admin.php:129
+#: ../widgets/slider-postimage/admin.php:147
+#: ../widgets/social-icons/admin.php:101 ../widgets/tabs/admin.php:58
+#: ../widgets/ticker-posts/admin.php:109 ../widgets/ticker/admin.php:95
+#: ../widgets/toggle/admin.php:66 ../widgets/vcards/admin.php:176
+msgid "Widget Options"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:235
+#: ../widgets-v3/post-grid/admin.php:285 ../widgets/announce/admin.php:88
+#: ../widgets/buttons/admin.php:119 ../widgets/carousel/admin.php:128
+#: ../widgets/contact-info/admin.php:83 ../widgets/content-blocks/admin.php:159
+#: ../widgets/content-grid/admin.php:238
+#: ../widgets/content-posts-blocks/admin.php:162
+#: ../widgets/content-products-blocks/admin.php:165
+#: ../widgets/cover-image/admin.php:326 ../widgets/cta/admin.php:128
+#: ../widgets/icon-list/admin.php:79 ../widgets/icon/admin.php:62
+#: ../widgets/notice/admin.php:95 ../widgets/number-blocks/admin.php:146
+#: ../widgets/page-content/admin.php:47 ../widgets/post-grid/admin.php:227
+#: ../widgets/post-list/admin.php:220 ../widgets/postcarousel/admin.php:144
+#: ../widgets/postlistcarousel/admin.php:151
+#: ../widgets/product-list/admin.php:222
+#: ../widgets/productcarousel/admin.php:168
+#: ../widgets/productlistcarousel/admin.php:151
+#: ../widgets/products-carticon/admin.php:70
+#: ../widgets/products-search/admin.php:54
+#: ../widgets/products-ticker/admin.php:123 ../widgets/profile/admin.php:147
+#: ../widgets/slider-image/admin.php:133
+#: ../widgets/slider-postimage/admin.php:151
+#: ../widgets/social-icons/admin.php:105 ../widgets/tabs/admin.php:62
+#: ../widgets/ticker-posts/admin.php:113 ../widgets/ticker/admin.php:99
+#: ../widgets/toggle/admin.php:70 ../widgets/vcards/admin.php:180
+msgid "Custom CSS Class"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:236
+#: ../widgets-v3/post-grid/admin.php:286 ../widgets/announce/admin.php:89
+#: ../widgets/buttons/admin.php:120 ../widgets/carousel/admin.php:129
+#: ../widgets/contact-info/admin.php:84 ../widgets/content-blocks/admin.php:160
+#: ../widgets/content-grid/admin.php:239
+#: ../widgets/content-posts-blocks/admin.php:163
+#: ../widgets/content-products-blocks/admin.php:166
+#: ../widgets/cover-image/admin.php:327 ../widgets/cta/admin.php:129
+#: ../widgets/icon-list/admin.php:80 ../widgets/icon/admin.php:63
+#: ../widgets/notice/admin.php:96 ../widgets/number-blocks/admin.php:147
+#: ../widgets/page-content/admin.php:48 ../widgets/post-grid/admin.php:228
+#: ../widgets/post-list/admin.php:221 ../widgets/postcarousel/admin.php:145
+#: ../widgets/postlistcarousel/admin.php:152
+#: ../widgets/product-list/admin.php:223
+#: ../widgets/productcarousel/admin.php:169
+#: ../widgets/productlistcarousel/admin.php:152
+#: ../widgets/products-carticon/admin.php:71
+#: ../widgets/products-search/admin.php:55
+#: ../widgets/products-ticker/admin.php:124 ../widgets/profile/admin.php:148
+#: ../widgets/slider-image/admin.php:134
+#: ../widgets/slider-postimage/admin.php:152
+#: ../widgets/social-icons/admin.php:106 ../widgets/tabs/admin.php:63
+#: ../widgets/ticker-posts/admin.php:114 ../widgets/ticker/admin.php:100
+#: ../widgets/toggle/admin.php:71 ../widgets/vcards/admin.php:181
+msgid "Give this widget a custom css classname"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:240
+#: ../widgets-v3/post-grid/admin.php:290 ../widgets/announce/admin.php:93
+#: ../widgets/buttons/admin.php:124 ../widgets/carousel/admin.php:133
+#: ../widgets/contact-info/admin.php:88 ../widgets/content-blocks/admin.php:164
+#: ../widgets/content-grid/admin.php:243
+#: ../widgets/content-posts-blocks/admin.php:167
+#: ../widgets/content-products-blocks/admin.php:170
+#: ../widgets/cover-image/admin.php:331 ../widgets/cta/admin.php:133
+#: ../widgets/icon-list/admin.php:84 ../widgets/icon/admin.php:67
+#: ../widgets/notice/admin.php:100 ../widgets/number-blocks/admin.php:151
+#: ../widgets/page-content/admin.php:52 ../widgets/post-grid/admin.php:232
+#: ../widgets/post-list/admin.php:225 ../widgets/postcarousel/admin.php:149
+#: ../widgets/postlistcarousel/admin.php:156
+#: ../widgets/product-list/admin.php:227
+#: ../widgets/productcarousel/admin.php:173
+#: ../widgets/productlistcarousel/admin.php:156
+#: ../widgets/products-carticon/admin.php:75
+#: ../widgets/products-search/admin.php:59
+#: ../widgets/products-ticker/admin.php:128 ../widgets/profile/admin.php:152
+#: ../widgets/slider-image/admin.php:138
+#: ../widgets/slider-postimage/admin.php:156
+#: ../widgets/social-icons/admin.php:110 ../widgets/tabs/admin.php:67
+#: ../widgets/ticker-posts/admin.php:118 ../widgets/ticker/admin.php:104
+#: ../widgets/toggle/admin.php:75 ../widgets/vcards/admin.php:185
+msgid "Margin Top"
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:241
+#: ../widgets-v3/content-grid/admin.php:248
+#: ../widgets-v3/post-grid/admin.php:291 ../widgets-v3/post-grid/admin.php:298
+#: ../widgets/announce/admin.php:94 ../widgets/announce/admin.php:101
+#: ../widgets/buttons/admin.php:125 ../widgets/buttons/admin.php:132
+#: ../widgets/carousel/admin.php:134 ../widgets/carousel/admin.php:141
+#: ../widgets/contact-info/admin.php:89 ../widgets/contact-info/admin.php:96
+#: ../widgets/content-blocks/admin.php:165
+#: ../widgets/content-blocks/admin.php:172
+#: ../widgets/content-grid/admin.php:244 ../widgets/content-grid/admin.php:251
+#: ../widgets/content-posts-blocks/admin.php:168
+#: ../widgets/content-posts-blocks/admin.php:175
+#: ../widgets/content-products-blocks/admin.php:171
+#: ../widgets/content-products-blocks/admin.php:178
+#: ../widgets/cover-image/admin.php:332 ../widgets/cover-image/admin.php:339
+#: ../widgets/cta/admin.php:134 ../widgets/cta/admin.php:141
+#: ../widgets/icon-list/admin.php:85 ../widgets/icon-list/admin.php:92
+#: ../widgets/icon/admin.php:68 ../widgets/icon/admin.php:75
+#: ../widgets/notice/admin.php:101 ../widgets/notice/admin.php:108
+#: ../widgets/number-blocks/admin.php:152
+#: ../widgets/number-blocks/admin.php:159 ../widgets/page-content/admin.php:53
+#: ../widgets/page-content/admin.php:60 ../widgets/post-grid/admin.php:233
+#: ../widgets/post-grid/admin.php:240 ../widgets/post-list/admin.php:226
+#: ../widgets/post-list/admin.php:233 ../widgets/postcarousel/admin.php:150
+#: ../widgets/postcarousel/admin.php:157
+#: ../widgets/postlistcarousel/admin.php:157
+#: ../widgets/postlistcarousel/admin.php:164
+#: ../widgets/product-list/admin.php:228 ../widgets/product-list/admin.php:235
+#: ../widgets/productcarousel/admin.php:174
+#: ../widgets/productcarousel/admin.php:181
+#: ../widgets/productlistcarousel/admin.php:157
+#: ../widgets/productlistcarousel/admin.php:164
+#: ../widgets/products-carticon/admin.php:76
+#: ../widgets/products-carticon/admin.php:83
+#: ../widgets/products-search/admin.php:60
+#: ../widgets/products-search/admin.php:67
+#: ../widgets/products-ticker/admin.php:129
+#: ../widgets/products-ticker/admin.php:136 ../widgets/profile/admin.php:153
+#: ../widgets/profile/admin.php:160 ../widgets/slider-image/admin.php:139
+#: ../widgets/slider-image/admin.php:146
+#: ../widgets/slider-postimage/admin.php:157
+#: ../widgets/slider-postimage/admin.php:164
+#: ../widgets/social-icons/admin.php:111 ../widgets/social-icons/admin.php:118
+#: ../widgets/tabs/admin.php:68 ../widgets/tabs/admin.php:75
+#: ../widgets/ticker-posts/admin.php:119 ../widgets/ticker-posts/admin.php:126
+#: ../widgets/ticker/admin.php:105 ../widgets/ticker/admin.php:112
+#: ../widgets/toggle/admin.php:76 ../widgets/toggle/admin.php:83
+#: ../widgets/vcards/admin.php:186 ../widgets/vcards/admin.php:193
+msgid "(in pixels) Leave empty to load default margins.<br>Hint: You can use negative numbers also."
+msgstr ""
+
+#: ../widgets-v3/content-grid/admin.php:247
+#: ../widgets-v3/post-grid/admin.php:297 ../widgets/announce/admin.php:100
+#: ../widgets/buttons/admin.php:131 ../widgets/carousel/admin.php:140
+#: ../widgets/contact-info/admin.php:95 ../widgets/content-blocks/admin.php:171
+#: ../widgets/content-grid/admin.php:250
+#: ../widgets/content-posts-blocks/admin.php:174
+#: ../widgets/content-products-blocks/admin.php:177
+#: ../widgets/cover-image/admin.php:338 ../widgets/cta/admin.php:140
+#: ../widgets/icon-list/admin.php:91 ../widgets/icon/admin.php:74
+#: ../widgets/notice/admin.php:107 ../widgets/number-blocks/admin.php:158
+#: ../widgets/page-content/admin.php:59 ../widgets/post-grid/admin.php:239
+#: ../widgets/post-list/admin.php:232 ../widgets/postcarousel/admin.php:156
+#: ../widgets/postlistcarousel/admin.php:163
+#: ../widgets/product-list/admin.php:234
+#: ../widgets/productcarousel/admin.php:180
+#: ../widgets/productlistcarousel/admin.php:163
+#: ../widgets/products-carticon/admin.php:82
+#: ../widgets/products-search/admin.php:66
+#: ../widgets/products-ticker/admin.php:135 ../widgets/profile/admin.php:159
+#: ../widgets/slider-image/admin.php:145
+#: ../widgets/slider-postimage/admin.php:163
+#: ../widgets/social-icons/admin.php:117 ../widgets/tabs/admin.php:74
+#: ../widgets/ticker-posts/admin.php:125 ../widgets/ticker/admin.php:111
+#: ../widgets/toggle/admin.php:82 ../widgets/vcards/admin.php:192
+msgid "Margin Bottom"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:24 ../widgets/post-grid/admin.php:24
+msgid "Display Posts in a Grid"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:30 ../widgets/post-grid/admin.php:30
+#: ../widgets/slider-postimage/admin.php:31
+msgid "<strong>Only posts which have a 'Featured Image' will be displayed</strong>"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:60 ../widgets/post-grid/admin.php:54
+msgid "Number of Rows"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:76 ../widgets/content-grid/admin.php:141
+#: ../widgets/cover-image/admin.php:125 ../widgets/cover-image/admin.php:263
+#: ../widgets/post-grid/admin.php:71
+msgid "13"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:77 ../widgets/content-grid/admin.php:142
+#: ../widgets/cover-image/admin.php:126 ../widgets/cover-image/admin.php:264
+#: ../widgets/post-grid/admin.php:72
+msgid "14"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:78 ../widgets/content-grid/admin.php:143
+#: ../widgets/cover-image/admin.php:127 ../widgets/cover-image/admin.php:265
+#: ../widgets/post-grid/admin.php:73
+msgid "15"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:79 ../widgets/post-grid/admin.php:74
+msgid "16"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:80 ../widgets/post-grid/admin.php:75
+msgid "17"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:81 ../widgets/post-grid/admin.php:76
+msgid "18"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:82 ../widgets/post-grid/admin.php:77
+msgid "19"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:83 ../widgets/post-grid/admin.php:78
+msgid "20"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:84 ../widgets/post-grid/admin.php:79
+msgid "21"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:85 ../widgets/post-grid/admin.php:80
+msgid "22"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:86 ../widgets/post-grid/admin.php:81
+msgid "23"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:87 ../widgets/post-grid/admin.php:82
+msgid "24"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:88 ../widgets/post-grid/admin.php:83
+msgid "25"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:89
+msgid "26"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:90
+msgid "27"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:91
+msgid "28"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:92
+msgid "29"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:93
+msgid "30"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:97
+#: ../widgets/content-posts-blocks/admin.php:97
+#: ../widgets/content-products-blocks/admin.php:97
+#: ../widgets/post-grid/admin.php:87 ../widgets/post-list/admin.php:107
+#: ../widgets/postcarousel/admin.php:57
+#: ../widgets/postlistcarousel/admin.php:73
+#: ../widgets/product-list/admin.php:107
+#: ../widgets/productcarousel/admin.php:57
+#: ../widgets/productlistcarousel/admin.php:73
+#: ../widgets/slider-postimage/admin.php:63
+msgid "Offset"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:98
+#: ../widgets/content-posts-blocks/admin.php:98
+#: ../widgets/post-grid/admin.php:88 ../widgets/post-list/admin.php:108
+#: ../widgets/postcarousel/admin.php:58
+#: ../widgets/postlistcarousel/admin.php:74
+#: ../widgets/product-list/admin.php:108
+#: ../widgets/slider-postimage/admin.php:64
+msgid "Number of posts to skip from the start. Leave empty to start from the latest post."
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:104
+#: ../widgets/content-posts-blocks/admin.php:61
+#: ../widgets/content-products-blocks/admin.php:61
+#: ../widgets/post-grid/admin.php:94 ../widgets/post-list/admin.php:59
+#: ../widgets/postcarousel/admin.php:75
+#: ../widgets/postlistcarousel/admin.php:80
+#: ../widgets/product-list/admin.php:59 ../widgets/productcarousel/admin.php:75
+#: ../widgets/productlistcarousel/admin.php:80
+#: ../widgets/slider-postimage/admin.php:81
+#: ../widgets/ticker-posts/admin.php:35
+msgid "Category (Optional)"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:105 ../widgets/post-grid/admin.php:95
+msgid "Only include posts from these categories. Leave empty to display posts from ALL categories."
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:110
+#: ../widgets/content-posts-blocks/admin.php:67
+#: ../widgets/content-products-blocks/admin.php:67
+#: ../widgets/post-grid/admin.php:100 ../widgets/post-list/admin.php:65
+#: ../widgets/postcarousel/admin.php:81
+#: ../widgets/postlistcarousel/admin.php:86
+#: ../widgets/product-list/admin.php:65 ../widgets/productcarousel/admin.php:81
+#: ../widgets/productlistcarousel/admin.php:86
+#: ../widgets/slider-postimage/admin.php:87
+#: ../widgets/ticker-posts/admin.php:41
+msgid "Exclude Category (Optional)"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:111
+#: ../widgets/content-posts-blocks/admin.php:68
+#: ../widgets/post-grid/admin.php:101 ../widgets/post-list/admin.php:66
+#: ../widgets/postcarousel/admin.php:82
+#: ../widgets/postlistcarousel/admin.php:87
+#: ../widgets/slider-postimage/admin.php:88
+#: ../widgets/ticker-posts/admin.php:42
+msgid "Exclude posts from these categories."
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:116
+#: ../widgets/content-posts-blocks/admin.php:50
+#: ../widgets/post-grid/admin.php:106 ../widgets/post-list/admin.php:48
+#: ../widgets/postcarousel/admin.php:64
+#: ../widgets/postlistcarousel/admin.php:92
+#: ../widgets/slider-postimage/admin.php:70
+msgid "'View All Posts' link"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:117
+#: ../widgets/content-posts-blocks/admin.php:51
+#: ../widgets/post-grid/admin.php:107 ../widgets/post-list/admin.php:49
+#: ../widgets/postcarousel/admin.php:65
+#: ../widgets/postlistcarousel/admin.php:93
+#: ../widgets/slider-postimage/admin.php:71
+msgid "Links to your Blog page. If you have a Category selected below, then this will link to the Category Archive page."
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:121
+#: ../widgets/content-posts-blocks/admin.php:55
+#: ../widgets/content-products-blocks/admin.php:55
+#: ../widgets/post-grid/admin.php:111 ../widgets/post-list/admin.php:53
+#: ../widgets/postcarousel/admin.php:69
+#: ../widgets/postlistcarousel/admin.php:97
+#: ../widgets/product-list/admin.php:53 ../widgets/productcarousel/admin.php:69
+#: ../widgets/productlistcarousel/admin.php:97
+#: ../widgets/slider-postimage/admin.php:75
+msgid "Do not display"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:122
+#: ../widgets/content-posts-blocks/admin.php:56
+#: ../widgets/content-products-blocks/admin.php:56
+#: ../widgets/post-grid/admin.php:112 ../widgets/post-list/admin.php:54
+#: ../widgets/postcarousel/admin.php:70
+#: ../widgets/postlistcarousel/admin.php:98
+#: ../widgets/product-list/admin.php:54 ../widgets/productcarousel/admin.php:70
+#: ../widgets/productlistcarousel/admin.php:98
+#: ../widgets/slider-postimage/admin.php:76
+msgid "Show at Top"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:123
+#: ../widgets/content-posts-blocks/admin.php:57
+#: ../widgets/content-products-blocks/admin.php:57
+#: ../widgets/post-grid/admin.php:113 ../widgets/post-list/admin.php:55
+#: ../widgets/postcarousel/admin.php:71
+#: ../widgets/postlistcarousel/admin.php:99
+#: ../widgets/product-list/admin.php:55 ../widgets/productcarousel/admin.php:71
+#: ../widgets/productlistcarousel/admin.php:99
+#: ../widgets/slider-postimage/admin.php:77
+msgid "Show at Bottom"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:127 ../widgets/post-grid/admin.php:117
+msgid "Grid Unit (Post Image) Size"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:145 ../widgets/post-grid/admin.php:124
+msgid "Display Post Titles"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:150 ../widgets/post-grid/admin.php:129
+#: ../widgets/post-list/admin.php:114 ../widgets/postlistcarousel/admin.php:120
+#: ../widgets/productlistcarousel/admin.php:120
+msgid "Individual Posts:"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:155 ../widgets-v3/post-grid/admin.php:227
+#: ../widgets/content-posts-blocks/admin.php:104
+#: ../widgets/post-grid/admin.php:134 ../widgets/post-grid/admin.php:169
+#: ../widgets/post-list/admin.php:119 ../widgets/post-list/admin.php:175
+#: ../widgets/postlistcarousel/admin.php:125
+msgid "Show Author"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:160 ../widgets-v3/post-grid/admin.php:233
+#: ../widgets/content-posts-blocks/admin.php:108
+#: ../widgets/post-grid/admin.php:139 ../widgets/post-grid/admin.php:175
+#: ../widgets/post-list/admin.php:124 ../widgets/post-list/admin.php:180
+#: ../widgets/postlistcarousel/admin.php:130
+msgid "Show Post Date"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:165 ../widgets-v3/post-grid/admin.php:239
+#: ../widgets/content-posts-blocks/admin.php:112
+#: ../widgets/post-grid/admin.php:144 ../widgets/post-grid/admin.php:181
+#: ../widgets/post-list/admin.php:129 ../widgets/post-list/admin.php:185
+#: ../widgets/postlistcarousel/admin.php:135
+msgid "Show number of comments"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:170 ../widgets-v3/post-grid/admin.php:244
+#: ../widgets/content-posts-blocks/admin.php:116
+#: ../widgets/content-products-blocks/admin.php:118
+#: ../widgets/post-grid/admin.php:149 ../widgets/post-grid/admin.php:186
+#: ../widgets/post-list/admin.php:133 ../widgets/post-list/admin.php:189
+#: ../widgets/postlistcarousel/admin.php:139
+#: ../widgets/product-list/admin.php:133 ../widgets/product-list/admin.php:190
+#: ../widgets/productcarousel/admin.php:112
+#: ../widgets/productlistcarousel/admin.php:139
+msgid "Show Categories"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:175 ../widgets-v3/post-grid/admin.php:249
+#: ../widgets/content-posts-blocks/admin.php:120
+#: ../widgets/content-products-blocks/admin.php:122
+#: ../widgets/post-grid/admin.php:154 ../widgets/post-grid/admin.php:191
+#: ../widgets/post-list/admin.php:137 ../widgets/post-list/admin.php:193
+#: ../widgets/postlistcarousel/admin.php:143
+#: ../widgets/product-list/admin.php:137 ../widgets/product-list/admin.php:194
+#: ../widgets/productcarousel/admin.php:116
+#: ../widgets/productlistcarousel/admin.php:143
+msgid "Show Tags"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:254 ../widgets/post-grid/admin.php:196
+#: ../widgets/postcarousel/admin.php:45
+#: ../widgets/postlistcarousel/admin.php:61
+msgid "Number of Posts"
+msgstr ""
+
+#: ../widgets-v3/post-grid/admin.php:255 ../widgets/post-grid/admin.php:197
+msgid "Selecting more than 1 post will <strong>convert the first grid into a SLIDER</strong>"
+msgstr ""
+
 #: ../widgets/announce/admin.php:25
 msgid "Display Announcement Message"
 msgstr ""
@@ -1586,212 +2461,12 @@ msgstr ""
 msgid "Link URL (Optional)"
 msgstr ""
 
-#: ../widgets/announce/admin.php:79 ../widgets/carousel/admin.php:117
-#: ../widgets/content-blocks/admin.php:148 ../widgets/content-grid/admin.php:90
-#: ../widgets/cover-image/admin.php:74 ../widgets/cover-image/admin.php:212
-#: ../widgets/cta/admin.php:73 ../widgets/slider-image/admin.php:122
-msgid "Open Link In New Window"
-msgstr ""
-
-#: ../widgets/announce/admin.php:84 ../widgets/buttons/admin.php:115
-#: ../widgets/carousel/admin.php:124 ../widgets/contact-info/admin.php:79
-#: ../widgets/content-blocks/admin.php:155
-#: ../widgets/content-grid/admin.php:234
-#: ../widgets/content-posts-blocks/admin.php:158
-#: ../widgets/content-products-blocks/admin.php:161
-#: ../widgets/cover-image/admin.php:322 ../widgets/cta/admin.php:124
-#: ../widgets/icon-list/admin.php:75 ../widgets/icon/admin.php:58
-#: ../widgets/notice/admin.php:91 ../widgets/number-blocks/admin.php:142
-#: ../widgets/page-content/admin.php:43 ../widgets/post-grid/admin.php:219
-#: ../widgets/post-list/admin.php:216 ../widgets/postcarousel/admin.php:140
-#: ../widgets/postlistcarousel/admin.php:147
-#: ../widgets/product-list/admin.php:218
-#: ../widgets/productcarousel/admin.php:164
-#: ../widgets/productlistcarousel/admin.php:147
-#: ../widgets/products-carticon/admin.php:66
-#: ../widgets/products-search/admin.php:50
-#: ../widgets/products-ticker/admin.php:119 ../widgets/profile/admin.php:143
-#: ../widgets/slider-image/admin.php:129
-#: ../widgets/slider-postimage/admin.php:147
-#: ../widgets/social-icons/admin.php:101 ../widgets/tabs/admin.php:58
-#: ../widgets/ticker-posts/admin.php:109 ../widgets/ticker/admin.php:95
-#: ../widgets/toggle/admin.php:66 ../widgets/vcards/admin.php:176
-msgid "Widget Options"
-msgstr ""
-
-#: ../widgets/announce/admin.php:88 ../widgets/buttons/admin.php:119
-#: ../widgets/carousel/admin.php:128 ../widgets/contact-info/admin.php:83
-#: ../widgets/content-blocks/admin.php:159
-#: ../widgets/content-grid/admin.php:238
-#: ../widgets/content-posts-blocks/admin.php:162
-#: ../widgets/content-products-blocks/admin.php:165
-#: ../widgets/cover-image/admin.php:326 ../widgets/cta/admin.php:128
-#: ../widgets/icon-list/admin.php:79 ../widgets/icon/admin.php:62
-#: ../widgets/notice/admin.php:95 ../widgets/number-blocks/admin.php:146
-#: ../widgets/page-content/admin.php:47 ../widgets/post-grid/admin.php:223
-#: ../widgets/post-list/admin.php:220 ../widgets/postcarousel/admin.php:144
-#: ../widgets/postlistcarousel/admin.php:151
-#: ../widgets/product-list/admin.php:222
-#: ../widgets/productcarousel/admin.php:168
-#: ../widgets/productlistcarousel/admin.php:151
-#: ../widgets/products-carticon/admin.php:70
-#: ../widgets/products-search/admin.php:54
-#: ../widgets/products-ticker/admin.php:123 ../widgets/profile/admin.php:147
-#: ../widgets/slider-image/admin.php:133
-#: ../widgets/slider-postimage/admin.php:151
-#: ../widgets/social-icons/admin.php:105 ../widgets/tabs/admin.php:62
-#: ../widgets/ticker-posts/admin.php:113 ../widgets/ticker/admin.php:99
-#: ../widgets/toggle/admin.php:70 ../widgets/vcards/admin.php:180
-msgid "Custom CSS Class"
-msgstr ""
-
-#: ../widgets/announce/admin.php:89 ../widgets/buttons/admin.php:120
-#: ../widgets/carousel/admin.php:129 ../widgets/contact-info/admin.php:84
-#: ../widgets/content-blocks/admin.php:160
-#: ../widgets/content-grid/admin.php:239
-#: ../widgets/content-posts-blocks/admin.php:163
-#: ../widgets/content-products-blocks/admin.php:166
-#: ../widgets/cover-image/admin.php:327 ../widgets/cta/admin.php:129
-#: ../widgets/icon-list/admin.php:80 ../widgets/icon/admin.php:63
-#: ../widgets/notice/admin.php:96 ../widgets/number-blocks/admin.php:147
-#: ../widgets/page-content/admin.php:48 ../widgets/post-grid/admin.php:224
-#: ../widgets/post-list/admin.php:221 ../widgets/postcarousel/admin.php:145
-#: ../widgets/postlistcarousel/admin.php:152
-#: ../widgets/product-list/admin.php:223
-#: ../widgets/productcarousel/admin.php:169
-#: ../widgets/productlistcarousel/admin.php:152
-#: ../widgets/products-carticon/admin.php:71
-#: ../widgets/products-search/admin.php:55
-#: ../widgets/products-ticker/admin.php:124 ../widgets/profile/admin.php:148
-#: ../widgets/slider-image/admin.php:134
-#: ../widgets/slider-postimage/admin.php:152
-#: ../widgets/social-icons/admin.php:106 ../widgets/tabs/admin.php:63
-#: ../widgets/ticker-posts/admin.php:114 ../widgets/ticker/admin.php:100
-#: ../widgets/toggle/admin.php:71 ../widgets/vcards/admin.php:181
-msgid "Give this widget a custom css classname"
-msgstr ""
-
-#: ../widgets/announce/admin.php:93 ../widgets/buttons/admin.php:124
-#: ../widgets/carousel/admin.php:133 ../widgets/contact-info/admin.php:88
-#: ../widgets/content-blocks/admin.php:164
-#: ../widgets/content-grid/admin.php:243
-#: ../widgets/content-posts-blocks/admin.php:167
-#: ../widgets/content-products-blocks/admin.php:170
-#: ../widgets/cover-image/admin.php:331 ../widgets/cta/admin.php:133
-#: ../widgets/icon-list/admin.php:84 ../widgets/icon/admin.php:67
-#: ../widgets/notice/admin.php:100 ../widgets/number-blocks/admin.php:151
-#: ../widgets/page-content/admin.php:52 ../widgets/post-grid/admin.php:228
-#: ../widgets/post-list/admin.php:225 ../widgets/postcarousel/admin.php:149
-#: ../widgets/postlistcarousel/admin.php:156
-#: ../widgets/product-list/admin.php:227
-#: ../widgets/productcarousel/admin.php:173
-#: ../widgets/productlistcarousel/admin.php:156
-#: ../widgets/products-carticon/admin.php:75
-#: ../widgets/products-search/admin.php:59
-#: ../widgets/products-ticker/admin.php:128 ../widgets/profile/admin.php:152
-#: ../widgets/slider-image/admin.php:138
-#: ../widgets/slider-postimage/admin.php:156
-#: ../widgets/social-icons/admin.php:110 ../widgets/tabs/admin.php:67
-#: ../widgets/ticker-posts/admin.php:118 ../widgets/ticker/admin.php:104
-#: ../widgets/toggle/admin.php:75 ../widgets/vcards/admin.php:185
-msgid "Margin Top"
-msgstr ""
-
-#: ../widgets/announce/admin.php:94 ../widgets/announce/admin.php:101
-#: ../widgets/buttons/admin.php:125 ../widgets/buttons/admin.php:132
-#: ../widgets/carousel/admin.php:134 ../widgets/carousel/admin.php:141
-#: ../widgets/contact-info/admin.php:89 ../widgets/contact-info/admin.php:96
-#: ../widgets/content-blocks/admin.php:165
-#: ../widgets/content-blocks/admin.php:172
-#: ../widgets/content-grid/admin.php:244 ../widgets/content-grid/admin.php:251
-#: ../widgets/content-posts-blocks/admin.php:168
-#: ../widgets/content-posts-blocks/admin.php:175
-#: ../widgets/content-products-blocks/admin.php:171
-#: ../widgets/content-products-blocks/admin.php:178
-#: ../widgets/cover-image/admin.php:332 ../widgets/cover-image/admin.php:339
-#: ../widgets/cta/admin.php:134 ../widgets/cta/admin.php:141
-#: ../widgets/icon-list/admin.php:85 ../widgets/icon-list/admin.php:92
-#: ../widgets/icon/admin.php:68 ../widgets/icon/admin.php:75
-#: ../widgets/notice/admin.php:101 ../widgets/notice/admin.php:108
-#: ../widgets/number-blocks/admin.php:152
-#: ../widgets/number-blocks/admin.php:159 ../widgets/page-content/admin.php:53
-#: ../widgets/page-content/admin.php:60 ../widgets/post-grid/admin.php:229
-#: ../widgets/post-grid/admin.php:236 ../widgets/post-list/admin.php:226
-#: ../widgets/post-list/admin.php:233 ../widgets/postcarousel/admin.php:150
-#: ../widgets/postcarousel/admin.php:157
-#: ../widgets/postlistcarousel/admin.php:157
-#: ../widgets/postlistcarousel/admin.php:164
-#: ../widgets/product-list/admin.php:228 ../widgets/product-list/admin.php:235
-#: ../widgets/productcarousel/admin.php:174
-#: ../widgets/productcarousel/admin.php:181
-#: ../widgets/productlistcarousel/admin.php:157
-#: ../widgets/productlistcarousel/admin.php:164
-#: ../widgets/products-carticon/admin.php:76
-#: ../widgets/products-carticon/admin.php:83
-#: ../widgets/products-search/admin.php:60
-#: ../widgets/products-search/admin.php:67
-#: ../widgets/products-ticker/admin.php:129
-#: ../widgets/products-ticker/admin.php:136 ../widgets/profile/admin.php:153
-#: ../widgets/profile/admin.php:160 ../widgets/slider-image/admin.php:139
-#: ../widgets/slider-image/admin.php:146
-#: ../widgets/slider-postimage/admin.php:157
-#: ../widgets/slider-postimage/admin.php:164
-#: ../widgets/social-icons/admin.php:111 ../widgets/social-icons/admin.php:118
-#: ../widgets/tabs/admin.php:68 ../widgets/tabs/admin.php:75
-#: ../widgets/ticker-posts/admin.php:119 ../widgets/ticker-posts/admin.php:126
-#: ../widgets/ticker/admin.php:105 ../widgets/ticker/admin.php:112
-#: ../widgets/toggle/admin.php:76 ../widgets/toggle/admin.php:83
-#: ../widgets/vcards/admin.php:186 ../widgets/vcards/admin.php:193
-msgid "(in pixels) Leave empty to load default margins.<br>Hint: You can use negative numbers also."
-msgstr ""
-
-#: ../widgets/announce/admin.php:100 ../widgets/buttons/admin.php:131
-#: ../widgets/carousel/admin.php:140 ../widgets/contact-info/admin.php:95
-#: ../widgets/content-blocks/admin.php:171
-#: ../widgets/content-grid/admin.php:250
-#: ../widgets/content-posts-blocks/admin.php:174
-#: ../widgets/content-products-blocks/admin.php:177
-#: ../widgets/cover-image/admin.php:338 ../widgets/cta/admin.php:140
-#: ../widgets/icon-list/admin.php:91 ../widgets/icon/admin.php:74
-#: ../widgets/notice/admin.php:107 ../widgets/number-blocks/admin.php:158
-#: ../widgets/page-content/admin.php:59 ../widgets/post-grid/admin.php:235
-#: ../widgets/post-list/admin.php:232 ../widgets/postcarousel/admin.php:156
-#: ../widgets/postlistcarousel/admin.php:163
-#: ../widgets/product-list/admin.php:234
-#: ../widgets/productcarousel/admin.php:180
-#: ../widgets/productlistcarousel/admin.php:163
-#: ../widgets/products-carticon/admin.php:82
-#: ../widgets/products-search/admin.php:66
-#: ../widgets/products-ticker/admin.php:135 ../widgets/profile/admin.php:159
-#: ../widgets/slider-image/admin.php:145
-#: ../widgets/slider-postimage/admin.php:163
-#: ../widgets/social-icons/admin.php:117 ../widgets/tabs/admin.php:74
-#: ../widgets/ticker-posts/admin.php:125 ../widgets/ticker/admin.php:111
-#: ../widgets/toggle/admin.php:82 ../widgets/vcards/admin.php:192
-msgid "Margin Bottom"
-msgstr ""
-
 #: ../widgets/buttons/admin.php:25
 msgid "Display Buttons"
 msgstr ""
 
 #: ../widgets/buttons/admin.php:30 ../widgets/cta/admin.php:78
 msgid "Alignment"
-msgstr ""
-
-#: ../widgets/buttons/admin.php:34 ../widgets/cta/admin.php:82
-#: ../widgets/social-icons/admin.php:73
-msgid "Left"
-msgstr ""
-
-#: ../widgets/buttons/admin.php:35 ../widgets/cta/admin.php:83
-#: ../widgets/social-icons/admin.php:72
-msgid "Center"
-msgstr ""
-
-#: ../widgets/buttons/admin.php:36 ../widgets/cta/admin.php:84
-#: ../widgets/social-icons/admin.php:74
-msgid "Right"
 msgstr ""
 
 #: ../widgets/buttons/admin.php:40
@@ -1969,27 +2644,6 @@ msgstr ""
 msgid "Title (optional)"
 msgstr ""
 
-#: ../widgets/carousel/admin.php:33 ../widgets/carousel/admin.php:99
-#: ../widgets/contact-info/admin.php:34 ../widgets/content-blocks/admin.php:34
-#: ../widgets/content-blocks/admin.php:98 ../widgets/content-grid/admin.php:34
-#: ../widgets/content-grid/admin.php:75
-#: ../widgets/content-posts-blocks/admin.php:33
-#: ../widgets/content-products-blocks/admin.php:33
-#: ../widgets/cover-image/admin.php:34 ../widgets/cover-image/admin.php:59
-#: ../widgets/cover-image/admin.php:197 ../widgets/icon-list/admin.php:34
-#: ../widgets/notice/admin.php:34 ../widgets/number-blocks/admin.php:34
-#: ../widgets/post-grid/admin.php:37 ../widgets/post-list/admin.php:33
-#: ../widgets/postcarousel/admin.php:33
-#: ../widgets/postlistcarousel/admin.php:33
-#: ../widgets/product-list/admin.php:33 ../widgets/productcarousel/admin.php:33
-#: ../widgets/productlistcarousel/admin.php:33 ../widgets/profile/admin.php:34
-#: ../widgets/slider-image/admin.php:34
-#: ../widgets/slider-postimage/admin.php:38
-#: ../widgets/social-icons/admin.php:34 ../widgets/tabs/admin.php:34
-#: ../widgets/toggle/admin.php:34 ../widgets/vcards/admin.php:34
-msgid "Sub Title (optional)"
-msgstr ""
-
 #: ../widgets/carousel/admin.php:37 ../widgets/postcarousel/admin.php:37
 #: ../widgets/postlistcarousel/admin.php:53
 #: ../widgets/productcarousel/admin.php:37
@@ -2113,21 +2767,6 @@ msgstr ""
 msgid "Only 4 carousel items available in the Free version of the theme."
 msgstr ""
 
-#: ../widgets/carousel/admin.php:91 ../widgets/content-blocks/admin.php:106
-#: ../widgets/content-grid/admin.php:67 ../widgets/cover-image/admin.php:51
-#: ../widgets/cover-image/admin.php:189 ../widgets/profile/admin.php:38
-#: ../widgets/vcards/admin.php:87
-msgid "Image"
-msgstr ""
-
-#: ../widgets/carousel/admin.php:95 ../widgets/contact-info/admin.php:30
-#: ../widgets/content-blocks/admin.php:94 ../widgets/content-grid/admin.php:71
-#: ../widgets/cover-image/admin.php:55 ../widgets/cover-image/admin.php:193
-#: ../widgets/notice/admin.php:30 ../widgets/slider-image/admin.php:88
-#: ../widgets/vcards/admin.php:30
-msgid "Title"
-msgstr ""
-
 #: ../widgets/carousel/admin.php:103 ../widgets/cta/admin.php:49
 #: ../widgets/slider-image/admin.php:96
 msgid "Description"
@@ -2138,7 +2777,7 @@ msgid "Link Text (optional)"
 msgstr ""
 
 #: ../widgets/carousel/admin.php:109 ../widgets/content-blocks/admin.php:140
-#: ../widgets/cta/view.php:8 ../widgets/profile/view.php:8
+#: ../widgets/cta/view.php:8 ../widgets/profile/view.php:11
 #: ../widgets/slider-image/admin.php:114
 msgid "Know More"
 msgstr ""
@@ -2158,35 +2797,35 @@ msgstr ""
 msgid "%1$s %3$s %4$sNo preview available.%5$s %2$s"
 msgstr ""
 
-#: ../widgets/class-hk-widget.php:368
+#: ../widgets/class-hk-widget.php:372
 msgid "Select Icon"
 msgstr ""
 
-#: ../widgets/class-hk-widget.php:371
+#: ../widgets/class-hk-widget.php:375
 msgid "Remove Icon"
 msgstr ""
 
-#: ../widgets/class-hk-widget.php:395
+#: ../widgets/class-hk-widget.php:399
 msgid "Select Image"
 msgstr ""
 
-#: ../widgets/class-hk-widget.php:395
+#: ../widgets/class-hk-widget.php:399
 msgid "Set Image"
 msgstr ""
 
-#: ../widgets/class-hk-widget.php:402
+#: ../widgets/class-hk-widget.php:406
 msgid "Add Image"
 msgstr ""
 
-#: ../widgets/class-hk-widget.php:403
+#: ../widgets/class-hk-widget.php:407
 msgid "Remove Image"
 msgstr ""
 
-#: ../widgets/class-hk-widget.php:457
+#: ../widgets/class-hk-widget.php:461
 msgid "Add"
 msgstr ""
 
-#: ../widgets/class-hk-widget.php:466
+#: ../widgets/class-hk-widget.php:470
 msgid "Group"
 msgstr ""
 
@@ -2240,96 +2879,6 @@ msgstr ""
 msgid "Blocks Style"
 msgstr ""
 
-#: ../widgets/content-blocks/admin.php:51 ../widgets/content-grid/admin.php:38
-#: ../widgets/content-posts-blocks/admin.php:73
-#: ../widgets/content-products-blocks/admin.php:73
-#: ../widgets/number-blocks/admin.php:38 ../widgets/post-grid/admin.php:41
-#: ../widgets/post-list/admin.php:71 ../widgets/product-list/admin.php:71
-#: ../widgets/vcards/admin.php:38
-msgid "Number Of Columns"
-msgstr ""
-
-#: ../widgets/content-blocks/admin.php:55 ../widgets/content-grid/admin.php:129
-#: ../widgets/content-grid/admin.php:212
-#: ../widgets/content-posts-blocks/admin.php:77
-#: ../widgets/content-products-blocks/admin.php:77
-#: ../widgets/cover-image/admin.php:113 ../widgets/cover-image/admin.php:251
-#: ../widgets/number-blocks/admin.php:42 ../widgets/post-grid/admin.php:59
-#: ../widgets/post-grid/admin.php:191 ../widgets/post-list/admin.php:75
-#: ../widgets/postcarousel/admin.php:50
-#: ../widgets/postlistcarousel/admin.php:66
-#: ../widgets/product-list/admin.php:75 ../widgets/productcarousel/admin.php:50
-#: ../widgets/productlistcarousel/admin.php:66
-#: ../widgets/slider-postimage/admin.php:56 ../widgets/vcards/admin.php:42
-msgid "1"
-msgstr ""
-
-#: ../widgets/content-blocks/admin.php:56 ../widgets/content-grid/admin.php:44
-#: ../widgets/content-grid/admin.php:130 ../widgets/content-grid/admin.php:213
-#: ../widgets/content-posts-blocks/admin.php:78
-#: ../widgets/content-products-blocks/admin.php:78
-#: ../widgets/cover-image/admin.php:114 ../widgets/cover-image/admin.php:252
-#: ../widgets/number-blocks/admin.php:43 ../widgets/post-grid/admin.php:47
-#: ../widgets/post-grid/admin.php:60 ../widgets/post-grid/admin.php:192
-#: ../widgets/post-list/admin.php:76 ../widgets/postcarousel/admin.php:51
-#: ../widgets/postlistcarousel/admin.php:67
-#: ../widgets/product-list/admin.php:76 ../widgets/productcarousel/admin.php:51
-#: ../widgets/productlistcarousel/admin.php:67
-#: ../widgets/products-ticker/admin.php:69
-#: ../widgets/slider-postimage/admin.php:57
-#: ../widgets/ticker-posts/admin.php:59 ../widgets/ticker/admin.php:54
-#: ../widgets/vcards/admin.php:43
-msgid "2"
-msgstr ""
-
-#: ../widgets/content-blocks/admin.php:57 ../widgets/content-grid/admin.php:45
-#: ../widgets/content-grid/admin.php:131 ../widgets/content-grid/admin.php:214
-#: ../widgets/content-posts-blocks/admin.php:79
-#: ../widgets/content-products-blocks/admin.php:79
-#: ../widgets/cover-image/admin.php:115 ../widgets/cover-image/admin.php:253
-#: ../widgets/number-blocks/admin.php:44 ../widgets/post-grid/admin.php:48
-#: ../widgets/post-grid/admin.php:61 ../widgets/post-grid/admin.php:193
-#: ../widgets/post-list/admin.php:77 ../widgets/postcarousel/admin.php:52
-#: ../widgets/postlistcarousel/admin.php:68
-#: ../widgets/product-list/admin.php:77 ../widgets/productcarousel/admin.php:52
-#: ../widgets/productlistcarousel/admin.php:68
-#: ../widgets/products-ticker/admin.php:70
-#: ../widgets/slider-postimage/admin.php:58
-#: ../widgets/ticker-posts/admin.php:60 ../widgets/ticker/admin.php:55
-#: ../widgets/vcards/admin.php:44
-msgid "3"
-msgstr ""
-
-#: ../widgets/content-blocks/admin.php:58 ../widgets/content-grid/admin.php:46
-#: ../widgets/content-grid/admin.php:132 ../widgets/content-grid/admin.php:215
-#: ../widgets/content-posts-blocks/admin.php:80
-#: ../widgets/content-products-blocks/admin.php:80
-#: ../widgets/cover-image/admin.php:116 ../widgets/cover-image/admin.php:254
-#: ../widgets/number-blocks/admin.php:45 ../widgets/post-grid/admin.php:49
-#: ../widgets/post-grid/admin.php:62 ../widgets/post-grid/admin.php:194
-#: ../widgets/postcarousel/admin.php:53
-#: ../widgets/postlistcarousel/admin.php:69
-#: ../widgets/productcarousel/admin.php:53
-#: ../widgets/productlistcarousel/admin.php:69
-#: ../widgets/products-ticker/admin.php:71
-#: ../widgets/slider-postimage/admin.php:59
-#: ../widgets/ticker-posts/admin.php:61 ../widgets/ticker/admin.php:56
-#: ../widgets/vcards/admin.php:45
-msgid "4"
-msgstr ""
-
-#: ../widgets/content-blocks/admin.php:59 ../widgets/content-grid/admin.php:47
-#: ../widgets/content-grid/admin.php:133 ../widgets/content-grid/admin.php:216
-#: ../widgets/content-posts-blocks/admin.php:81
-#: ../widgets/content-products-blocks/admin.php:81
-#: ../widgets/cover-image/admin.php:117 ../widgets/cover-image/admin.php:255
-#: ../widgets/number-blocks/admin.php:46 ../widgets/post-grid/admin.php:50
-#: ../widgets/post-grid/admin.php:63 ../widgets/post-grid/admin.php:195
-#: ../widgets/products-ticker/admin.php:72 ../widgets/ticker-posts/admin.php:62
-#: ../widgets/ticker/admin.php:57 ../widgets/vcards/admin.php:46
-msgid "5"
-msgstr ""
-
 #: ../widgets/content-blocks/admin.php:63
 #: ../widgets/content-posts-blocks/admin.php:85
 #: ../widgets/content-products-blocks/admin.php:85
@@ -2377,32 +2926,15 @@ msgstr ""
 msgid "(in pixels) Leave empty for default icon size"
 msgstr ""
 
-#: ../widgets/content-blocks/view.php:119
-#: ../widgets/content-posts-blocks/view.php:113 ../widgets/cta/view.php:9
-#: ../widgets/profile/view.php:9
+#: ../widgets/content-blocks/view.php:120
+#: ../widgets/content-posts-blocks/view.php:111 ../widgets/cta/view.php:9
+#: ../widgets/profile/view.php:12
 #, php-format
 msgid "Read More %s"
 msgstr ""
 
-#: ../widgets/content-grid/admin.php:25
-msgid "Display Content in a Grid"
-msgstr ""
-
-#: ../widgets/content-grid/admin.php:30 ../widgets/cover-image/admin.php:30
-#: ../widgets/post-grid/admin.php:33
-msgid "Title (Optional)"
-msgstr ""
-
 #: ../widgets/content-grid/admin.php:39 ../widgets/post-grid/admin.php:42
 msgid "First grid takes up 2 columns by default. <br/> (You can change it to standard 1x1 size in 'First Grid' options below)"
-msgstr ""
-
-#: ../widgets/content-grid/admin.php:51
-msgid "Grid Unit (Image) Size"
-msgstr ""
-
-#: ../widgets/content-grid/admin.php:52 ../widgets/post-grid/admin.php:118
-msgid "Default: 215 (in pixels)"
 msgstr ""
 
 #: ../widgets/content-grid/admin.php:58
@@ -2417,12 +2949,6 @@ msgstr ""
 #: ../widgets/cover-image/admin.php:203
 #, php-format
 msgid "Use &lt;big&gt; tag for big font size. Example:%3$s%1$s&lt;big&gt;Huge Words&lt;/big&gt;%2$s"
-msgstr ""
-
-#: ../widgets/content-grid/admin.php:95 ../widgets/cover-image/admin.php:79
-#: ../widgets/cover-image/admin.php:217 ../widgets/slider-image/admin.php:100
-#: ../widgets/slider-postimage/admin.php:93
-msgid "Text Styling"
 msgstr ""
 
 #: ../widgets/content-grid/admin.php:106 ../widgets/cover-image/admin.php:90
@@ -2490,116 +3016,15 @@ msgstr ""
 msgid "0"
 msgstr ""
 
-#: ../widgets/content-grid/admin.php:134 ../widgets/content-grid/admin.php:217
-#: ../widgets/cover-image/admin.php:118 ../widgets/cover-image/admin.php:256
-#: ../widgets/post-grid/admin.php:64 ../widgets/post-grid/admin.php:196
-#: ../widgets/products-ticker/admin.php:73 ../widgets/ticker-posts/admin.php:63
-#: ../widgets/ticker/admin.php:58
-msgid "6"
-msgstr ""
-
-#: ../widgets/content-grid/admin.php:135 ../widgets/content-grid/admin.php:218
-#: ../widgets/cover-image/admin.php:119 ../widgets/cover-image/admin.php:257
-#: ../widgets/post-grid/admin.php:65 ../widgets/post-grid/admin.php:197
-#: ../widgets/products-ticker/admin.php:74 ../widgets/ticker-posts/admin.php:64
-#: ../widgets/ticker/admin.php:59
-msgid "7"
-msgstr ""
-
-#: ../widgets/content-grid/admin.php:136 ../widgets/content-grid/admin.php:219
-#: ../widgets/cover-image/admin.php:120 ../widgets/cover-image/admin.php:258
-#: ../widgets/post-grid/admin.php:66 ../widgets/post-grid/admin.php:198
-#: ../widgets/products-ticker/admin.php:75 ../widgets/ticker-posts/admin.php:65
-#: ../widgets/ticker/admin.php:60
-msgid "8"
-msgstr ""
-
-#: ../widgets/content-grid/admin.php:137 ../widgets/content-grid/admin.php:220
-#: ../widgets/cover-image/admin.php:121 ../widgets/cover-image/admin.php:259
-#: ../widgets/post-grid/admin.php:67 ../widgets/post-grid/admin.php:199
-#: ../widgets/products-ticker/admin.php:76 ../widgets/ticker-posts/admin.php:66
-#: ../widgets/ticker/admin.php:61
-msgid "9"
-msgstr ""
-
-#: ../widgets/content-grid/admin.php:138 ../widgets/content-grid/admin.php:221
-#: ../widgets/cover-image/admin.php:122 ../widgets/cover-image/admin.php:260
-#: ../widgets/post-grid/admin.php:68 ../widgets/post-grid/admin.php:200
-msgid "10"
-msgstr ""
-
-#: ../widgets/content-grid/admin.php:139 ../widgets/cover-image/admin.php:123
-#: ../widgets/cover-image/admin.php:261 ../widgets/post-grid/admin.php:69
-msgid "11"
-msgstr ""
-
-#: ../widgets/content-grid/admin.php:140 ../widgets/cover-image/admin.php:124
-#: ../widgets/cover-image/admin.php:262 ../widgets/post-grid/admin.php:70
-msgid "12"
-msgstr ""
-
-#: ../widgets/content-grid/admin.php:141 ../widgets/cover-image/admin.php:125
-#: ../widgets/cover-image/admin.php:263 ../widgets/post-grid/admin.php:71
-msgid "13"
-msgstr ""
-
-#: ../widgets/content-grid/admin.php:142 ../widgets/cover-image/admin.php:126
-#: ../widgets/cover-image/admin.php:264 ../widgets/post-grid/admin.php:72
-msgid "14"
-msgstr ""
-
-#: ../widgets/content-grid/admin.php:143 ../widgets/cover-image/admin.php:127
-#: ../widgets/cover-image/admin.php:265 ../widgets/post-grid/admin.php:73
-msgid "15"
-msgstr ""
-
-#: ../widgets/content-grid/admin.php:147 ../widgets/content-grid/admin.php:171
-#: ../widgets/cover-image/admin.php:131 ../widgets/cover-image/admin.php:155
-#: ../widgets/cover-image/admin.php:269 ../widgets/cover-image/admin.php:293
-#, php-format
-msgid "Button %1$s Text"
-msgstr ""
-
-#: ../widgets/content-grid/admin.php:152 ../widgets/content-grid/admin.php:176
-#: ../widgets/cover-image/admin.php:136 ../widgets/cover-image/admin.php:160
-#: ../widgets/cover-image/admin.php:274 ../widgets/cover-image/admin.php:298
-#, php-format
-msgid "Button %1$s URL"
-msgstr ""
-
-#: ../widgets/content-grid/admin.php:158 ../widgets/cover-image/admin.php:142
-#: ../widgets/cover-image/admin.php:280 ../widgets/vcards/admin.php:109
-msgid "Open Link 1 In New Window"
-msgstr ""
-
-#: ../widgets/content-grid/admin.php:163 ../widgets/content-grid/admin.php:187
-#: ../widgets/cover-image/admin.php:147 ../widgets/cover-image/admin.php:171
-#: ../widgets/cover-image/admin.php:285 ../widgets/cover-image/admin.php:309
-#, php-format
-msgid "Button %1$s Color"
-msgstr ""
-
-#: ../widgets/content-grid/admin.php:167 ../widgets/content-grid/admin.php:191
-#: ../widgets/cover-image/admin.php:151 ../widgets/cover-image/admin.php:175
-#: ../widgets/cover-image/admin.php:289 ../widgets/cover-image/admin.php:313
-#, php-format
-msgid "Button %1$s Text Color"
-msgstr ""
-
-#: ../widgets/content-grid/admin.php:182 ../widgets/cover-image/admin.php:166
-#: ../widgets/cover-image/admin.php:304 ../widgets/vcards/admin.php:124
-msgid "Open Link 2 In New Window"
-msgstr ""
-
-#: ../widgets/content-grid/admin.php:197 ../widgets/post-grid/admin.php:154
+#: ../widgets/content-grid/admin.php:197 ../widgets/post-grid/admin.php:159
 msgid "First Grid"
 msgstr ""
 
-#: ../widgets/content-grid/admin.php:202 ../widgets/post-grid/admin.php:159
+#: ../widgets/content-grid/admin.php:202 ../widgets/post-grid/admin.php:164
 msgid "Display as Standard 1x1 Size"
 msgstr ""
 
-#: ../widgets/content-grid/admin.php:203 ../widgets/post-grid/admin.php:160
+#: ../widgets/content-grid/admin.php:203 ../widgets/post-grid/admin.php:165
 msgid "By default, first grid is double in size and takes up space of 2 Columns x 2 Rows"
 msgstr ""
 
@@ -2615,94 +3040,12 @@ msgstr ""
 msgid "Display Styled Content Blocks (Posts)"
 msgstr ""
 
-#: ../widgets/content-posts-blocks/admin.php:50
-#: ../widgets/post-grid/admin.php:106 ../widgets/post-list/admin.php:48
-#: ../widgets/postcarousel/admin.php:64
-#: ../widgets/postlistcarousel/admin.php:92
-#: ../widgets/slider-postimage/admin.php:70
-msgid "'View All Posts' link"
-msgstr ""
-
-#: ../widgets/content-posts-blocks/admin.php:51
-#: ../widgets/post-grid/admin.php:107 ../widgets/post-list/admin.php:49
-#: ../widgets/postcarousel/admin.php:65
-#: ../widgets/postlistcarousel/admin.php:93
-#: ../widgets/slider-postimage/admin.php:71
-msgid "Links to your Blog page. If you have a Category selected below, then this will link to the Category Archive page."
-msgstr ""
-
-#: ../widgets/content-posts-blocks/admin.php:55
-#: ../widgets/content-products-blocks/admin.php:55
-#: ../widgets/post-grid/admin.php:111 ../widgets/post-list/admin.php:53
-#: ../widgets/postcarousel/admin.php:69
-#: ../widgets/postlistcarousel/admin.php:97
-#: ../widgets/product-list/admin.php:53 ../widgets/productcarousel/admin.php:69
-#: ../widgets/productlistcarousel/admin.php:97
-#: ../widgets/slider-postimage/admin.php:75
-msgid "Do not display"
-msgstr ""
-
-#: ../widgets/content-posts-blocks/admin.php:56
-#: ../widgets/content-products-blocks/admin.php:56
-#: ../widgets/post-grid/admin.php:112 ../widgets/post-list/admin.php:54
-#: ../widgets/postcarousel/admin.php:70
-#: ../widgets/postlistcarousel/admin.php:98
-#: ../widgets/product-list/admin.php:54 ../widgets/productcarousel/admin.php:70
-#: ../widgets/productlistcarousel/admin.php:98
-#: ../widgets/slider-postimage/admin.php:76
-msgid "Show at Top"
-msgstr ""
-
-#: ../widgets/content-posts-blocks/admin.php:57
-#: ../widgets/content-products-blocks/admin.php:57
-#: ../widgets/post-grid/admin.php:113 ../widgets/post-list/admin.php:55
-#: ../widgets/postcarousel/admin.php:71
-#: ../widgets/postlistcarousel/admin.php:99
-#: ../widgets/product-list/admin.php:55 ../widgets/productcarousel/admin.php:71
-#: ../widgets/productlistcarousel/admin.php:99
-#: ../widgets/slider-postimage/admin.php:77
-msgid "Show at Bottom"
-msgstr ""
-
-#: ../widgets/content-posts-blocks/admin.php:61
-#: ../widgets/content-products-blocks/admin.php:61
-#: ../widgets/post-grid/admin.php:94 ../widgets/post-grid/admin.php:204
-#: ../widgets/post-list/admin.php:59 ../widgets/postcarousel/admin.php:75
-#: ../widgets/postlistcarousel/admin.php:80
-#: ../widgets/product-list/admin.php:59 ../widgets/productcarousel/admin.php:75
-#: ../widgets/productlistcarousel/admin.php:80
-#: ../widgets/slider-postimage/admin.php:81
-#: ../widgets/ticker-posts/admin.php:35
-msgid "Category (Optional)"
-msgstr ""
-
 #: ../widgets/content-posts-blocks/admin.php:62
 #: ../widgets/post-list/admin.php:60 ../widgets/postcarousel/admin.php:76
 #: ../widgets/postlistcarousel/admin.php:81
 #: ../widgets/slider-postimage/admin.php:82
 #: ../widgets/ticker-posts/admin.php:36
 msgid "Only include posts from these categories. Leave empty to display posts from all categories."
-msgstr ""
-
-#: ../widgets/content-posts-blocks/admin.php:67
-#: ../widgets/content-products-blocks/admin.php:67
-#: ../widgets/post-grid/admin.php:100 ../widgets/post-list/admin.php:65
-#: ../widgets/postcarousel/admin.php:81
-#: ../widgets/postlistcarousel/admin.php:86
-#: ../widgets/product-list/admin.php:65 ../widgets/productcarousel/admin.php:81
-#: ../widgets/productlistcarousel/admin.php:86
-#: ../widgets/slider-postimage/admin.php:87
-#: ../widgets/ticker-posts/admin.php:41
-msgid "Exclude Category (Optional)"
-msgstr ""
-
-#: ../widgets/content-posts-blocks/admin.php:68
-#: ../widgets/post-grid/admin.php:101 ../widgets/post-list/admin.php:66
-#: ../widgets/postcarousel/admin.php:82
-#: ../widgets/postlistcarousel/admin.php:87
-#: ../widgets/slider-postimage/admin.php:88
-#: ../widgets/ticker-posts/admin.php:42
-msgid "Exclude posts from these categories."
 msgstr ""
 
 #: ../widgets/content-posts-blocks/admin.php:90
@@ -2714,70 +3057,6 @@ msgstr ""
 #: ../widgets/content-posts-blocks/admin.php:91
 #: ../widgets/content-products-blocks/admin.php:91
 msgid "Default: 4"
-msgstr ""
-
-#: ../widgets/content-posts-blocks/admin.php:97
-#: ../widgets/content-products-blocks/admin.php:97
-#: ../widgets/post-grid/admin.php:87 ../widgets/post-list/admin.php:107
-#: ../widgets/postcarousel/admin.php:57
-#: ../widgets/postlistcarousel/admin.php:73
-#: ../widgets/product-list/admin.php:107
-#: ../widgets/productcarousel/admin.php:57
-#: ../widgets/productlistcarousel/admin.php:73
-#: ../widgets/slider-postimage/admin.php:63
-msgid "Offset"
-msgstr ""
-
-#: ../widgets/content-posts-blocks/admin.php:98
-#: ../widgets/post-grid/admin.php:88 ../widgets/post-list/admin.php:108
-#: ../widgets/postcarousel/admin.php:58
-#: ../widgets/postlistcarousel/admin.php:74
-#: ../widgets/product-list/admin.php:108
-#: ../widgets/slider-postimage/admin.php:64
-msgid "Number of posts to skip from the start. Leave empty to start from the latest post."
-msgstr ""
-
-#: ../widgets/content-posts-blocks/admin.php:104
-#: ../widgets/post-grid/admin.php:134 ../widgets/post-grid/admin.php:164
-#: ../widgets/post-list/admin.php:119 ../widgets/post-list/admin.php:175
-#: ../widgets/postlistcarousel/admin.php:125
-msgid "Show Author"
-msgstr ""
-
-#: ../widgets/content-posts-blocks/admin.php:108
-#: ../widgets/post-grid/admin.php:138 ../widgets/post-grid/admin.php:169
-#: ../widgets/post-list/admin.php:124 ../widgets/post-list/admin.php:180
-#: ../widgets/postlistcarousel/admin.php:130
-msgid "Show Post Date"
-msgstr ""
-
-#: ../widgets/content-posts-blocks/admin.php:112
-#: ../widgets/post-grid/admin.php:142 ../widgets/post-grid/admin.php:174
-#: ../widgets/post-list/admin.php:129 ../widgets/post-list/admin.php:185
-#: ../widgets/postlistcarousel/admin.php:135
-msgid "Show number of comments"
-msgstr ""
-
-#: ../widgets/content-posts-blocks/admin.php:116
-#: ../widgets/content-products-blocks/admin.php:118
-#: ../widgets/post-grid/admin.php:146 ../widgets/post-grid/admin.php:178
-#: ../widgets/post-list/admin.php:133 ../widgets/post-list/admin.php:189
-#: ../widgets/postlistcarousel/admin.php:139
-#: ../widgets/product-list/admin.php:133 ../widgets/product-list/admin.php:190
-#: ../widgets/productcarousel/admin.php:112
-#: ../widgets/productlistcarousel/admin.php:139
-msgid "Show Categories"
-msgstr ""
-
-#: ../widgets/content-posts-blocks/admin.php:120
-#: ../widgets/content-products-blocks/admin.php:122
-#: ../widgets/post-grid/admin.php:150 ../widgets/post-grid/admin.php:182
-#: ../widgets/post-list/admin.php:137 ../widgets/post-list/admin.php:193
-#: ../widgets/postlistcarousel/admin.php:143
-#: ../widgets/product-list/admin.php:137 ../widgets/product-list/admin.php:194
-#: ../widgets/productcarousel/admin.php:116
-#: ../widgets/productlistcarousel/admin.php:143
-msgid "Show Tags"
 msgstr ""
 
 #: ../widgets/content-posts-blocks/admin.php:128
@@ -2885,15 +3164,15 @@ msgstr ""
 msgid "Display Short Description"
 msgstr ""
 
-#: ../widgets/content-products-blocks/view.php:161
-#: ../widgets/product-list/view.php:172
+#: ../widgets/content-products-blocks/view.php:162
+#: ../widgets/product-list/view.php:173
 #: ../widgets/productcarousel/view-setup.php:95
 #: ../widgets/productlistcarousel/view-setup.php:109
 msgid "In:"
 msgstr ""
 
-#: ../widgets/content-products-blocks/view.php:165
-#: ../widgets/product-list/view.php:176
+#: ../widgets/content-products-blocks/view.php:166
+#: ../widgets/product-list/view.php:177
 #: ../widgets/productcarousel/view-setup.php:99
 #: ../widgets/productlistcarousel/view-setup.php:113
 msgid "Tagged:"
@@ -3145,91 +3424,8 @@ msgstr ""
 msgid "-- Select a Page --"
 msgstr ""
 
-#: ../widgets/post-grid/admin.php:24
-msgid "Display Posts in a Grid"
-msgstr ""
-
-#: ../widgets/post-grid/admin.php:30 ../widgets/slider-postimage/admin.php:31
-msgid "<strong>Only posts which have a 'Featured Image' will be displayed</strong>"
-msgstr ""
-
-#: ../widgets/post-grid/admin.php:54
-msgid "Number of Rows"
-msgstr ""
-
 #: ../widgets/post-grid/admin.php:55
 msgid "First grid takes up 2 rows by default. <br/> (You can change it to standard 1x1 size in 'First Grid' options below)"
-msgstr ""
-
-#: ../widgets/post-grid/admin.php:74
-msgid "16"
-msgstr ""
-
-#: ../widgets/post-grid/admin.php:75
-msgid "17"
-msgstr ""
-
-#: ../widgets/post-grid/admin.php:76
-msgid "18"
-msgstr ""
-
-#: ../widgets/post-grid/admin.php:77
-msgid "19"
-msgstr ""
-
-#: ../widgets/post-grid/admin.php:78
-msgid "20"
-msgstr ""
-
-#: ../widgets/post-grid/admin.php:79
-msgid "21"
-msgstr ""
-
-#: ../widgets/post-grid/admin.php:80
-msgid "22"
-msgstr ""
-
-#: ../widgets/post-grid/admin.php:81
-msgid "23"
-msgstr ""
-
-#: ../widgets/post-grid/admin.php:82
-msgid "24"
-msgstr ""
-
-#: ../widgets/post-grid/admin.php:83
-msgid "25"
-msgstr ""
-
-#: ../widgets/post-grid/admin.php:95
-msgid "Only include posts from these categories. Leave empty to display posts from ALL categories."
-msgstr ""
-
-#: ../widgets/post-grid/admin.php:117
-msgid "Grid Unit (Post Image) Size"
-msgstr ""
-
-#: ../widgets/post-grid/admin.php:124
-msgid "Display Post Titles"
-msgstr ""
-
-#: ../widgets/post-grid/admin.php:129 ../widgets/post-list/admin.php:114
-#: ../widgets/postlistcarousel/admin.php:120
-#: ../widgets/productlistcarousel/admin.php:120
-msgid "Individual Posts:"
-msgstr ""
-
-#: ../widgets/post-grid/admin.php:186 ../widgets/postcarousel/admin.php:45
-#: ../widgets/postlistcarousel/admin.php:61
-msgid "Number of Posts"
-msgstr ""
-
-#: ../widgets/post-grid/admin.php:187
-msgid "Selecting more than 1 post will <strong>convert the first grid into a SLIDER</strong>"
-msgstr ""
-
-#: ../widgets/post-grid/admin.php:205
-msgid "Leave empty to let this post follow the post order of the remaining widget. Adding categories here will exclude those categories from the remaining widget grids."
 msgstr ""
 
 #: ../widgets/post-list/admin.php:24

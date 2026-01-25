@@ -1,9 +1,10 @@
 <?php
 // Set vars
+$createvars = array( 'title','subtitle','before_title','after_title' );
+foreach ($createvars as $key) { $$key = !empty( $$key ) ? $$key : ''; }
 $height = intval( $height );
 $boxes = ( isset( $boxes ) ) ? $boxes : array();
 $is_slider = ( !empty( $boxes ) && is_array( $boxes ) );
-$subtitle = ( !empty( $subtitle ) ) ? $subtitle : '';
 
 // Set cover images
 $firstimage = array(
@@ -69,7 +70,7 @@ function hootkit_coverimage_displayunit( $box, $height ){
 					if ( strpos( $caption_align, 'middle' ) !== false ) $contentstyle .= "top:{$caption_align_dist}%;bottom:{$caption_align_dist}%;";
 					$contentstyle .= '"';
 				}
-				echo "<div class='coverimage-content align-{$caption_align}' {$contentstyle}><div class='coverimage-content-block style-{$caption_bg}'>";
+				echo "<div class='coverimage-content align-{$caption_align}' {$contentstyle}><div class='coverimage-content-block style-{$caption_bg} textstyle-{$caption_bg}'>";
 					if ( !empty( $content_title ) )
 						echo '<h4 class="coverimage-title">' . esc_html( $content_title ) . '</h4>';
 					if ( !empty( $content_subtitle ) )

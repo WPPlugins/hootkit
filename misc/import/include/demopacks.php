@@ -16,12 +16,12 @@ return apply_filters( 'hootkitimport_demopacks_manifest', array(
 	'cdn_url' => 'https://cdn.wphoot.com/themedemos/v5/',
 
 	'magazine-lume' => array(
-		'demos'    => array( 'lume-base', 'lume-classico', 'lume-news' ),
+		'demos'    => array( 'lume-base', 'lume-classico', 'lume-byte', 'lume-news' ),
 		'demospro' => array(  ),
-		'list'     => array( 'lume-base', 'lume-classico', 'lume-news' ),
+		'list'     => array( 'lume-base', 'lume-classico', 'lume-byte', 'lume-news' ),
 	),
 	'magazine-lume-premium' => array(
-		'demos'    => array( 'lume-base-premium', 'lume-classico-premium', 'lume-news-premium' )
+		'demos'    => array( 'lume-base-premium', 'lume-classico-premium', 'lume-byte-premium', 'lume-news-premium' )
 	),
 	'lume-base' => array(
 		'name' => __( 'Lume Base', 'hootkit' ) . $suffix,
@@ -35,6 +35,13 @@ return apply_filters( 'hootkitimport_demopacks_manifest', array(
 		'img' => 'lume-classico.jpg',
 		'thumb' => 'lume-classico-thumb.jpg',
 		'preview' => 'https://demosites.wphoot.com/lume-classico/',
+		'plugins' => array( 'hootkit', 'contact-form-7', 'breadcrumb-navxt', 'woocommerce', 'newsletter' )
+	),
+	'lume-byte' => array(
+		'name' => __( 'Lume Byte', 'hootkit' ) . $suffix,
+		'img' => 'lume-byte.jpg',
+		'thumb' => 'lume-byte-thumb.jpg',
+		'preview' => 'https://demosites.wphoot.com/lume-byte/',
 		'plugins' => array( 'hootkit', 'contact-form-7', 'breadcrumb-navxt', 'woocommerce', 'newsletter' )
 	),
 	'lume-news' => array(

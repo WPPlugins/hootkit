@@ -1,16 +1,13 @@
 <?php
-
-if ( empty( $page ) ) {
-	return;
-}
-
 // Set vars
-$subtitle = ( !empty( $subtitle ) ) ? $subtitle : '';
-$page = get_post( $page );
+$createvars = array( 'title','subtitle','before_title','after_title' );
+foreach ($createvars as $key) { $$key = !empty( $$key ) ? $$key : ''; }
 
-if ( ! $page ) {
+if ( empty( $page ) )
 	return;
-}
+$page = get_post( $page );
+if ( ! $page )
+	return;
 ?>
 
 <div class="hk-page-content-widget">

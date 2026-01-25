@@ -1,4 +1,9 @@
 <?php
+// Set vars
+$createvars = array( 'title','subtitle','before_title','after_title' );
+foreach ($createvars as $key) { $$key = !empty( $$key ) ? $$key : ''; }
+$columnsclass = !empty( $evenspacecol ) ? 'hk-cbox-evenspacecol' : '';
+
 // Get border classes
 $top_class = hootkit_widget_borderclass( $border, 0, 'topborder-');
 $bottom_class = hootkit_widget_borderclass( $border, 1, 'bottomborder-');
@@ -55,10 +60,6 @@ if ( function_exists( 'hoot_remove_readmore_link' ) )
 	hoot_remove_readmore_link();
 
 $excerptlength = ( empty( $excerptlength ) ) ? '' : intval( $excerptlength );
-
-// Set vars
-$subtitle = ( !empty( $subtitle ) ) ? $subtitle : '';
-$columnsclass = !empty( $evenspacecol ) ? 'hk-cbox-evenspacecol' : '';
 
 // Template modification Hook
 do_action( 'hootkit_content_blocks_wrap', 'products', ( ( !isset( $instance ) ) ? array() : $instance ), $content_blocks_query, $query_args );
