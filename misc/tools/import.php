@@ -51,8 +51,10 @@ if ( ! class_exists( '\HootKit\Mods\Import' ) ) :
 					$done = 0;
 					foreach ( $mods as $key => $value ) {
 						$key = sanitize_key( $key );
-						set_theme_mod( $key, $value );
-						$done++;
+						if ( $key !== 'sidebars_widgets' ) {
+							set_theme_mod( $key, $value );
+							$done++;
+						}
 					}
 					?><p class="hootabt-notice hootabt-notice--success"><span class="dashicons dashicons-yes"></span> <?php printf( esc_html__( '%s Customizer Settings imported successfully.', 'hootkit' ), $done ); ?></p><?php
 				} else {

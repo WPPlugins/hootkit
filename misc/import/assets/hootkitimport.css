@@ -15,6 +15,47 @@
   padding: 5px 10px;
 }
 
+/*** Layout ***/
+.hootabt-hkimp-multisingle.hootabt-widen .hootabt-gridgen, .hootabt-hkimp-multisingle.hootabt-widen .hootabt-gridbox, .hootabt-hkimp-multisingle.hootabt-widen .hootabt-gridconbox, .hootabt-hkimp-multisingle.hootabt-widen .hootabt-gridflex,
+.hootabt-hkimp-multi.hootabt-widen .hootabt-gridgen,
+.hootabt-hkimp-multi.hootabt-widen .hootabt-gridbox,
+.hootabt-hkimp-multi.hootabt-widen .hootabt-gridconbox,
+.hootabt-hkimp-multi.hootabt-widen .hootabt-gridflex {
+  max-width: 1350px;
+}
+
+.hootabt-hkimp-multisingle .hootimp-content {
+  max-width: 938px;
+  margin: 0 auto;
+}
+
+.hootabt-hkimp-multi .hootabt-blockid--grid-hki {
+  background: none;
+  padding: 0;
+  border: none;
+}
+.hootabt-hkimp-multi .hootkitimp_idx {
+  padding-left: 0;
+  padding-right: 0;
+}
+.hootabt-hkimp-multi .hootkitimp_idx .hootkitimp_idx-item {
+  overflow: hidden;
+  border-color: #c9d2d7;
+  transition: box-shadow 0.3s ease;
+}
+.hootabt-hkimp-multi .hootkitimp_idx .hootkitimp_idx-item:hover {
+  box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.3);
+}
+.hootabt-hkimp-multi .hootkitimp_idx .hootkitimp_idx-ss {
+  height: 475px;
+}
+.hootabt-hkimp-multi .hootkitimp_idx .hootkitimp_idx-previewlink {
+  background: rgba(255, 255, 255, 0.5);
+}
+.hootabt-hkimp-multi .hootkitimp_idx .hootkitimp_idx-foot {
+  box-shadow: 0px -2px 4px 0px rgba(0, 0, 0, 0.2);
+}
+
 /*** Multi Demo ***/
 .hootkitimp_idx {
   display: none;
@@ -82,7 +123,7 @@ div.hootkitimp_idx-ss:hover .hootkitimp_idx-previewlink {
   text-decoration: none;
   text-transform: uppercase;
   font-weight: 500;
-  background: rgba(255, 255, 255, 0.7);
+  background: rgba(0, 0, 0, 0.1);
 }
 .hootkitimp_idx-previewlink em {
   font-style: normal;
@@ -90,6 +131,10 @@ div.hootkitimp_idx-ss:hover .hootkitimp_idx-previewlink {
   padding: 7px 14px;
   border-radius: 5px;
   border: solid 1px #ddd;
+}
+.hootkitimp_idx-previewlink em {
+  box-shadow: 0px 0px 15px 0px rgba(0, 0, 0, 0.3);
+  border-radius: 0;
 }
 
 .hootkitimp_idx-more .hootkitimp_idx-ss {
@@ -199,8 +244,9 @@ div.hootkitimp_idx-ss:hover .hootkitimp_idx-previewlink {
   margin: 1.4em -10px;
   border: 1px solid;
   position: relative;
-  border-color: #ddb9c4;
-  background: #f9f2f4;
+  border-color: #d1cecf;
+  background: #fffafb;
+  color: #7f3048;
 }
 
 /*** Layout ***/
@@ -226,8 +272,7 @@ div.hootkitimp_idx-ss:hover .hootkitimp_idx-previewlink {
   text-align: right;
 }
 
-div.hootimp-footer.hootabt-gridgen {
-  margin-top: -15px;
+div.hootimp-footer.hootabt-gridgen { /* margin-top: -15px; */
   margin-bottom: 0;
 }
 

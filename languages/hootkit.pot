@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: HootKit\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-01-01 18:30+0530\n"
+"POT-Creation-Date: 2026-01-26 23:41+0530\n"
 "PO-Revision-Date: 2021-12-04 00:48+0530\n"
 "Last-Translator: wpHoot <admin@wphoot.com>\n"
 "Language-Team: wpHoot <admin@wphoot.com>\n"
@@ -437,38 +437,42 @@ msgstr ""
 msgid "The premium version allows selecting layout for each individual Page/Post."
 msgstr ""
 
-#: ../include/class-themes.php:150
+#: ../include/class-themes.php:152
 msgid "The premium version comes with color and background options for different sections of your site like Header, Menu Dropdown, Logo background, Footer etc."
 msgstr ""
 
-#: ../include/class-themes.php:153
+#: ../include/class-themes.php:155
 #, php-format
 msgid "Premium comes with full typography control. Select size, color, style etc for different headings, tagline, menus, footer, sidebar, content sections and more... Choose from %1$sover 600+ Google Fonts%2$s to match your design."
 msgstr ""
 
-#: ../include/class-themes.php:156
+#: ../include/class-themes.php:158
 #, php-format
 msgid "Premium comes with full typography control. Select size, color, style etc for different %3$sheadings%4$s , %3$stagline%4$s , %3$smenus%4$s , %3$sfooter%4$s , %3$ssidebar%4$s , %3$scontent sections%4$s and more..."
 msgstr ""
 
-#: ../include/class-themes.php:159
+#: ../include/class-themes.php:161
 #, php-format
 msgid "The premium version comes with additional archive Layout styles including %1$sMosaic layouts%2$s."
 msgstr ""
 
-#: ../include/class-themes.php:162
+#: ../include/class-themes.php:164
 msgid "The premium version comes with control to hide meta information for each individual Page/Post."
 msgstr ""
 
-#: ../include/class-themes.php:165
-msgid "The premium version allows custom font and background colors for Main Menu area."
-msgstr ""
-
 #: ../include/class-themes.php:168
-msgid "The premium version allows selecting article background for each individual Page/Post."
+msgid "The premium version allows custom font/background colors for this area."
 msgstr ""
 
 #: ../include/class-themes.php:171
+msgid "Set Custom Sizes for H1–H6, Page titles, Blog titles and more in Premium version."
+msgstr ""
+
+#: ../include/class-themes.php:174
+msgid "The premium version allows selecting article background for each individual Page/Post."
+msgstr ""
+
+#: ../include/class-themes.php:177
 msgid "The premium version allows selecting article max-width for each individual Page/Post."
 msgstr ""
 
@@ -797,7 +801,7 @@ msgid "Get Premium"
 msgstr ""
 
 #: ../misc/import/include/class-admin.php:497
-msgid "You are importig the free version of the demo site. This may not include some of the features and widgets available in premium."
+msgid "You are importig the free version of the demo site. This may not include some of the premium widgets."
 msgstr ""
 
 #: ../misc/import/include/class-admin.php:542
@@ -1076,6 +1080,18 @@ msgstr ""
 
 #: ../misc/import/include/demopacks.php:64
 msgid "Booster Base"
+msgstr ""
+
+#: ../misc/import/include/demopacks.php:71
+msgid "Booster Lucore"
+msgstr ""
+
+#: ../misc/import/include/demopacks.php:78
+msgid "Booster News"
+msgstr ""
+
+#: ../misc/import/include/demopacks.php:85
+msgid "Booster Byte"
 msgstr ""
 
 #: ../misc/import/include/functions.php:23
@@ -1391,16 +1407,16 @@ msgstr ""
 msgid "Other wpHoot Themes"
 msgstr ""
 
-#: ../misc/tools/import.php:44 ../misc/tools/import.php:59
+#: ../misc/tools/import.php:44 ../misc/tools/import.php:61
 msgid "Something went wrong. Customizer settings were not imported. Please try again later."
 msgstr ""
 
-#: ../misc/tools/import.php:57
+#: ../misc/tools/import.php:59
 #, php-format
 msgid "%s Customizer Settings imported successfully."
 msgstr ""
 
-#: ../misc/tools/import.php:75
+#: ../misc/tools/import.php:77
 msgid "Import Settings"
 msgstr ""
 

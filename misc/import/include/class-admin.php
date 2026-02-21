@@ -494,7 +494,7 @@ if ( ! class_exists( '\HootKit\Import\Admin' ) ) :
 									if ( $demotype === 'base' ) {
 										$mflogentry = get_option( 'hootkitimport_mflogs' );
 										if ( !empty( $mflogentry ) && is_array( $mflogentry ) && empty( $mflogentry['proversion'] ) )
-											echo '<p class="hootkitimp-single-warning"><span class="dashicons dashicons-info-outline"></span> ' . esc_html__( 'You are importig the free version of the demo site. This may not include some of the features and widgets available in premium.', 'hootkit' ) . '</p>';
+											echo '<p class="hootkitimp-single-warning"><span class="dashicons dashicons-info-outline"></span> ' . esc_html__( 'You are importig the free version of the demo site. This may not include some of the premium widgets.', 'hootkit' ) . '</p>';
 									}
 								?>
 

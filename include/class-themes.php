@@ -141,7 +141,9 @@ if ( ! class_exists( '\HootKit\Inc\Themes' ) ) :
 					case 'typopnote': case 'typopnoteplus':
 					case 'archivetypepnote':
 					case 'singlemetapnote':
+					case 'topbar_colorscheme_pnote':
 					case 'menu_colorscheme_pnote':
+					case 'heading_size_pnote':
 					case 'article_background_pnote':
 					case 'article_maxwidth_pnote':
 						$ntx = '';
@@ -161,8 +163,12 @@ if ( ! class_exists( '\HootKit\Inc\Themes' ) ) :
 							case 'singlemetapnote':
 								$ntx = esc_html__( 'The premium version comes with control to hide meta information for each individual Page/Post.', 'hootkit' );
 								break;
+							case 'topbar_colorscheme_pnote':
 							case 'menu_colorscheme_pnote':
-								$ntx = esc_html__( 'The premium version allows custom font and background colors for Main Menu area.', 'hootkit' );
+								$ntx = esc_html__( 'The premium version allows custom font/background colors for this area.', 'hootkit' );
+								break;
+							case 'heading_size_pnote':
+								$ntx = esc_html__( 'Set Custom Sizes for H1–H6, Page titles, Blog titles and more in Premium version.', 'hootkit' );
 								break;
 							case 'article_background_pnote':
 								$ntx = esc_html__( 'The premium version allows selecting article background for each individual Page/Post.', 'hootkit' );
@@ -175,7 +181,7 @@ if ( ! class_exists( '\HootKit\Inc\Themes' ) ) :
 						$placeholder = hootkit_arrayel( $options['settings'], array( $filter ) );
 						if ( !empty( $placeholder ) && is_array( $placeholder ) && ( !isset( $placeholder['type'] ) || $placeholder['type'] === 'note' ) ) {
 							$options['settings'][ $filter ]['type'] = 'content';
-							$options['settings'][ $filter ]['class'] = 'hootnote hootnote--us';
+							$options['settings'][ $filter ]['class'] = !empty( $placeholder['class'] ) && is_string( $placeholder['class'] ) ? $placeholder['class'] : 'hootnote hootnote--us';
 							$options['settings'][ $filter ]['content'] = $ntx;
 						}
 						break;
