@@ -4,7 +4,7 @@ Tags: widgets, wphoot, demo content, slider
 Requires at least: 6.0
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 3.0.4
+Stable tag: 3.0.5
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.en.html
 
@@ -46,6 +46,10 @@ HootKit is a companion plugin for wpHoot themes. Please make sure your theme is 
 This plugin is released under a GPL license.
 
 == Changelog ==
+
+= 3.0.5 =
+* Improve Import UX
+* Add demopacks for Voltino theme
 
 = 3.0.4 =
 * Minor CSS and display fixes

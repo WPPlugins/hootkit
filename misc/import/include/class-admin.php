@@ -142,7 +142,7 @@ if ( ! class_exists( '\HootKit\Import\Admin' ) ) :
 						'loading_prepare' => esc_html__( 'Fetching required files', 'hootkit' ),
 						'loading_content' => esc_html__( 'Importing', 'hootkit' ),
 						'loading_xml' => esc_html__( 'Please Wait. This step may take a few minutes.', 'hootkit' ),
-						'stillloading_xml' => esc_html__( 'Still working... Please wait...', 'hootkit' ),
+						'stillloading_xml' => array( esc_html__( 'STATUS UPDATE:', 'hootkit' ), esc_html__( 'Still working... Please wait...', 'hootkit' ), esc_html__( 'Importing XML - Part', 'hootkit' ) ),
 						'loading_final' => esc_html__( 'Finalizing Settings...', 'hootkit' ),
 					),
 				)

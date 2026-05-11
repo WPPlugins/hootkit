@@ -3,8 +3,8 @@ $accentbright: #007cba;
 $disabled: #ccc;
 $borderdark: #ccc;       // used $$HKITIMP
 $highlightdark: #80bedd;
-$highlight: #c9ecfd;
-$redhighlight: #b1224f;  // used $$HKITIMP
+$highlight: #e3f4fb;
+$redhighlight: #d63638;  // used $$HKITIMP
 $noteorange: #f78d1b;    // used $$HKITIMP
 $notegreen: #00a32a;     // used $$HKITIMP
 :root {
@@ -23,13 +23,6 @@ $notegreen: #00a32a;     // used $$HKITIMP
 /*** Layout ***/
 #hootabt-wrap.hootabt-hkimp-multi {}
 #hootabt-wrap.hootabt-hkimp-multisingle {}
-// == theme's div structure ==
-.hootabt-hkimp-multisingle,
-.hootabt-hkimp-multi {
-	&.hootabt-widen {
-		.hootabt-gridgen, .hootabt-gridbox, .hootabt-gridconbox, .hootabt-gridflex { max-width: 1350px; }
-	}
-}
 // == hkit's div structure ==
 .hootabt-hkimp-multisingle {
 	.hootimp-content { max-width: 938px; margin: 0 auto; } // keeping same as 980px - 40px padding - 2px border when not widened
@@ -46,12 +39,17 @@ $notegreen: #00a32a;     // used $$HKITIMP
 			transition: box-shadow 0.3s ease;
 			&:hover { box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.3); }
 		}
-		.hootkitimp_idx-ss { height: 475px; }
 		.hootkitimp_idx-previewlink { background: rgba(255, 255, 255, 0.5); }
 		.hootkitimp_idx-foot { box-shadow: 0px -2px 4px 0px rgba(0, 0, 0, 0.2); }
 	}
 }
-
+// == theme's div structure ==
+.hootabt-hkimp-multi,
+.hootabt-hkimp-multisingle {
+	&.hootabt-widen {
+		.hootabt-gridgen, .hootabt-gridbox, .hootabt-gridconbox, .hootabt-gridflex { max-width: 980px; }
+	}
+}
 
 
 
@@ -356,8 +354,11 @@ div.hootimp-footer.hootabt-gridgen { /* margin-top: -15px; */ margin-bottom: 0; 
 	font-size: 14px; line-height: 1.5em;
 	span { font-weight: 600; }
 	em { font-style: normal; }
-	strong { color: $redhighlight; display: block; }
-	strong + strong { color: $accent; margin-top: 10px; padding: 5px 10px; background: $highlight; }
+	.waitmsg {
+		border-top: solid 1px #ddd; padding-top: 10px;
+		margin-top: 15px;
+		& > div { color: $accent; font-weight: normal; }
+	}
 	.dashicons-update { display: inline-block; margin-right: 4px; animation: hootspin 2s linear infinite; }
 	@keyframes hootspin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
 }

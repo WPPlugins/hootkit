@@ -16,14 +16,6 @@
 }
 
 /*** Layout ***/
-.hootabt-hkimp-multisingle.hootabt-widen .hootabt-gridgen, .hootabt-hkimp-multisingle.hootabt-widen .hootabt-gridbox, .hootabt-hkimp-multisingle.hootabt-widen .hootabt-gridconbox, .hootabt-hkimp-multisingle.hootabt-widen .hootabt-gridflex,
-.hootabt-hkimp-multi.hootabt-widen .hootabt-gridgen,
-.hootabt-hkimp-multi.hootabt-widen .hootabt-gridbox,
-.hootabt-hkimp-multi.hootabt-widen .hootabt-gridconbox,
-.hootabt-hkimp-multi.hootabt-widen .hootabt-gridflex {
-  max-width: 1350px;
-}
-
 .hootabt-hkimp-multisingle .hootimp-content {
   max-width: 938px;
   margin: 0 auto;
@@ -46,14 +38,19 @@
 .hootabt-hkimp-multi .hootkitimp_idx .hootkitimp_idx-item:hover {
   box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.3);
 }
-.hootabt-hkimp-multi .hootkitimp_idx .hootkitimp_idx-ss {
-  height: 475px;
-}
 .hootabt-hkimp-multi .hootkitimp_idx .hootkitimp_idx-previewlink {
   background: rgba(255, 255, 255, 0.5);
 }
 .hootabt-hkimp-multi .hootkitimp_idx .hootkitimp_idx-foot {
   box-shadow: 0px -2px 4px 0px rgba(0, 0, 0, 0.2);
+}
+
+.hootabt-hkimp-multi.hootabt-widen .hootabt-gridgen, .hootabt-hkimp-multi.hootabt-widen .hootabt-gridbox, .hootabt-hkimp-multi.hootabt-widen .hootabt-gridconbox, .hootabt-hkimp-multi.hootabt-widen .hootabt-gridflex,
+.hootabt-hkimp-multisingle.hootabt-widen .hootabt-gridgen,
+.hootabt-hkimp-multisingle.hootabt-widen .hootabt-gridbox,
+.hootabt-hkimp-multisingle.hootabt-widen .hootabt-gridconbox,
+.hootabt-hkimp-multisingle.hootabt-widen .hootabt-gridflex {
+  max-width: 980px;
 }
 
 /*** Multi Demo ***/
@@ -487,7 +484,7 @@ div.hootimp-footer.hootabt-gridgen { /* margin-top: -15px; */
 }
 .hootabt-wrap .hootimp-opbox--plugin_reqd input + .hootimp-toggle:before,
 .hootabt-wrap .hootimp-opbox--plugin_active .hootimp-toggle:before {
-  background-color: #c9ecfd;
+  background-color: #e3f4fb;
   transform: translateX(13px);
 }
 
@@ -573,15 +570,14 @@ div.hootimp-footer.hootabt-gridgen { /* margin-top: -15px; */
 #hootimp-loadermsg em {
   font-style: normal;
 }
-#hootimp-loadermsg strong {
-  color: #b1224f;
-  display: block;
+#hootimp-loadermsg .waitmsg {
+  border-top: solid 1px #ddd;
+  padding-top: 10px;
+  margin-top: 15px;
 }
-#hootimp-loadermsg strong + strong {
+#hootimp-loadermsg .waitmsg > div {
   color: #2271b1;
-  margin-top: 10px;
-  padding: 5px 10px;
-  background: #c9ecfd;
+  font-weight: normal;
 }
 #hootimp-loadermsg .dashicons-update {
   display: inline-block;

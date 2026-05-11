@@ -118,33 +118,35 @@ jQuery(document).ready(function($) {
 					return;
 				}
 				var mod = selected[index];
-				var lmsg = '';
-					lmsg += '<span>' + hootkitimportData.strings.loading_step + ' ' + step + ' / ' + (steps - 0) + ' :</span> ';
-					if ( mod.type === 'plugin' ) {
-						lmsg += '<em>' + hootkitimportData.strings.loading_plugin + ' ' + mod.name + '</em>';
-					} else if ( mod.type === 'prepare' ) {
-						lmsg += '<em>' + hootkitimportData.strings.loading_prepare + '</em>';
-					} else if ( mod.type === 'final' ) {
-						lmsg += '<em>' + hootkitimportData.strings.loading_final + '</em>';
-					} else {
-						lmsg += '<em>' + hootkitimportData.strings.loading_content + ' ' + mod.name + '</em>';
-					}
-					if ( mod.value === 'xml' ) {
-						lmsg += ' <strong>' + hootkitimportData.strings.loading_xml + '</strong>';
-						var xmlmsg = ' <strong><span class="dashicons dashicons-update"></span>STATUS UPDATE: <span style="font-weight:normal">' + hootkitimportData.strings.stillloading_xml + '</span></strong>'
-						if ( xmlretry ) {
-							lmsg += xmlmsg
-						} else {
-							waitmsgInterval = setInterval( function() {
-								if ( !waitmsgAdded ) {
-									$loadermsg.html( lmsg + xmlmsg );
-									waitmsgAdded = 1;
-								}
-							}, 60000 );
-						}
-					}
+				var lmsg = '<span>' + hootkitimportData.strings.loading_step + ' ' + step + ' / ' + (steps - 0) + ' :</span> ';
+				if ( mod.type === 'plugin' ) {
+					lmsg += '<em>' + hootkitimportData.strings.loading_plugin + ' ' + mod.name + '</em>';
+				} else if ( mod.type === 'prepare' ) {
+					lmsg += '<em>' + hootkitimportData.strings.loading_prepare + '</em>';
+				} else if ( mod.type === 'final' ) {
+					lmsg += '<em>' + hootkitimportData.strings.loading_final + '</em>';
+				} else {
+					lmsg += '<em>' + hootkitimportData.strings.loading_content + ' ' + mod.name + '</em>';
+				}
 				$loadermsg.html( lmsg );
 				$loaderbar.css( 'width', ( step / steps * 100 ) + '%' );
+				var updateWaitMsg = function() {
+					waitmsgAdded ++;
+					xmlmsg = `<div class="waitmsg">${hootkitimportData.strings.loading_xml}<div>`;
+					xmlmsg += ` <span class="dashicons dashicons-update"></span>`;
+					xmlmsg += ` ${hootkitimportData.strings.stillloading_xml[2]} ${waitmsgAdded}`;
+					xmlmsg += '</div></div>';
+					$loadermsg.html(lmsg + xmlmsg);
+				}
+				if ( mod.value === 'xml' ) {
+					var xmlmsg = ` <div class="waitmsg"><span class="dashicons dashicons-update"></span> <strong>${hootkitimportData.strings.stillloading_xml[0]}</strong> <span style="font-weight:normal">${hootkitimportData.strings.stillloading_xml[1]}</span></div>`;
+					if ( xmlretry ) {
+						$loadermsg.html( lmsg += xmlmsg );
+					} else {
+						setTimeout( updateWaitMsg, 4000 );
+						waitmsgInterval = setInterval( updateWaitMsg, 10000 );
+					}
+				}
 				$.ajax( {
 					url: ajaxurl,
 					type : 'post',

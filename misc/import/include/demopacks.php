@@ -96,4 +96,12 @@ return apply_filters( 'hootkitimport_demopacks_manifest', array(
 		'plugins' => array( 'hootkit', 'contact-form-7', 'breadcrumb-navxt', 'woocommerce', 'newsletter' )
 	),
 
+	'voltino' => array(
+		'name' => __( 'Voltino Base', 'hootkit' ) . $suffix,
+		'img' => 'voltino-base.jpg',
+		'thumb' => 'voltino-base-thumb.jpg',
+		'preview' => 'https://demosites.wphoot.com/voltino/',
+		'plugins' => array( 'hootkit', 'contact-form-7', 'breadcrumb-navxt', 'woocommerce', 'newsletter' )
+	),
+
 ) );
