@@ -314,6 +314,14 @@ if ( ! class_exists( '\HootKit\Import\Admin' ) ) :
 							);
 						}
 					}
+					if ( !empty( $this->multipack ) && !empty( $manifest[ $multislug ]['name'] ) && !empty( $manifest[ $multislug ]['img'] ) && !empty( $manifest[ $multislug ]['preview'] ) ) {
+						$this->multipack = array( $multislug => array(
+							'name' => $manifest[ $multislug ]['name'],
+							'img' => !empty( $manifest[ $multislug ]['thumb'] ) ? trailingslashit( $manifest['cdn_base'] ) . 'images/hootkit/' . $manifest[ $multislug ]['thumb'] : '',
+							'islocked' => false,
+							'preview' => $manifest[ $multislug ]['preview'],
+						) ) + $this->multipack;
+					}
 				}
 			}
 			$this->hasmulti = !empty( $this->multipack );
@@ -332,15 +340,11 @@ if ( ! class_exists( '\HootKit\Import\Admin' ) ) :
 			} else {
 				$demoslug = isset( $manifest[ $this->demoslug ] ) && is_array( $manifest[ $this->demoslug ] ) ? $this->demoslug : str_ireplace( '-premium', '', $this->demoslug );
 				if ( !empty( $manifest[ $demoslug ] ) && is_array( $manifest[ $demoslug ] ) ) {
-					if ( array_key_exists( 'demos', $manifest[ $demoslug ] ) || array_key_exists( 'demospro', $manifest[ $demoslug ] ) ) :
-						$this->demopack = array( 'error' => 'ismultipack' );
-					else :
 					$this->demopack = array(
 						'pack' => trailingslashit( $manifest['cdn_url'] ) . $this->demoslug . '.zip',
 						'img' => trailingslashit( $manifest['cdn_base'] ) . 'images/hootkit/' . ( !empty( $manifest[ $demoslug ]['img'] ) ? $manifest[ $demoslug ]['img'] : $demoslug . '.jpg' ),
 						'plugins' => !empty( $manifest[ $demoslug ]['plugins'] ) ? $manifest[ $demoslug ]['plugins'] : array(),
 					);
-					endif;
 				} else {
 					$this->demopack = array( 'error' => 'incompatible_theme' );
 				}
@@ -456,8 +460,6 @@ if ( ! class_exists( '\HootKit\Import\Admin' ) ) :
 								echo '<div class="notice notice-error">';
 									if ( isset( $this->demopack['error'] ) && $this->demopack['error'] === 'invalid_manifest' ) {
 										echo '<p>' . esc_html__( 'The theme demos manifest is not formatted properly.', 'hootkit' ) . '</p>';
-									} elseif ( isset( $this->demopack['error'] ) && $this->demopack['error'] === 'ismultipack' ) {
-										echo '<p>' . esc_html__( 'This looks like a multi demo pack. The theme demos manifest is not formatted properly.', 'hootkit' ) . '</p>';
 									} else {
 										echo '<p>' . esc_html__( 'An unknown error occurred.', 'hootkit' ) . '</p>';
 									}

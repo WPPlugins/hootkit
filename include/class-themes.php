@@ -54,12 +54,15 @@ if ( ! class_exists( '\HootKit\Inc\Themes' ) ) :
 
 			if ( ! empty( $filters['customizer'] ) && is_array( $filters['customizer'] ) ) {
 				foreach ( $filters['customizer'] as $filter ) {
-					if ( $filter === 'pattern_pnote' )
+					if ( $filter === 'pattern_pnote' ) {
 						add_filter( 'hoot_customize_pattern_pnote', '__return_true', 2 );
-					elseif ( $filter === 'gfontsnote-js' )
+						add_filter( 'hootkit_customize_pattern_pnote', '__return_true', 2 );
+					} elseif ( $filter === 'gfontsnote-js' ) {
 						add_filter( 'hoot_fontography_show_gfonts_note', array( $this, 'gfonts_note' ), 2 );
-					else
+						add_filter( 'hootkit_fontography_show_gfonts_note', array( $this, 'gfonts_note' ), 2 );
+					} else {
 						self::$customizefilters[] = $filter;
+					}
 				}
 				if ( !empty( self::$customizefilters ) ) {
 					add_filter( "{$fnspace}_customizer_options", array( $this, 'customizer_options' ), 7 );
@@ -92,6 +95,12 @@ if ( ! class_exists( '\HootKit\Inc\Themes' ) ) :
 						$slug = !empty( $tags['slug'] ) ? $tags['slug'] : false;
 						if ( $slug && empty( $tags['fullshot'] ) && !empty( $tags['urlcdn'] ) ) {
 							$tags['fullshot'] = $tags['urlcdn'] . 'images/themes/' . $slug . '.jpg';
+						}
+						break;
+					case 'multishot':
+						$slug = !empty( $tags['slug'] ) ? $tags['slug'] : false;
+						if ( $slug && empty( $tags['multishot'] ) && !empty( $tags['urlcdn'] ) ) {
+							$tags['multishot'] = $tags['urlcdn'] . 'images/themes/' . $slug . '-multishot.jpg';
 						}
 						break;
 					default: break;

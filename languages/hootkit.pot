@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: HootKit\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-02-21 19:10+0530\n"
+"POT-Creation-Date: 2026-07-28 17:00+0530\n"
 "PO-Revision-Date: 2021-12-04 00:48+0530\n"
 "Last-Translator: wpHoot <admin@wphoot.com>\n"
 "Language-Team: wpHoot <admin@wphoot.com>\n"
@@ -55,7 +55,7 @@ msgstr ""
 msgid "HootKit Modules Settings"
 msgstr ""
 
-#: ../admin/class-settings.php:187 ../misc/import/include/class-admin.php:742
+#: ../admin/class-settings.php:187 ../misc/import/include/class-admin.php:744
 msgid "HootKit"
 msgstr ""
 
@@ -429,50 +429,50 @@ msgstr ""
 msgid "Widgets as Shortcodes"
 msgstr ""
 
-#: ../include/class-themes.php:75
+#: ../include/class-themes.php:78
 msgid "Over 1600+ Google Fonts in Premium"
 msgstr ""
 
-#: ../include/class-themes.php:137
+#: ../include/class-themes.php:146
 msgid "The premium version allows selecting layout for each individual Page/Post."
 msgstr ""
 
-#: ../include/class-themes.php:152
+#: ../include/class-themes.php:161
 msgid "The premium version comes with color and background options for different sections of your site like Header, Menu Dropdown, Logo background, Footer etc."
 msgstr ""
 
-#: ../include/class-themes.php:155
+#: ../include/class-themes.php:164
 #, php-format
 msgid "Premium comes with full typography control. Select size, color, style etc for different headings, tagline, menus, footer, sidebar, content sections and more... Choose from %1$sover 600+ Google Fonts%2$s to match your design."
 msgstr ""
 
-#: ../include/class-themes.php:158
+#: ../include/class-themes.php:167
 #, php-format
 msgid "Premium comes with full typography control. Select size, color, style etc for different %3$sheadings%4$s , %3$stagline%4$s , %3$smenus%4$s , %3$sfooter%4$s , %3$ssidebar%4$s , %3$scontent sections%4$s and more..."
 msgstr ""
 
-#: ../include/class-themes.php:161
+#: ../include/class-themes.php:170
 #, php-format
 msgid "The premium version comes with additional archive Layout styles including %1$sMosaic layouts%2$s."
 msgstr ""
 
-#: ../include/class-themes.php:164
+#: ../include/class-themes.php:173
 msgid "The premium version comes with control to hide meta information for each individual Page/Post."
 msgstr ""
 
-#: ../include/class-themes.php:168
+#: ../include/class-themes.php:177
 msgid "The premium version allows custom font/background colors for this area."
 msgstr ""
 
-#: ../include/class-themes.php:171
+#: ../include/class-themes.php:180
 msgid "Set Custom Sizes for H1–H6, Page titles, Blog titles and more in Premium version."
 msgstr ""
 
-#: ../include/class-themes.php:174
+#: ../include/class-themes.php:183
 msgid "The premium version allows selecting article background for each individual Page/Post."
 msgstr ""
 
-#: ../include/class-themes.php:177
+#: ../include/class-themes.php:186
 msgid "The premium version allows selecting article max-width for each individual Page/Post."
 msgstr ""
 
@@ -742,198 +742,194 @@ msgstr ""
 msgid "Theme Demo"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:374
+#: ../misc/import/include/class-admin.php:378
 msgid "Preview"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:385
+#: ../misc/import/include/class-admin.php:389
 msgid "Details"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:385
+#: ../misc/import/include/class-admin.php:389
 msgid "Import"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:392
+#: ../misc/import/include/class-admin.php:396
 msgid "Coming Soon"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:395
+#: ../misc/import/include/class-admin.php:399
 msgid "More Demos..."
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:431
+#: ../misc/import/include/class-admin.php:435
 msgid "Back"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:447
+#: ../misc/import/include/class-admin.php:451
 msgid "The current theme is not supported by this version of HootKit Import."
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:448
+#: ../misc/import/include/class-admin.php:452
 msgid "Please update your current theme and HootKit plugin to their latest versions."
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:450
+#: ../misc/import/include/class-admin.php:454
 msgid "The current theme is not supported by HootKit Import."
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:452
+#: ../misc/import/include/class-admin.php:456
 #, php-format
 msgid "Please make sure you are using a compatible %1$swpHoot Theme%2$s. Not all themes are compatible with HootKit Import."
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:458
+#: ../misc/import/include/class-admin.php:462
 msgid "The theme demos manifest is not formatted properly."
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:460
-msgid "This looks like a multi demo pack. The theme demos manifest is not formatted properly."
-msgstr ""
-
-#: ../misc/import/include/class-admin.php:462
+#: ../misc/import/include/class-admin.php:464
 msgid "An unknown error occurred."
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:473
-#: ../misc/import/include/class-admin.php:599
+#: ../misc/import/include/class-admin.php:475
+#: ../misc/import/include/class-admin.php:601
 msgid "Import Demo"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:484
+#: ../misc/import/include/class-admin.php:486
 msgid "Importing demo data makes your website look similar to the theme demo. Users often find it easier to start with the demo content and then edit it to fit their needs rather than starting from scratch."
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:490
+#: ../misc/import/include/class-admin.php:492
 msgid "Get Premium"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:497
+#: ../misc/import/include/class-admin.php:499
 msgid "You are importig the free version of the demo site. This may not include some of the premium widgets."
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:542
+#: ../misc/import/include/class-admin.php:544
 msgid "Plugins:"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:543
+#: ../misc/import/include/class-admin.php:545
 msgid "These plugins have been used on the demo site and are required to replicate the demo content."
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:545
+#: ../misc/import/include/class-admin.php:547
 msgid "Active Plugins:"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:551
+#: ../misc/import/include/class-admin.php:553
 msgid "Required Plugins:"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:557
+#: ../misc/import/include/class-admin.php:559
 msgid "Highly Recommended"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:563
+#: ../misc/import/include/class-admin.php:565
 msgid "Optional"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:572
+#: ../misc/import/include/class-admin.php:574
 msgid "Import Content:"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:575
+#: ../misc/import/include/class-admin.php:577
 msgid "Content XML"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:576
+#: ../misc/import/include/class-admin.php:578
 msgid "posts, pages, categories, menus, images etc."
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:579
+#: ../misc/import/include/class-admin.php:581
 msgid "WooCommerce XML"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:580
+#: ../misc/import/include/class-admin.php:582
 msgid "products, categories, shop pages etc."
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:584
+#: ../misc/import/include/class-admin.php:586
 msgid "Customizer DAT"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:585
+#: ../misc/import/include/class-admin.php:587
 msgid "Customizer Settings"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:588
+#: ../misc/import/include/class-admin.php:590
 msgid "Widgets WIE"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:606
+#: ../misc/import/include/class-admin.php:608
 msgid "Importing Demo..."
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:611
+#: ../misc/import/include/class-admin.php:613
 msgid "All Done."
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:616
+#: ../misc/import/include/class-admin.php:618
 #, php-format
 msgid "To edit Settings - %1$sVisit Customizer%2$s"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:620
+#: ../misc/import/include/class-admin.php:622
 #, php-format
 msgid "To edit Widgets - %1$sVisit Widgets screen%2$s"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:624
+#: ../misc/import/include/class-admin.php:626
 #, php-format
 msgid "To see the installed demo content - %1$sView Site%2$s"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:627
-#: ../misc/import/include/class-admin.php:634
+#: ../misc/import/include/class-admin.php:629
+#: ../misc/import/include/class-admin.php:636
 msgid "View Log"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:630
+#: ../misc/import/include/class-admin.php:632
 msgid "Import process finished with errors. Please try again later."
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:716
+#: ../misc/import/include/class-admin.php:718
 msgid "Active"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:719
+#: ../misc/import/include/class-admin.php:721
 msgid "Activate"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:720
-#: ../misc/import/include/class-admin.php:724
+#: ../misc/import/include/class-admin.php:722
+#: ../misc/import/include/class-admin.php:726
 msgid "(Required)"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:723
+#: ../misc/import/include/class-admin.php:725
 msgid "Install"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:747
+#: ../misc/import/include/class-admin.php:749
 msgid "Contact Form 7"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:751
+#: ../misc/import/include/class-admin.php:753
 msgid "Breadcrumb NavXT"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:755
+#: ../misc/import/include/class-admin.php:757
 msgid "Woocommerce - eCommerce Shop"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:760
+#: ../misc/import/include/class-admin.php:762
 msgid "Newsletter"
 msgstr ""
 
-#: ../misc/import/include/class-admin.php:765
+#: ../misc/import/include/class-admin.php:767
 msgid "MapPress - Google Maps"
 msgstr ""
 
@@ -1106,8 +1102,24 @@ msgstr ""
 msgid "Booster Bombino"
 msgstr ""
 
-#: ../misc/import/include/demopacks.php:100
-msgid "Voltino Base"
+#: ../misc/import/include/demopacks.php:108
+msgid "Voltino Main"
+msgstr ""
+
+#: ../misc/import/include/demopacks.php:115
+msgid "Voltino Zine"
+msgstr ""
+
+#: ../misc/import/include/demopacks.php:122
+msgid "Voltino Classico"
+msgstr ""
+
+#: ../misc/import/include/demopacks.php:129
+msgid "Voltino News"
+msgstr ""
+
+#: ../misc/import/include/demopacks.php:136
+msgid "Voltino Byte"
 msgstr ""
 
 #: ../misc/import/include/functions.php:23

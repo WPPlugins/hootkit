@@ -169,7 +169,7 @@ function hootkit_topbanner_customizer_options( $options ) {
 			%9$s<img src=" %7$shttp://website.com/image.png%8$s ">%14$s
 			If you are adding a large image to Content (to display as a full width image banner), it can be useful to set %15$sContent Box Size%16$s option above to %15$sStretched%16$s
 			%4$s%2$s
-			', 'hootkit' ), '<ul>','</ul>','<li style="margin-left:1.5em;"><span style="margin-left:-1em">&#9755;</span>','</li>',
+			', 'hootkit' ), '<ul>','</ul>','<li style="margin-left:1.5em;"><span style="margin-left:-1em;position:absolute;">&#9755;</span>','</li>',
 								 '<strong style="display:block;margin:10px 0 0;">', '</strong>',
 								 '<span style="text-decoration:underline">', '</span>',
 								 '<code style="display:block;margin:2px 0;font-style:normal;">',

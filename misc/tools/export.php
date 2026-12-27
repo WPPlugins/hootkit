@@ -27,7 +27,7 @@ if ( ! class_exists( '\HootKit\Mods\Export' ) ) :
 		 * Initialize everything
 		 */
 		public function __construct() {
-			add_action( 'hoot_manager_toolsexport', array( $this, 'print_export' ), 10, 2 );
+			add_action( 'hootkit_manager_toolsexport', array( $this, 'print_export' ), 10, 2 );
 		}
 
 		/**
@@ -40,7 +40,7 @@ if ( ! class_exists( '\HootKit\Mods\Export' ) ) :
 			$showcurrent = array();
 			$showthemes = array();
 			foreach ( $themes as $theme_slug => $theme ) {
-				$onlyhoot = apply_filters( 'hoot_exporter_onlyhoot', true );
+				$onlyhoot = apply_filters( 'hootkit_exporter_onlyhoot', true );
 				$addthis = !$onlyhoot || ( isset( $theme['author'] ) && stripos( $theme['author'], 'wphoot' ) !== false );
 				if ( $addthis ) {
 					if ( $current == $theme_slug ) {

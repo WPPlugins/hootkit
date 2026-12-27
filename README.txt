@@ -2,9 +2,9 @@
 Contributors: wphoot
 Tags: widgets, wphoot, demo content, slider
 Requires at least: 6.0
-Tested up to: 6.9
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 3.0.5
+Stable tag: 3.0.6
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.en.html
 
@@ -46,6 +46,12 @@ HootKit is a companion plugin for wpHoot themes. Please make sure your theme is 
 This plugin is released under a GPL license.
 
 == Changelog ==
+
+= 3.0.6 =
+* Update demopacks manifest structure (allow $manifest['themename'] to have its own pack info while still having multidemos)
+* Add bridge functions and classes for new themes with themename prefixes
+* Update filter names for new themes with themename prefixes
+* Add multishot url for newer themes
 
 = 3.0.5 =
 * Improve Import UX

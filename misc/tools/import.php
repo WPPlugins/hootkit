@@ -27,8 +27,8 @@ if ( ! class_exists( '\HootKit\Mods\Import' ) ) :
 		 * Initialize everything
 		 */
 		public function __construct() {
-			add_action( 'hoot_manager_toolsimport_notice', array( $this, 'do_import' ), 5, 4 );
-			add_action( 'hoot_manager_toolsimport', array( $this, 'print_import' ), 10, 2 );
+			add_action( 'hootkit_manager_toolsimport_notice', array( $this, 'do_import' ), 5, 4 );
+			add_action( 'hootkit_manager_toolsimport', array( $this, 'print_import' ), 10, 2 );
 		}
 
 		/**
@@ -38,8 +38,8 @@ if ( ! class_exists( '\HootKit\Mods\Import' ) ) :
 		function do_import( $blockid, $block, $sanetags, $tabid ) {
 
 			if ( isset( $_POST['hoot-import-mod'] ) && !empty( $_POST['hoot-import-mod'] ) && is_string( $_POST['hoot-import-mod'] ) ) :
-				if ( ! isset( $_POST['hoot_import_mod_nonce'] ) 
-					|| ! wp_verify_nonce( $_POST['hoot_import_mod_nonce'], 'hoot_import_mod_action' ) 
+				if ( ! isset( $_POST['hootkit_import_mod_nonce'] ) 
+					|| ! wp_verify_nonce( $_POST['hootkit_import_mod_nonce'], 'hootkit_import_mod_action' ) 
 				) {
 					?><p class="hootabt-notice hootabt-notice--error"><span class="dashicons dashicons-no-alt"></span> <?php esc_html_e( 'Something went wrong. Customizer settings were not imported. Please try again later.', 'hootkit' ); ?></p><?php
 					return;
@@ -71,7 +71,7 @@ if ( ! class_exists( '\HootKit\Mods\Import' ) ) :
 		function print_import( $sanetags, $toolsplugin ) {
 			?>
 				<form action="<?php echo esc_url( $toolsplugin['dashurl'] ); ?>" method="post">
-					<?php wp_nonce_field( 'hoot_import_mod_action', 'hoot_import_mod_nonce' ); ?>
+					<?php wp_nonce_field( 'hootkit_import_mod_action', 'hootkit_import_mod_nonce' ); ?>
 					<textarea id="hoot-import-mod" name="hoot-import-mod" rows="6"></textarea>
 					<br />
 					<input class="button button-primary hoot-import-mod-button" type="submit" value="<?php _e( 'Import Settings', 'hootkit' ); ?>" />

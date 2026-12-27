@@ -200,7 +200,7 @@ if ( ! class_exists( '\HootKit\Mods\Code' ) ) :
 				echo '<p class="hootabt-notice hootabt-notice--error"><span class="dashicons dashicons-warning"></span> ' . esc_html__( 'You do not have sufficient permissions to access these options. Please contact the site administrator', 'hootkit' ) . '</p>';
 			else:
 				echo '<div id="hoot-code" class="hoot-code">';
-				do_action( 'hoot_manager_code', $sanetags, self::$codeplugin );
+				do_action( 'hootkit_manager_code', $sanetags, self::$codeplugin );
 				echo '</div>';
 			endif;
 		}

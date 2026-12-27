@@ -97,10 +97,46 @@ return apply_filters( 'hootkitimport_demopacks_manifest', array(
 	),
 
 	'voltino' => array(
-		'name' => __( 'Voltino Base', 'hootkit' ) . $suffix,
+		'demos'    => array( 'voltino-base', 'voltino-zine', 'voltino-classico', 'voltino-news', 'voltino-byte' ),
+		'demospro' => array(  ),
+		'list'     => array( 'voltino-base', 'voltino-zine', 'voltino-classico', 'voltino-news', 'voltino-byte' ),
+	),
+	'voltino-premium' => array(
+		'demos'    => array( 'voltino-base-premium', 'voltino-zine-premium', 'voltino-classico-premium', 'voltino-news-premium', 'voltino-byte-premium' ),
+	),
+	'voltino-base' => array(
+		'name' => __( 'Voltino Main', 'hootkit' ) . $suffix,
 		'img' => 'voltino-base.jpg',
 		'thumb' => 'voltino-base-thumb.jpg',
 		'preview' => 'https://demosites.wphoot.com/voltino/',
+		'plugins' => array( 'hootkit', 'contact-form-7', 'breadcrumb-navxt', 'woocommerce', 'newsletter' )
+	),
+	'voltino-zine' => array(
+		'name' => __( 'Voltino Zine', 'hootkit' ) . $suffix,
+		'img' => 'voltino-zine.jpg',
+		'thumb' => 'voltino-zine-thumb.jpg',
+		'preview' => 'https://demosites.wphoot.com/voltino-zine/',
+		'plugins' => array( 'hootkit', 'contact-form-7', 'breadcrumb-navxt', 'woocommerce', 'newsletter' )
+	),
+	'voltino-classico' => array(
+		'name' => __( 'Voltino Classico', 'hootkit' ) . $suffix,
+		'img' => 'voltino-classico.jpg',
+		'thumb' => 'voltino-classico-thumb.jpg',
+		'preview' => 'https://demosites.wphoot.com/voltino-classico/',
+		'plugins' => array( 'hootkit', 'contact-form-7', 'breadcrumb-navxt', 'woocommerce', 'newsletter' )
+	),
+	'voltino-news' => array(
+		'name' => __( 'Voltino News', 'hootkit' ) . $suffix,
+		'img' => 'voltino-news.jpg',
+		'thumb' => 'voltino-news-thumb.jpg',
+		'preview' => 'https://demosites.wphoot.com/voltino-news/',
+		'plugins' => array( 'hootkit', 'contact-form-7', 'breadcrumb-navxt', 'woocommerce', 'newsletter' )
+	),
+	'voltino-byte' => array(
+		'name' => __( 'Voltino Byte', 'hootkit' ) . $suffix,
+		'img' => 'voltino-byte.jpg',
+		'thumb' => 'voltino-byte-thumb.jpg',
+		'preview' => 'https://demosites.wphoot.com/voltino-byte/',
 		'plugins' => array( 'hootkit', 'contact-form-7', 'breadcrumb-navxt', 'woocommerce', 'newsletter' )
 	),
 

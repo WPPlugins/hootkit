@@ -209,6 +209,7 @@ div.hootkitimp_idx-ss:hover .hootkitimp_idx-previewlink {
   font-size: inherit;
   line-height: inherit;
   width: 1.5em;
+  height: auto;
   border: solid 1px;
   border-radius: 50%;
   vertical-align: top;
@@ -497,7 +498,6 @@ div.hootimp-footer.hootabt-gridgen { /* margin-top: -15px; */
   left: 0;
   right: 0;
   bottom: 0;
-  background: #fff;
 }
 
 .hootimp-loaderror {

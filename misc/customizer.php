@@ -14,8 +14,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // Return if Hoot_Customize class doesn't exist => Added for brevity, as this should not be the case
-if ( !class_exists( 'Hoot_Customize' ) )
+global $hootkit_theme_customize;
+if ( empty( $hootkit_theme_customize ) || ! is_string( $hootkit_theme_customize ) || !class_exists( $hootkit_theme_customize ) ) {
 	return;
+}
+
 
 // Hook the options functions into 'init' hook @priority 15 (loads after themes options lite/prim loaded @priority 0)
 // as this does not contain settings related to registering widgets ( which itself is hooked to 'init' at priority 1 )
@@ -58,6 +61,7 @@ function hootkit_customizer_enqueue_scripts() {
  * @return void
  */
 function hootkit_add_customizer_options() {
+	global $hootkit_theme_customize;
 
 	// Options
 	$options = array(
@@ -68,7 +72,7 @@ function hootkit_add_customizer_options() {
 	$options = wp_parse_args( apply_filters( 'hootkit_customizer_options', $options ), $options );
 
 	// Get hoot customize
-	$hoot_customize = Hoot_Customize::get_instance();
+	$hoot_customize = $hootkit_theme_customize::get_instance();
 
 	// Add Options
 	$hoot_customize->add_options( array(

@@ -136,7 +136,7 @@ if ( ! class_exists( '\HootKit\Mods\Tools' ) ) :
 				'type' => 'notice',
 				'gridtype' => 'gen',
 				'src' => 'action',
-				'action' => 'hoot_manager_toolsimport_notice',
+				'action' => 'hootkit_manager_toolsimport_notice',
 			);
 
 			$tblocks[ 'grid-imp' ] = array( 'type' => 'gridconbox' );
@@ -185,7 +185,7 @@ if ( ! class_exists( '\HootKit\Mods\Tools' ) ) :
 				if ( ! current_user_can( 'edit_theme_options' ) ) :
 					echo '<p class="hootabt-notice hootabt-notice--error"><span class="dashicons dashicons-warning"></span> ' . esc_html__( 'You do not have sufficient permissions to access these options. Please contact the site administrator', 'hootkit' ) . '</p>';
 				else:
-					do_action( 'hoot_manager_toolsimport', $sanetags, self::$toolsplugin );
+					do_action( 'hootkit_manager_toolsimport', $sanetags, self::$toolsplugin );
 				endif;
 			}
 
@@ -201,7 +201,7 @@ if ( ! class_exists( '\HootKit\Mods\Tools' ) ) :
 				if ( ! current_user_can( 'edit_theme_options' ) ) :
 					echo '<p class="hootabt-notice hootabt-notice--error"><span class="dashicons dashicons-warning"></span> ' . esc_html__( 'You do not have sufficient permissions to access these options. Please contact the site administrator', 'hootkit' ) . '</p>';
 				else:
-					do_action( 'hoot_manager_toolsexport', $sanetags, self::$toolsplugin );
+					do_action( 'hootkit_manager_toolsexport', $sanetags, self::$toolsplugin );
 				endif;
 			}
 		}

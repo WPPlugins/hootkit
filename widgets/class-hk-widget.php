@@ -186,7 +186,7 @@ abstract class HK_Widget extends WP_Widget {
 	 * @param array $args
 	 */
 	function display_widget( $instance, $before_title = '', $title = '', $after_title = '' ) {
-		die('function Hoot_WP_Widget::display_widget() must be over-ridden in a sub-class.');
+		die('function HK_Widget::display_widget() must be over-ridden in a sub-class.');
 	}
 
 	/**
@@ -293,7 +293,7 @@ abstract class HK_Widget extends WP_Widget {
 		endif;
 
 			if ( !empty( $name ) && $type != 'checkbox' && $type != 'separator' && $type != 'group' && $type != 'collapse' ) { ?>
-				<label for="<?php echo $this->hoot_get_field_id( $id, $repeater ) ?>"><?php echo $name ?>:</label>
+				<label for="<?php echo $this->hkit_get_field_id( $id, $repeater ) ?>"><?php echo $name ?>:</label>
 			<?php }
 
 			switch( $type ) {
@@ -301,13 +301,13 @@ abstract class HK_Widget extends WP_Widget {
 					$size = ( isset( $settings['size'] ) && is_numeric( $settings['size'] ) ) ? ' size="' . $settings['size'] . '" ' : '';
 					$class = ( isset( $settings['size'] ) && is_numeric( $settings['size'] ) ) ? '' : ' widefat ';
 					$placeholder = ( isset( $settings['placeholder'] ) ) ? ' placeholder="' . esc_attr( $settings['placeholder'] ) . '" ' : '';
-					?><input type="text" name="<?php echo $this->hoot_get_field_name( $id, $repeater ) ?>" id="<?php echo $this->hoot_get_field_id( $id, $repeater ) ?>" value="<?php echo esc_attr( $value ) ?>" class="hoot-widget-input<?php echo $class; ?>" <?php echo $size . $placeholder; ?> /><?php
+					?><input type="text" name="<?php echo $this->hkit_get_field_name( $id, $repeater ) ?>" id="<?php echo $this->hkit_get_field_id( $id, $repeater ) ?>" value="<?php echo esc_attr( $value ) ?>" class="hoot-widget-input<?php echo $class; ?>" <?php echo $size . $placeholder; ?> /><?php
 					break;
 
 				case 'textarea' :
 					$rows = ( isset( $settings['rows'] ) && is_numeric( $settings['rows'] ) ) ? intval( $settings['rows'] ) : 4;
 					$placeholder = ( isset( $settings['placeholder'] ) ) ? ' placeholder="' . esc_attr( $settings['placeholder'] ) . '" ' : '';
-					?><textarea name="<?php echo $this->hoot_get_field_name( $id, $repeater ) ?>" id="<?php echo $this->hoot_get_field_id( $id, $repeater ) ?>" class="widefat hoot-widget-input" rows="<?php echo $rows; ?>" <?php echo $placeholder ?>><?php echo esc_textarea( $value ) ?></textarea><?php
+					?><textarea name="<?php echo $this->hkit_get_field_name( $id, $repeater ) ?>" id="<?php echo $this->hkit_get_field_id( $id, $repeater ) ?>" class="widefat hoot-widget-input" rows="<?php echo $rows; ?>" <?php echo $placeholder ?>><?php echo esc_textarea( $value ) ?></textarea><?php
 					break;
 
 				case 'separator' :
@@ -317,14 +317,14 @@ abstract class HK_Widget extends WP_Widget {
 					break;
 
 				case 'checkbox':
-					?><label for="<?php echo $this->hoot_get_field_id( $id, $repeater ) ?>">
-						<input type="checkbox" name="<?php echo $this->hoot_get_field_name( $id, $repeater ) ?>" id="<?php echo $this->hoot_get_field_id( $id, $repeater ) ?>" class="hoot-widget-input" <?php checked( !empty( $value ) ) ?> />
+					?><label for="<?php echo $this->hkit_get_field_id( $id, $repeater ) ?>">
+						<input type="checkbox" name="<?php echo $this->hkit_get_field_name( $id, $repeater ) ?>" id="<?php echo $this->hkit_get_field_id( $id, $repeater ) ?>" class="hoot-widget-input" <?php checked( !empty( $value ) ) ?> />
 						<?php echo $name ?>
 					</label><?php
 					break;
 
 				case 'select':
-					?><select name="<?php echo $this->hoot_get_field_name( $id, $repeater ) ?>" id="<?php echo $this->hoot_get_field_id( $id, $repeater ) ?>" class="hoot-widget-input widefat">
+					?><select name="<?php echo $this->hkit_get_field_name( $id, $repeater ) ?>" id="<?php echo $this->hkit_get_field_id( $id, $repeater ) ?>" class="hoot-widget-input widefat">
 						<?php foreach( $options as $k => $v ) : ?>
 							<option value="<?php echo esc_attr($k) ?>" <?php selected($k, $value) ?>><?php echo esc_html($v) ?></option>
 						<?php endforeach; ?>
@@ -334,7 +334,7 @@ abstract class HK_Widget extends WP_Widget {
 				case 'multiselect':
 					if ( is_string( $value ) ) { $value = array( $value ); } // Pre 1.0.10 compatibility with 'select' type
 					$value = is_array( $value ) ? $value : array(); // false when none selected
-					?><select name="<?php echo $this->hoot_get_field_name( $id, $repeater ) ?>[]" id="<?php echo $this->hoot_get_field_id( $id, $repeater ) ?>" class="hoot-widget-input widefat hoot-select2" multiple="multiple">
+					?><select name="<?php echo $this->hkit_get_field_name( $id, $repeater ) ?>[]" id="<?php echo $this->hkit_get_field_id( $id, $repeater ) ?>" class="hoot-widget-input widefat hoot-select2" multiple="multiple">
 						<?php foreach( $options as $k => $v ) : ?>
 							<option value="<?php echo esc_attr($k) ?>" <?php if ( in_array( $k, $value ) ) echo 'selected="selected"'; ?>><?php echo esc_html($v) ?></option>
 						<?php endforeach; ?>
@@ -345,7 +345,7 @@ abstract class HK_Widget extends WP_Widget {
 					if ( !empty( $smallselectlabel ) ) {
 						echo '<div class="hootsmallselectlabel">';
 					}
-					?><select name="<?php echo $this->hoot_get_field_name( $id, $repeater ) ?>" id="<?php echo $this->hoot_get_field_id( $id, $repeater ) ?>" class="hoot-widget-input hootsmallselect">
+					?><select name="<?php echo $this->hkit_get_field_name( $id, $repeater ) ?>" id="<?php echo $this->hkit_get_field_id( $id, $repeater ) ?>" class="hoot-widget-input hootsmallselect">
 						<?php foreach( $options as $k => $v ) : ?>
 							<option value="<?php echo esc_attr($k) ?>" <?php selected($k, $value) ?>><?php echo esc_html($v) ?></option>
 						<?php endforeach; ?>
@@ -356,11 +356,11 @@ abstract class HK_Widget extends WP_Widget {
 					break;
 
 				case 'radio': case 'images':
-					?><ul id="<?php echo $this->hoot_get_field_id( $id, $repeater ) ?>-list" class="hoot-widget-list hoot-widget-list-<?php echo $type ?>">
+					?><ul id="<?php echo $this->hkit_get_field_id( $id, $repeater ) ?>-list" class="hoot-widget-list hoot-widget-list-<?php echo $type ?>">
 						<?php foreach( $options as $k => $v ) : ?>
 							<li class="hoot-widget-list-item">
-								<input type="radio" class="hoot-widget-input" name="<?php echo $this->hoot_get_field_name( $id, $repeater ) ?>" id="<?php echo $this->hoot_get_field_id( $id, $repeater ) . '-' . sanitize_html_class( $k ) ?>" value="<?php echo esc_attr($k) ?>" <?php checked( $k, $value ) ?>>
-								<label for="<?php echo $this->hoot_get_field_id( $id, $repeater ) . '-' . sanitize_html_class( $k ) ?>"><?php echo ( 'radio' === $type ) ? $v : "<img class='hoot-widget-image-picker-img' src='" . esc_url( $v ) . "'>" ?></label>
+								<input type="radio" class="hoot-widget-input" name="<?php echo $this->hkit_get_field_name( $id, $repeater ) ?>" id="<?php echo $this->hkit_get_field_id( $id, $repeater ) . '-' . sanitize_html_class( $k ) ?>" value="<?php echo esc_attr($k) ?>" <?php checked( $k, $value ) ?>>
+								<label for="<?php echo $this->hkit_get_field_id( $id, $repeater ) . '-' . sanitize_html_class( $k ) ?>"><?php echo ( 'radio' === $type ) ? $v : "<img class='hoot-widget-image-picker-img' src='" . esc_url( $v ) . "'>" ?></label>
 							</li>
 						<?php endforeach; ?>
 					</ul><?php
@@ -368,10 +368,10 @@ abstract class HK_Widget extends WP_Widget {
 
 				case 'icon':
 					$iconvalue = hoot_sanitize_fa( $value );
-					?><input id="<?php echo $this->hoot_get_field_id( $id, $repeater ) ?>" class="hoot-icon" name="<?php echo $this->hoot_get_field_name( $id, $repeater ) ?>" type="hidden" value="<?php echo esc_attr( $iconvalue ) ?>" />
-					<div id="<?php echo $this->hoot_get_field_id( $id, $repeater ) . '-icon-picked' ?>" class="hoot-icon-picked"><i class="<?php echo esc_attr( $iconvalue ) ?>"></i><span><?php _e( 'Select Icon', 'hootkit' ) ?></span></div>
+					?><input id="<?php echo $this->hkit_get_field_id( $id, $repeater ) ?>" class="hoot-icon" name="<?php echo $this->hkit_get_field_name( $id, $repeater ) ?>" type="hidden" value="<?php echo esc_attr( $iconvalue ) ?>" />
+					<div id="<?php echo $this->hkit_get_field_id( $id, $repeater ) . '-icon-picked' ?>" class="hoot-icon-picked"><i class="<?php echo esc_attr( $iconvalue ) ?>"></i><span><?php _e( 'Select Icon', 'hootkit' ) ?></span></div>
 					<div class="clear"></div>
-					<div id="<?php echo $this->hoot_get_field_id( $id, $repeater ) . '-icon-picker-box' ?>" class="hoot-icon-picker-box">
+					<div id="<?php echo $this->hkit_get_field_id( $id, $repeater ) . '-icon-picker-box' ?>" class="hoot-icon-picker-box">
 						<div class="hoot-icon-picker-list"><i class="fas fa-ban hoot-icon-none" data-value="0" data-category=""><span><?php _e( 'Remove Icon', 'hootkit' ) ?></span></i></div>
 						<?php
 						if ( !empty( $options ) && is_array( $options ) ) {
@@ -395,8 +395,8 @@ abstract class HK_Widget extends WP_Widget {
 					break;
 
 				case 'image':
-					?><input id="<?php echo $this->hoot_get_field_id( $id, $repeater ) ?>" class="hoot-image" name="<?php echo $this->hoot_get_field_name( $id, $repeater ) ?>" type="hidden" value="<?php echo esc_attr( $value ) ?>" />
-					<div id="<?php echo $this->hoot_get_field_id( $id, $repeater ) . '-image-selected' ?>" class="hoot-image-selected" data-title="<?php _e( 'Select Image', 'hootkit' ) ?>" data-update="<?php _e( 'Set Image', 'hootkit' ) ?>" data-library="image"><span class="hoot-image-selected-img" <?php
+					?><input id="<?php echo $this->hkit_get_field_id( $id, $repeater ) ?>" class="hoot-image" name="<?php echo $this->hkit_get_field_name( $id, $repeater ) ?>" type="hidden" value="<?php echo esc_attr( $value ) ?>" />
+					<div id="<?php echo $this->hkit_get_field_id( $id, $repeater ) . '-image-selected' ?>" class="hoot-image-selected" data-title="<?php _e( 'Select Image', 'hootkit' ) ?>" data-update="<?php _e( 'Set Image', 'hootkit' ) ?>" data-library="image"><span class="hoot-image-selected-img" <?php
 						if ( !empty( $value ) ) {
 							$post = get_post( $value );
 							$src = wp_get_attachment_image_src( $value, 'thumbnail' );
@@ -410,7 +410,7 @@ abstract class HK_Widget extends WP_Widget {
 
 				case 'color':
 					$default_color = ( !empty( $std ) ) ? 'data-default-color="' . $std . '"' : '';
-					?><input id="<?php echo $this->hoot_get_field_id( $id, $repeater ) ?>" class="hoot-color" name="<?php echo $this->hoot_get_field_name( $id, $repeater ) ?>" type="input" value="<?php echo esc_attr( $value ) ?>" <?php echo $default_color; ?> />
+					?><input id="<?php echo $this->hkit_get_field_id( $id, $repeater ) ?>" class="hoot-color" name="<?php echo $this->hkit_get_field_name( $id, $repeater ) ?>" type="input" value="<?php echo esc_attr( $value ) ?>" <?php echo $default_color; ?> />
 					<?php
 					break;
 
@@ -492,7 +492,7 @@ abstract class HK_Widget extends WP_Widget {
 
 				default:
 					echo str_replace( array( '%id%', '%class%', '%name%', '%value%' ),
-									  array( $this->hoot_get_field_id( $id, $repeater ), 'hoot-widget-input', $this->hoot_get_field_name( $id, $repeater ), $value ),
+									  array( $this->hkit_get_field_id( $id, $repeater ), 'hoot-widget-input', $this->hkit_get_field_name( $id, $repeater ), $value ),
 									  $type );
 					break;
 
@@ -551,7 +551,7 @@ abstract class HK_Widget extends WP_Widget {
 	 * @param array $repeater
 	 * @return mixed|string
 	 */
-	public function hoot_get_field_name( $id, $repeater = array() ) {
+	public function hkit_get_field_name( $id, $repeater = array() ) {
 		if ( empty( $repeater ) ) return $this->get_field_name( $id );
 		else {
 			$repeater_extras = '';
@@ -572,7 +572,7 @@ abstract class HK_Widget extends WP_Widget {
 	 * @param array $repeater
 	 * @return string
 	 */
-	public function hoot_get_field_id( $id, $repeater = array() ) {
+	public function hkit_get_field_id( $id, $repeater = array() ) {
 		if ( empty( $repeater ) ) return $this->get_field_id( $id );
 		else {
 			$ids = $repeater;
@@ -656,7 +656,7 @@ abstract class HK_Widget extends WP_Widget {
 						break;
 					// Allow custom sanitization functions
 					default:
-						$output = apply_filters( 'hoot_admin_widget_sanitize_field', $instance[ $id ], $field['type'], $instance );
+						$output = apply_filters( 'hootkit_admin_widget_sanitize_field', $instance[ $id ], $field['type'], $instance );
 				}
 
 			} elseif ( isset( $field['sanitize'] ) ) {
@@ -697,7 +697,7 @@ abstract class HK_Widget extends WP_Widget {
 						break;
 					// Allow custom sanitization functions
 					default:
-						$output = apply_filters( 'hoot_admin_widget_sanitize_field', $instance[ $id ], $field['sanitize'], $instance );
+						$output = apply_filters( 'hootkit_admin_widget_sanitize_field', $instance[ $id ], $field['sanitize'], $instance );
 				}
 
 			}

@@ -110,7 +110,7 @@ if ( ! class_exists( '\HootKit\Mods\CustomcodeRun' ) ) :
 			// Header
 			if ( !empty( $this->code['header-enabled'] ) && !empty( $this->code['header'] ) && is_string( $this->code['header'] ) ) {
 				$priority = 10;
-				$upriority = apply_filters( 'hoot_manager_customcode_header_priority', $priority );
+				$upriority = apply_filters( 'hootkit_manager_customcode_header_priority', $priority );
 				$priority = is_int( $upriority ) ? $upriority : $priority;
 				add_action( 'wp_head', array( $this, 'runheader' ), $priority );
 			}
@@ -118,7 +118,7 @@ if ( ! class_exists( '\HootKit\Mods\CustomcodeRun' ) ) :
 			// Body
 			if ( !empty( $this->code['body-enabled'] ) && !empty( $this->code['body'] ) && is_string( $this->code['body'] ) ) {
 				$priority = -1;
-				$upriority = apply_filters( 'hoot_manager_customcode_body_priority', $priority );
+				$upriority = apply_filters( 'hootkit_manager_customcode_body_priority', $priority );
 				$priority = is_int( $upriority ) ? $upriority : $priority;
 				add_action( 'wp_body_open', array( $this, 'runbody' ), $priority );
 			}
@@ -126,7 +126,7 @@ if ( ! class_exists( '\HootKit\Mods\CustomcodeRun' ) ) :
 			// Footer
 			if ( !empty( $this->code['footer-enabled'] ) && !empty( $this->code['footer'] ) && is_string( $this->code['footer'] ) ) {
 				$priority = 99999;
-				$upriority = apply_filters( 'hoot_manager_customcode_footer_priority', $priority );
+				$upriority = apply_filters( 'hootkit_manager_customcode_footer_priority', $priority );
 				$priority = is_int( $upriority ) ? $upriority : $priority;
 				add_action( 'wp_footer', array( $this, 'runfooter' ), $priority );
 			}
@@ -222,7 +222,7 @@ if ( ! class_exists( '\HootKit\Mods\CustomcodeRun' ) ) :
 				$error = $parse_error;
 			}
 			$output = ob_get_clean();
-			do_action( 'hoot_manager_customcode_phprun', $content, $this->code['customphp'], $result, $error, $output );
+			do_action( 'hootkit_manager_customcode_phprun', $content, $this->code['customphp'], $result, $error, $output );
 
 			// Return Output
 			return array(

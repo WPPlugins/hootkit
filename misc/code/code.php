@@ -36,7 +36,7 @@ class Customcode {
 		add_action('admin_enqueue_scripts', array( $this, 'enqueue_scripts' ) );
 
 		/* Perform action and populate messages and admin page content */
-		add_action( 'hoot_manager_code', array( $this, 'print_code' ), 10, 2 );
+		add_action( 'hootkit_manager_code', array( $this, 'print_code' ), 10, 2 );
 
 		/* Register Setting */
 		add_action( 'admin_init', array( $this, 'register_setting' ) );

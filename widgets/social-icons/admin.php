@@ -190,4 +190,4 @@ function hootkit_sanitize_social_icons_url( $value, $name, $instance ){
 	}
 	return $value;
 }
-add_filter( 'hoot_admin_widget_sanitize_field', 'hootkit_sanitize_social_icons_url', 10, 3 );
+add_filter( 'hootkit_admin_widget_sanitize_field', 'hootkit_sanitize_social_icons_url', 10, 3 );
